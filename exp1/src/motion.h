@@ -17,3 +17,4 @@ struct Motion {
 
     static I64 now() {
         timespec t{};
+        if (clock_gettime(CLOCK_MONOTONIC, &t) != 0)
