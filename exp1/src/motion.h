@@ -4,3 +4,5 @@
 #include <cstdint>
 #include <ctime>
 #include <stdexcept>
+
+struct Motion {
