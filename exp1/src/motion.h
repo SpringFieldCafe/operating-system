@@ -13,3 +13,4 @@ struct Motion {
     static constexpr std::array<int, 4> speed{10, 20, 30, 40};
     static constexpr int width = 1120, height = 520;
     static constexpr int x0 = 62, y0 = 46;
+    static constexpr int dx = width - 2*x0, dy = height - 2*y0;
