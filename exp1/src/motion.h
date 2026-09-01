@@ -31,3 +31,4 @@ struct Motion {
         const I64 next = timestamp - started;
         const I64 dt = next - elapsed;
         distance += speed[gear] * dt;
+        if (hidden) background += dt;
