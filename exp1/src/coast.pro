@@ -1,1 +1,2 @@
 QT += widgets
+CONFIG += c++17 release silent
