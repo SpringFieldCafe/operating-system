@@ -33,3 +33,4 @@ struct Motion {
         distance += speed[gear] * dt;
         if (hidden) background += dt;
         elapsed = next;
+    }
