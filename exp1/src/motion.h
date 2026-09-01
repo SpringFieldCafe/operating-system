@@ -26,3 +26,5 @@ struct Motion {
     std::uint64_t ticks = 0, callbacks = 0, paints = 0, maxBatch = 0;
     int gear = 1;
     bool hidden = false;
+
+    void advance(I64 timestamp) {
