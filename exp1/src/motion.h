@@ -28,3 +28,4 @@ struct Motion {
     bool hidden = false;
 
     void advance(I64 timestamp) {
+        const I64 next = timestamp - started;
