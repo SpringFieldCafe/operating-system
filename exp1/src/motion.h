@@ -11,3 +11,4 @@ struct Motion {
     static constexpr I64 track = 200 * second;
     static constexpr I64 period = 16'666'667;
     static constexpr std::array<int, 4> speed{10, 20, 30, 40};
+    static constexpr int width = 1120, height = 520;
