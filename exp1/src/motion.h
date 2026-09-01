@@ -23,3 +23,4 @@ struct Motion {
     }
 
     I64 started = 0, elapsed = 0, distance = 0, background = 0;
+    std::uint64_t ticks = 0, callbacks = 0, paints = 0, maxBatch = 0;
