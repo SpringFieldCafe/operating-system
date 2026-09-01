@@ -16,3 +16,4 @@ struct Motion {
     static constexpr int dx = width - 2*x0, dy = height - 2*y0;
 
     static I64 now() {
+        timespec t{};
