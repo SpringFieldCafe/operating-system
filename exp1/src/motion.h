@@ -14,3 +14,5 @@ struct Motion {
     static constexpr int width = 1120, height = 520;
     static constexpr int x0 = 62, y0 = 46;
     static constexpr int dx = width - 2*x0, dy = height - 2*y0;
+
+    static I64 now() {
