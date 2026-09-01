@@ -30,3 +30,4 @@ struct Motion {
     void advance(I64 timestamp) {
         const I64 next = timestamp - started;
         const I64 dt = next - elapsed;
+        distance += speed[gear] * dt;
