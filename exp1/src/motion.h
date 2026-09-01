@@ -35,3 +35,4 @@ struct Motion {
         elapsed = next;
     }
     I64 laps() const { return distance / track; }
+    double progress() const { return double(distance % track) / track; }
