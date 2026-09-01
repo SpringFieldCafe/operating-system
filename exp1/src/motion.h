@@ -21,3 +21,5 @@ struct Motion {
             throw std::runtime_error("clock_gettime failed");
         return t.tv_sec * second + t.tv_nsec;
     }
+
+    I64 started = 0, elapsed = 0, distance = 0, background = 0;
