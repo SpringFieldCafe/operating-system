@@ -36,3 +36,4 @@ struct Motion {
     }
     I64 laps() const { return distance / track; }
     double progress() const { return double(distance % track) / track; }
+    double x() const { return x0 + dx * progress(); }
