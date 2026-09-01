@@ -7,3 +7,4 @@
 
 struct Motion {
     using I64 = std::int64_t;
+    static constexpr I64 second = 1'000'000'000;
