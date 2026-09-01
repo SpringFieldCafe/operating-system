@@ -40,3 +40,4 @@ struct Motion {
     double y() const { return y0 + dy * progress(); }
     double seconds() const { return double(elapsed) / second; }
     int kmh() const { return speed[gear] * 36 / 10; }
+};
