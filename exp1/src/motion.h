@@ -6,3 +6,4 @@
 #include <stdexcept>
 
 struct Motion {
+    using I64 = std::int64_t;
