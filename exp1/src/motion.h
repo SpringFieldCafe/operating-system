@@ -34,3 +34,4 @@ struct Motion {
         if (hidden) background += dt;
         elapsed = next;
     }
+    I64 laps() const { return distance / track; }
