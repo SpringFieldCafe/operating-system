@@ -20,3 +20,4 @@ struct Motion {
         if (clock_gettime(CLOCK_MONOTONIC, &t) != 0)
             throw std::runtime_error("clock_gettime failed");
         return t.tv_sec * second + t.tv_nsec;
+    }
