@@ -21,3 +21,4 @@ void box(P &p,double x,double y,double w,double h,double r,QBrush c) {
 }
 void box(P &p,double x,double y,double w,double h,double r,const char *c) {
     box(p,x,y,w,h,r,QColor(c));
+}
