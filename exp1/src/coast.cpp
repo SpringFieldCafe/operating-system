@@ -17,3 +17,4 @@ void disc(P &p, double x, double y, double w, double h, QColor c) {
 void box(P &p,double x,double y,double w,double h,double r,QBrush c) {
     p.setPen(Qt::NoPen);
     p.setBrush(c);
+    p.drawRoundedRect(QRectF(x,y,w,h), r,r);
