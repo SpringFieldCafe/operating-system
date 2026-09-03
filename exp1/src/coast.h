@@ -8,3 +8,4 @@
 class Coast {
 public:
     Coast();
+    void draw(QPainter &p, const Motion &m) const;
