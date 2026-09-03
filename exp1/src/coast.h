@@ -17,3 +17,4 @@ private:
         double height;
     };
     QList<Layer> layers;
+    QImage landscape, car;
