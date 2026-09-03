@@ -13,3 +13,4 @@ void disc(P &p, double x, double y, double w, double h, QColor c) {
     p.setPen(Qt::NoPen);
     p.setBrush(c);
     p.drawEllipse(V(x,y), w,h);
+}
