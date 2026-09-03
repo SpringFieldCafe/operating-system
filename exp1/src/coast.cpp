@@ -5,3 +5,4 @@
 
 namespace {
 using P = QPainter;
+using V = QPointF;
