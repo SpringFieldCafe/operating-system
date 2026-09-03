@@ -13,3 +13,4 @@ public:
 private:
     struct Layer {
         QImage image;
+        QPointF origin;
