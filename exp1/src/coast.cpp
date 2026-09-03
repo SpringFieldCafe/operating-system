@@ -26,3 +26,4 @@ void poly(P &p, std::initializer_list<V> v, QColor c) {
     p.setPen(Qt::NoPen);
     p.setBrush(c);
     p.drawPolygon(v.begin(), int(v.size()));
+}
