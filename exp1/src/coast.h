@@ -7,3 +7,4 @@
 
 class Coast {
 public:
+    Coast();
