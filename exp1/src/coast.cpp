@@ -27,3 +27,4 @@ void poly(P &p, std::initializer_list<V> v, QColor c) {
     p.setBrush(c);
     p.drawPolygon(v.begin(), int(v.size()));
 }
+void stroke(P &p, V a, V b, double w, QColor c) {
