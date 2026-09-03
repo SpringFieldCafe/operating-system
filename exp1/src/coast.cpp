@@ -14,3 +14,4 @@ void disc(P &p, double x, double y, double w, double h, QColor c) {
     p.setBrush(c);
     p.drawEllipse(V(x,y), w,h);
 }
+void box(P &p,double x,double y,double w,double h,double r,QBrush c) {
