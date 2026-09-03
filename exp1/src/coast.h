@@ -15,3 +15,4 @@ private:
         QImage image;
         QPointF origin;
         double height;
+    };
