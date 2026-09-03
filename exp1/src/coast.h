@@ -11,3 +11,4 @@ public:
     void draw(QPainter &p, const Motion &m) const;
     static QIcon icon();
 private:
+    struct Layer {
