@@ -12,3 +12,4 @@ public:
     static QIcon icon();
 private:
     struct Layer {
+        QImage image;
