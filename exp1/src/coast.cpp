@@ -4,3 +4,4 @@
 #include <cmath>
 
 namespace {
+using P = QPainter;
