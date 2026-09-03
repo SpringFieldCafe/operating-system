@@ -18,3 +18,4 @@ private:
     };
     QList<Layer> layers;
     QImage landscape, car;
+};
