@@ -20,3 +20,4 @@ void box(P &p,double x,double y,double w,double h,double r,QBrush c) {
     p.drawRoundedRect(QRectF(x,y,w,h), r,r);
 }
 void box(P &p,double x,double y,double w,double h,double r,const char *c) {
+    box(p,x,y,w,h,r,QColor(c));
