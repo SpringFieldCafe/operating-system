@@ -4,3 +4,5 @@
 #include <QImage>
 #include <QPainter>
 #include "motion.h"
+
+class Coast {
