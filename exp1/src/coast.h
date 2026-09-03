@@ -6,3 +6,4 @@
 #include "motion.h"
 
 class Coast {
+public:
