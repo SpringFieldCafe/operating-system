@@ -16,3 +16,4 @@ private:
         QPointF origin;
         double height;
     };
+    QList<Layer> layers;
