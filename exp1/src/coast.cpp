@@ -12,3 +12,4 @@ const double heading = std::atan2(Motion::dy, Motion::dx) * 180 / pi;
 void disc(P &p, double x, double y, double w, double h, QColor c) {
     p.setPen(Qt::NoPen);
     p.setBrush(c);
+    p.drawEllipse(V(x,y), w,h);
