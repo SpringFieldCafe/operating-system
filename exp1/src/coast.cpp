@@ -23,3 +23,4 @@ void box(P &p,double x,double y,double w,double h,double r,const char *c) {
     box(p,x,y,w,h,r,QColor(c));
 }
 void poly(P &p, std::initializer_list<V> v, QColor c) {
+    p.setPen(Qt::NoPen);
