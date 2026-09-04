@@ -30,3 +30,4 @@ void poly(P &p, std::initializer_list<V> v, QColor c) {
 void stroke(P &p, V a, V b, double w, QColor c) {
     p.setPen(QPen(c,w,Qt::SolidLine,Qt::RoundCap));
     p.drawLine(a,b);
+}
