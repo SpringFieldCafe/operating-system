@@ -74,3 +74,4 @@ void leaves(P &p, double angle, double size, bool shade) {
         for (int a=40; a>=12; a-=7) {
             leaf.lineTo(a,-4); leaf.lineTo(a+2,1); leaf.lineTo(a-5,3);
         }
+        leaf.lineTo(0,0);
