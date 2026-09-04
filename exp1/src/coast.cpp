@@ -69,3 +69,4 @@ void leaves(P &p, double angle, double size, bool shade) {
         const double k=.84+.2*std::cos(3*i);
         p.scale(k,i%2?1:-1);
         QPainterPath leaf;
+        leaf.cubicTo(14,-14,40,-21,58,4);
