@@ -68,3 +68,4 @@ void leaves(P &p, double angle, double size, bool shade) {
         p.rotate(32.7*i+6*std::sin(9*i));
         const double k=.84+.2*std::cos(3*i);
         p.scale(k,i%2?1:-1);
+        QPainterPath leaf;
