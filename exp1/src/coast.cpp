@@ -62,3 +62,4 @@ struct Camera {
 void leaves(P &p, double angle, double size, bool shade) {
     p.save();
     p.rotate(angle);
+    p.scale(size,size);
