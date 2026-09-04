@@ -36,3 +36,5 @@ void path(P &p, const QPainterPath &q, double width, QColor c) {
     p.setBrush(Qt::NoBrush);
     p.drawPath(q);
 }
+
+void shrub(P &p, double x, double y, double r) {
