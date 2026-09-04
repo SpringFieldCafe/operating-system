@@ -78,3 +78,4 @@ void leaves(P &p, double angle, double size, bool shade) {
         p.fillPath(leaf,QColor(shade?"#163f3f":(i%2?"#037b5b":"#159550")));
         if (!shade) {
             QPainterPath half;
+            half.cubicTo(14,-14,40,-21,58,4);
