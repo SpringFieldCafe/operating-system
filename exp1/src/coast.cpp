@@ -45,3 +45,6 @@ void shrub(P &p, double x, double y, double r) {
     disc(p,x-.3*r,y-.37*r,.48*r,.35*r,"#7bcc62");
     disc(p,x+.09*r,y-.35*r,.23*r,.18*r,"#9ad563");
 }
+
+
+struct Camera {
