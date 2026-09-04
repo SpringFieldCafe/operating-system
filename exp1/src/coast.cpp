@@ -41,3 +41,4 @@ void shrub(P &p, double x, double y, double r) {
     disc(p,x+4,y+5,1.1*r,.67*r,QColor(33,95,68,75));
     disc(p,x,y,.99*r,.72*r,"#228763");
     disc(p,x-.36*r,y-.21*r,.66*r,.57*r,"#39a863");
+    disc(p,x+.3*r,y-.1*r,.58*r,.48*r,"#53b960");
