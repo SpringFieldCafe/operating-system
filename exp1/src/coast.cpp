@@ -64,3 +64,4 @@ void leaves(P &p, double angle, double size, bool shade) {
     p.rotate(angle);
     p.scale(size,size);
     for(int i=0;i<11;++i) {
+        p.save();
