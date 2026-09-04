@@ -51,3 +51,4 @@ struct Camera {
     V offset, eye;
 
     explicit Camera(double t)
+        : offset(V(Motion::dx,Motion::dy)*(.14*(t-.5))),
