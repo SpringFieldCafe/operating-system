@@ -31,3 +31,4 @@ void stroke(P &p, V a, V b, double w, QColor c) {
     p.setPen(QPen(c,w,Qt::SolidLine,Qt::RoundCap));
     p.drawLine(a,b);
 }
+void path(P &p, const QPainterPath &q, double width, QColor c) {
