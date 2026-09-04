@@ -56,3 +56,4 @@ struct Camera {
 
     double factor(double z) const { return 1280/(1280-z); }
     V project(V ground,double z) const { return eye+(ground-eye)*factor(z); }
+    V shadow(V ground,double z) const { return ground+V(.45,.55)*z; }
