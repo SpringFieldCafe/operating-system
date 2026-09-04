@@ -49,3 +49,5 @@ void shrub(P &p, double x, double y, double r) {
 
 struct Camera {
     V offset, eye;
+
+    explicit Camera(double t)
