@@ -53,3 +53,5 @@ struct Camera {
     explicit Camera(double t)
         : offset(V(Motion::dx,Motion::dy)*(.14*(t-.5))),
           eye(V(Motion::width/2,Motion::height/2)+offset) {}
+
+    double factor(double z) const { return 1280/(1280-z); }
