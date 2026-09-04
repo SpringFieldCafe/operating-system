@@ -39,3 +39,4 @@ void path(P &p, const QPainterPath &q, double width, QColor c) {
 
 void shrub(P &p, double x, double y, double r) {
     disc(p,x+4,y+5,1.1*r,.67*r,QColor(33,95,68,75));
+    disc(p,x,y,.99*r,.72*r,"#228763");
