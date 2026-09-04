@@ -76,3 +76,4 @@ void leaves(P &p, double angle, double size, bool shade) {
         }
         leaf.lineTo(0,0);
         p.fillPath(leaf,QColor(shade?"#163f3f":(i%2?"#037b5b":"#159550")));
+        if (!shade) {
