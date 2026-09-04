@@ -33,3 +33,4 @@ void stroke(P &p, V a, V b, double w, QColor c) {
 }
 void path(P &p, const QPainterPath &q, double width, QColor c) {
     p.setPen(QPen(c,width,Qt::SolidLine,Qt::RoundCap,Qt::RoundJoin));
+    p.setBrush(Qt::NoBrush);
