@@ -58,3 +58,5 @@ struct Camera {
     V project(V ground,double z) const { return eye+(ground-eye)*factor(z); }
     V shadow(V ground,double z) const { return ground+V(.45,.55)*z; }
 };
+
+void leaves(P &p, double angle, double size, bool shade) {
