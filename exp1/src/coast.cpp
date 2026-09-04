@@ -42,3 +42,4 @@ void shrub(P &p, double x, double y, double r) {
     disc(p,x,y,.99*r,.72*r,"#228763");
     disc(p,x-.36*r,y-.21*r,.66*r,.57*r,"#39a863");
     disc(p,x+.3*r,y-.1*r,.58*r,.48*r,"#53b960");
+    disc(p,x-.3*r,y-.37*r,.48*r,.35*r,"#7bcc62");
