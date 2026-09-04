@@ -71,3 +71,4 @@ void leaves(P &p, double angle, double size, bool shade) {
         QPainterPath leaf;
         leaf.cubicTo(14,-14,40,-21,58,4);
         leaf.quadTo(50,0,44,1);
+        for (int a=40; a>=12; a-=7) {
