@@ -66,3 +66,4 @@ void leaves(P &p, double angle, double size, bool shade) {
     for(int i=0;i<11;++i) {
         p.save();
         p.rotate(32.7*i+6*std::sin(9*i));
+        const double k=.84+.2*std::cos(3*i);
