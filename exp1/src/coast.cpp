@@ -116,3 +116,4 @@ void beach(P &p, double x, double y, double s, const char *accent) {
     p.save();
     p.translate(31,6); p.rotate(21);
     box(p,-10,-21,24,48,2,"#d8aa64");
+    box(p,-12,-24,24,48,2,"#fffced");
