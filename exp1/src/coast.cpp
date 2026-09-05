@@ -106,3 +106,4 @@ void palm(P &p, const Camera &cam, V base, double size, double angle, bool groun
     p.translate(crown);
     leaves(p,angle,size*cam.factor(z),false);
     disc(p,0,0,5,5,"#639b33");
+    disc(p,-2,-2,3,3,"#ebc440");
