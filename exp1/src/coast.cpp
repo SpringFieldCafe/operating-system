@@ -126,3 +126,4 @@ void beach(P &p, double x, double y, double s, const char *accent) {
              j%2?"#fffae1":accent);
     }
     disc(p,0,0,3,3,"#fffafe");
+    p.restore();
