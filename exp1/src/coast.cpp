@@ -94,3 +94,4 @@ void palm(P &p, const Camera &cam, V base, double size, double angle, bool groun
     if (groundOnly) {
         p.save();
         stroke(p,foot,shade,6*size,QColor(16,52,49,65));
+        p.translate(shade);
