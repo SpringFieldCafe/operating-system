@@ -104,3 +104,4 @@ void palm(P &p, const Camera &cam, V base, double size, double angle, bool groun
     stroke(p,foot-V(1,1),crown-V(1,1),4*size,"#d1954b");
     p.save();
     p.translate(crown);
+    leaves(p,angle,size*cam.factor(z),false);
