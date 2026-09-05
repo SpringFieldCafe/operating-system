@@ -121,3 +121,4 @@ void beach(P &p, double x, double y, double s, const char *accent) {
     p.restore();
     disc(p,10,10,26,22,QColor(100,62,53,80));
     for(int j=0;j<12;++j) {
+        double a=j*pi/6+.22,b=a+pi/6;
