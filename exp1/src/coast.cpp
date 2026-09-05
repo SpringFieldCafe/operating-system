@@ -118,3 +118,4 @@ void beach(P &p, double x, double y, double s, const char *accent) {
     box(p,-10,-21,24,48,2,"#d8aa64");
     box(p,-12,-24,24,48,2,"#fffced");
     for (int j=-3;j<=3;++j) box(p,-12,6*j-2,24,3,0,accent);
+    p.restore();
