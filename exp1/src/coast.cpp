@@ -98,3 +98,4 @@ void palm(P &p, const Camera &cam, V base, double size, double angle, bool groun
         p.setOpacity(.16);
         leaves(p,angle,size,true);
         p.restore();
+        return;
