@@ -125,3 +125,4 @@ void beach(P &p, double x, double y, double s, const char *accent) {
         poly(p,{{0,0},{26*cos(a),23*sin(a)},{26*cos(b),23*sin(b)}},
              j%2?"#fffae1":accent);
     }
+    disc(p,0,0,3,3,"#fffafe");
