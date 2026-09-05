@@ -99,3 +99,4 @@ void palm(P &p, const Camera &cam, V base, double size, double angle, bool groun
         leaves(p,angle,size,true);
         p.restore();
         return;
+    }
