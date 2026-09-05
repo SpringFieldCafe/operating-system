@@ -109,3 +109,5 @@ void palm(P &p, const Camera &cam, V base, double size, double angle, bool groun
     disc(p,-2,-2,3,3,"#ebc440");
     p.restore();
 }
+
+void beach(P &p, double x, double y, double s, const char *accent) {
