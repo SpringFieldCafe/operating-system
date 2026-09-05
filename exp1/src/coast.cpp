@@ -100,3 +100,4 @@ void palm(P &p, const Camera &cam, V base, double size, double angle, bool groun
         p.restore();
         return;
     }
+    stroke(p,foot,crown,8*size,"#8f6736");
