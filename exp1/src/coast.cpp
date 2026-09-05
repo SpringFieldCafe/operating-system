@@ -80,3 +80,4 @@ void leaves(P &p, double angle, double size, bool shade) {
             QPainterPath half;
             half.cubicTo(14,-14,40,-21,58,4);
             half.quadTo(34,-14,0,0);
+            p.fillPath(half,QColor(i%2?"#5fc65a":"#a9db55"));
