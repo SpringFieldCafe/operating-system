@@ -120,3 +120,4 @@ void beach(P &p, double x, double y, double s, const char *accent) {
     for (int j=-3;j<=3;++j) box(p,-12,6*j-2,24,3,0,accent);
     p.restore();
     disc(p,10,10,26,22,QColor(100,62,53,80));
+    for(int j=0;j<12;++j) {
