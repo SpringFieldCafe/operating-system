@@ -82,3 +82,4 @@ void leaves(P &p, double angle, double size, bool shade) {
             half.quadTo(34,-14,0,0);
             p.fillPath(half,QColor(i%2?"#5fc65a":"#a9db55"));
             stroke(p,{3,-1},{17,-4},1,"#c0df66");
+        }
