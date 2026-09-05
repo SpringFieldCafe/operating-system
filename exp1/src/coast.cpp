@@ -87,3 +87,5 @@ void leaves(P &p, double angle, double size, bool shade) {
     }
     p.restore();
 }
+
+void palm(P &p, const Camera &cam, V base, double size, double angle, bool groundOnly) {
