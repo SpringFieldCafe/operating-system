@@ -114,3 +114,4 @@ void beach(P &p, double x, double y, double s, const char *accent) {
     p.save();
     p.translate(x,y); p.scale(s,s);
     p.save();
+    p.translate(31,6); p.rotate(21);
