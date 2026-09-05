@@ -108,3 +108,4 @@ void palm(P &p, const Camera &cam, V base, double size, double angle, bool groun
     disc(p,0,0,5,5,"#639b33");
     disc(p,-2,-2,3,3,"#ebc440");
     p.restore();
+}
