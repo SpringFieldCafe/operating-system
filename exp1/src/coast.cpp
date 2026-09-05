@@ -91,3 +91,4 @@ void leaves(P &p, double angle, double size, bool shade) {
 void palm(P &p, const Camera &cam, V base, double size, double angle, bool groundOnly) {
     const double z=size*82;
     V foot=base, crown=cam.project(foot,z), shade=cam.shadow(foot,z);
+    if (groundOnly) {
