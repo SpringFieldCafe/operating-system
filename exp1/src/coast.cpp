@@ -85,3 +85,4 @@ void leaves(P &p, double angle, double size, bool shade) {
         }
         p.restore();
     }
+    p.restore();
