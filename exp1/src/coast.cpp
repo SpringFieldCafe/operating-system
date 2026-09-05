@@ -112,3 +112,4 @@ void palm(P &p, const Camera &cam, V base, double size, double angle, bool groun
 
 void beach(P &p, double x, double y, double s, const char *accent) {
     p.save();
+    p.translate(x,y); p.scale(s,s);
