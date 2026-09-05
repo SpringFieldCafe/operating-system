@@ -92,3 +92,4 @@ void palm(P &p, const Camera &cam, V base, double size, double angle, bool groun
     const double z=size*82;
     V foot=base, crown=cam.project(foot,z), shade=cam.shadow(foot,z);
     if (groundOnly) {
+        p.save();
