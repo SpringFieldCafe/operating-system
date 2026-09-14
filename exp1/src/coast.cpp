@@ -135,3 +135,4 @@ void alongRoad(P &p) {
 }
 double shore(double s) {
     return 169 + 18*std::sin(s*.013) + 12*std::cos(s*.026) + 6*std::cos(s*.06);
+}
