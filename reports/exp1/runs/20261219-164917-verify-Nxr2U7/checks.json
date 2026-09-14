@@ -1,0 +1,18 @@
+{
+  "speed_kmh": {
+    "72": 72.0,
+    "36": 36.0,
+    "108": 108.0,
+    "144": 144.0
+  },
+  "laps": 1,
+  "samples": 171,
+  "hidden_seconds": 5.775189679,
+  "hidden_metres": 115.50379358,
+  "hidden_paints": 0,
+  "hidden_expirations": 348,
+  "expirations": 1031,
+  "callbacks": 982,
+  "max_batch": 14,
+  "tray_exit": 0
+}
