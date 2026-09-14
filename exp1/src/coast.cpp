@@ -158,3 +158,4 @@ void coastLine(P &p, QRandomGenerator &rng) {
     QPainterPath water=foam(-200,1420,0,0);
     water.lineTo(1420,680);water.lineTo(-200,680);water.closeSubpath();
     p.fillPath(water,sea);
+    for(int i=0;i<5;++i) {
