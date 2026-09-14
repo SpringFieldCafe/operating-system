@@ -132,3 +132,4 @@ void beach(P &p, double x, double y, double s, const char *accent) {
 void alongRoad(P &p) {
     p.translate(Motion::x0,Motion::y0);
     p.rotate(heading);
+}
