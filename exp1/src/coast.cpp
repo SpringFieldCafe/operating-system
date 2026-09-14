@@ -139,3 +139,4 @@ double shore(double s) {
 
 QPainterPath foam(double from,double to,double offset,double phase) {
     QPainterPath curve;
+    for(double x=from; x<=to; x+=3) {
