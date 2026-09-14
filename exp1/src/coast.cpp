@@ -160,3 +160,4 @@ void coastLine(P &p, QRandomGenerator &rng) {
     p.fillPath(water,sea);
     for(int i=0;i<5;++i) {
         const QPainterPath curve=foam(-200,1420,6+i*14,0);
+        path(p,curve,46-i*4,QColor(249,255,212,108-i*20));
