@@ -163,3 +163,4 @@ void coastLine(P &p, QRandomGenerator &rng) {
         path(p,curve,46-i*4,QColor(249,255,212,108-i*20));
     }
     path(p,foam(-200,1420,-3,0),9,QColor(254,255,239,188));
+    for(int j=0;j<520;++j) {
