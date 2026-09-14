@@ -146,3 +146,5 @@ QPainterPath foam(double from,double to,double offset,double phase) {
     }
     return curve;
 }
+
+void coastLine(P &p, QRandomGenerator &rng) {
