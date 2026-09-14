@@ -155,3 +155,4 @@ void coastLine(P &p, QRandomGenerator &rng) {
     sea.setColorAt(0,"#55dfca");
     sea.setColorAt(.37,"#14c7c9");
     sea.setColorAt(1,"#087fb3");
+    QPainterPath water=foam(-200,1420,0,0);
