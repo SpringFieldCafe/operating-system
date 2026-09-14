@@ -149,3 +149,4 @@ QPainterPath foam(double from,double to,double offset,double phase) {
 
 void coastLine(P &p, QRandomGenerator &rng) {
     p.save(); alongRoad(p);
+    p.fillRect(QRectF(-200,-560,1620,690), QColor("#afe078"));
