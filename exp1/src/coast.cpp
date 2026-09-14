@@ -141,3 +141,4 @@ QPainterPath foam(double from,double to,double offset,double phase) {
     QPainterPath curve;
     for(double x=from; x<=to; x+=3) {
         const double y=shore(x)+offset+2.1*std::sin(x*.12+phase)+1.6*std::cos(x*.22-phase);
+        if (x==from) curve.moveTo(x,y);
