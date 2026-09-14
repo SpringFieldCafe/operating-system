@@ -128,3 +128,5 @@ void beach(P &p, double x, double y, double s, const char *accent) {
     disc(p,0,0,3,3,"#fffafe");
     p.restore();
 }
+
+void alongRoad(P &p) {
