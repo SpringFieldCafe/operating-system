@@ -153,3 +153,4 @@ void coastLine(P &p, QRandomGenerator &rng) {
     p.fillRect(QRectF(-200,44,1620,600), QColor("#ffdf99"));
     QLinearGradient sea(0,180,0,518);
     sea.setColorAt(0,"#55dfca");
+    sea.setColorAt(.37,"#14c7c9");
