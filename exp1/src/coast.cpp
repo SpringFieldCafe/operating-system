@@ -169,3 +169,4 @@ void coastLine(P &p, QRandomGenerator &rng) {
     }
     for(int i=0;i<90;++i){
         double x=rng.bounded(1250), y=-175-rng.bounded(320);
+        disc(p,x,y,30+rng.bounded(90),30+rng.bounded(46),
