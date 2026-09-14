@@ -172,3 +172,4 @@ void coastLine(P &p, QRandomGenerator &rng) {
         disc(p,x,y,30+rng.bounded(90),30+rng.bounded(46),
              i%2?QColor(243,240,121,64):QColor(75,173,70,48));
     }
+    for(int i=0;i<900;++i) {
