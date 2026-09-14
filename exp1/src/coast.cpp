@@ -165,3 +165,4 @@ void coastLine(P &p, QRandomGenerator &rng) {
     path(p,foam(-200,1420,-3,0),9,QColor(254,255,239,188));
     for(int j=0;j<520;++j) {
         double x=rng.bounded(1350)-100, y=65+rng.bounded(113);
+        if (y<shore(x)-14) disc(p,x,y,1+rng.generateDouble()*2,1,QColor(189,110,32,57));
