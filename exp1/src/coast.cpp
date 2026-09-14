@@ -145,3 +145,4 @@ QPainterPath foam(double from,double to,double offset,double phase) {
         else curve.lineTo(x,y);
     }
     return curve;
+}
