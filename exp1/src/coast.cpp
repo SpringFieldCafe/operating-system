@@ -133,3 +133,4 @@ void alongRoad(P &p) {
     p.translate(Motion::x0,Motion::y0);
     p.rotate(heading);
 }
+double shore(double s) {
