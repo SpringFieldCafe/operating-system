@@ -194,3 +194,4 @@ void road(P &p, QRandomGenerator &rng) {
     p.save(); alongRoad(p);
     auto band=[&](double y, double h, QColor color) {
         p.fillRect(QRectF(-230,y,1600,h),color);
+    };
