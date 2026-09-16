@@ -179,3 +179,4 @@ void coastLine(P &p, QRandomGenerator &rng) {
     }
     QPainterPath trail(V(663,-98));
     trail.cubicTo(685,-206,568,-257,770,-247);
+    trail.cubicTo(1040,-233,872,-380,1060,-401);
