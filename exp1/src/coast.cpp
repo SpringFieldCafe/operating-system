@@ -191,3 +191,4 @@ void coastLine(P &p, QRandomGenerator &rng) {
 }
 
 void road(P &p, QRandomGenerator &rng) {
+    p.save(); alongRoad(p);
