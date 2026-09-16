@@ -211,3 +211,4 @@ void road(P &p, QRandomGenerator &rng) {
         p.restore();
     }
     for (int x=-100;x<1200;x+=55) {
+        box(p,x+2,46,47,5,1,QColor(0,40,57,45));
