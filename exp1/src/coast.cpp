@@ -204,3 +204,4 @@ void road(P &p, QRandomGenerator &rng) {
              .3+rng.generateDouble()*1.4,.52,j%3?QColor(227,240,230,35):QColor(13,35,42,65));
     band(-96,3,"#fffbe2");band(28,3,"#fffbe2");
     band(-36,2.7,"#ffcd61");band(-30,2.7,"#ffcd61");
+    for(int x=-60; x<1300; x+=360) {
