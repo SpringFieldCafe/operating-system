@@ -196,3 +196,4 @@ void road(P &p, QRandomGenerator &rng) {
         p.fillRect(QRectF(-230,y,1600,h),color);
     };
     band(-117,171,"#c6c187");band(-113,166,"#eee2b7");
+    band(-105,147,"#a1a99d");band(-102,141,"#607281");
