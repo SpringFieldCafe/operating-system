@@ -197,3 +197,4 @@ void road(P &p, QRandomGenerator &rng) {
     };
     band(-117,171,"#c6c187");band(-113,166,"#eee2b7");
     band(-105,147,"#a1a99d");band(-102,141,"#607281");
+    band(-97,132,"#465c70");band(-96,126,"#536979");
