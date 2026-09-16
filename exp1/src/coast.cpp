@@ -192,3 +192,4 @@ void coastLine(P &p, QRandomGenerator &rng) {
 
 void road(P &p, QRandomGenerator &rng) {
     p.save(); alongRoad(p);
+    auto band=[&](double y, double h, QColor color) {
