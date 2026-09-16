@@ -178,3 +178,4 @@ void coastLine(P &p, QRandomGenerator &rng) {
         if (i%3==0) disc(p,x+5,y-2,2,1.7,i%2?"#fff8dc":"#ffbb43");
     }
     QPainterPath trail(V(663,-98));
+    trail.cubicTo(685,-206,568,-257,770,-247);
