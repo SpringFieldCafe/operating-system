@@ -210,3 +210,4 @@ void road(P &p, QRandomGenerator &rng) {
         poly(p,{{-15,0},{-4,-8},{-4,-3},{16,-3},{16,3},{-4,3},{-4,8}},QColor(249,246,227,190));
         p.restore();
     }
+    for (int x=-100;x<1200;x+=55) {
