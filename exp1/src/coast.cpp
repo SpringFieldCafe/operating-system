@@ -222,3 +222,4 @@ void road(P &p, QRandomGenerator &rng) {
         if(x>610 && x<695) continue;
         box(p,x+5,-111,14,5,2,QColor(30,66,53,67));
         box(p,x,-117,7,13,1,"#ffffe9");box(p,x,-114,7,5,0,"#df7041");
+    }
