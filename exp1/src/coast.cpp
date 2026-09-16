@@ -199,3 +199,4 @@ void road(P &p, QRandomGenerator &rng) {
     band(-105,147,"#a1a99d");band(-102,141,"#607281");
     band(-97,132,"#465c70");band(-96,126,"#536979");
     for(double y:{-76.,-54.,-11.,11.}) band(y-5,10,QColor(28,53,71,25));
+    for(int j=0;j<6300;++j)
