@@ -189,3 +189,5 @@ void coastLine(P &p, QRandomGenerator &rng) {
         disc(p,x,y,2+rng.bounded(20),1+rng.bounded(3),QColor(205,255,243,56));
     }
 }
+
+void road(P &p, QRandomGenerator &rng) {
