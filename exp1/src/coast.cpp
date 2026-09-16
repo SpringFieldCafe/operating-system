@@ -219,3 +219,4 @@ void road(P &p, QRandomGenerator &rng) {
         }
     }
     for(int x=0;x<1300;x+=83) {
+        if(x>610 && x<695) continue;
