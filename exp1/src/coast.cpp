@@ -182,3 +182,4 @@ void coastLine(P &p, QRandomGenerator &rng) {
     trail.cubicTo(1040,-233,872,-380,1060,-401);
     path(p,trail,38,"#a3cb63"); path(p,trail,33,"#fae4a6");
     path(p,trail,19,"#f5d393");
+    p.restore();
