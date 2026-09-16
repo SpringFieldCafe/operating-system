@@ -184,3 +184,4 @@ void coastLine(P &p, QRandomGenerator &rng) {
     path(p,trail,19,"#f5d393");
     p.restore();
     for(int j=0;j<300;++j) {
+        const double x=rng.bounded(972)-100, y=rng.bounded(600);
