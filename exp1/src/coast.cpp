@@ -220,3 +220,4 @@ void road(P &p, QRandomGenerator &rng) {
     }
     for(int x=0;x<1300;x+=83) {
         if(x>610 && x<695) continue;
+        box(p,x+5,-111,14,5,2,QColor(30,66,53,67));
