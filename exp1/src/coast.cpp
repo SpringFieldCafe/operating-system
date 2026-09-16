@@ -214,3 +214,4 @@ void road(P &p, QRandomGenerator &rng) {
         box(p,x+2,46,47,5,1,QColor(0,40,57,45));
         box(p,x,41,47,6,1,"#698387");box(p,x,40,47,3,1,"#fcffed");
         for (int a:{0,42}) {
+            box(p,x+a,38,5,10,1,"#506469");
