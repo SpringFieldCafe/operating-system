@@ -215,3 +215,4 @@ void road(P &p, QRandomGenerator &rng) {
         box(p,x,41,47,6,1,"#698387");box(p,x,40,47,3,1,"#fcffed");
         for (int a:{0,42}) {
             box(p,x+a,38,5,10,1,"#506469");
+            box(p,x+a,38,5,4,1,"#ffffff");
