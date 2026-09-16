@@ -205,3 +205,4 @@ void road(P &p, QRandomGenerator &rng) {
     band(-96,3,"#fffbe2");band(28,3,"#fffbe2");
     band(-36,2.7,"#ffcd61");band(-30,2.7,"#ffcd61");
     for(int x=-60; x<1300; x+=360) {
+        p.save();
