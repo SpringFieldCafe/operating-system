@@ -256,3 +256,4 @@ void ground(P &p,QRandomGenerator &rng) {
             disc(p,a.x()-r*.22,a.y()-r*.41,r*.47,r*.24,"#f2dcb8");
         }
     }
+}
