@@ -240,3 +240,4 @@ void ground(P &p,QRandomGenerator &rng) {
     disc(p,869,164,75,75,"#f9e9be");
     disc(p,869,164,66,66,"#d7d4ae");
     disc(p,869,164,61,61,"#ffedbe");
+    beach(p,230,246,1.06,"#ff6048");beach(p,323,293,.81,"#087cb3");
