@@ -235,3 +235,4 @@ void ground(P &p,QRandomGenerator &rng) {
         shrub(p,x,y,14+rng.bounded(22));
     }
     for(int i=0;i<9;++i) shrub(p,636-rng.bounded(134),113-rng.bounded(30),10+rng.bounded(14));
+    for(int i=0;i<8;++i) shrub(p,925+rng.bounded(189),228+rng.bounded(40),13+rng.bounded(17));
