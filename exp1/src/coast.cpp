@@ -245,3 +245,4 @@ void ground(P &p,QRandomGenerator &rng) {
     for(int i=-1;i<15;++i) {
         double x=42+i*77, y=.43*x+89+7*sin(i*3);
         shrub(p,x,y,7+i%3*3);
+    }
