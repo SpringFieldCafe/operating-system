@@ -238,3 +238,4 @@ void ground(P &p,QRandomGenerator &rng) {
     for(int i=0;i<8;++i) shrub(p,925+rng.bounded(189),228+rng.bounded(40),13+rng.bounded(17));
     disc(p,869,164,79,79,"#a5bf6b");
     disc(p,869,164,75,75,"#f9e9be");
+    disc(p,869,164,66,66,"#d7d4ae");
