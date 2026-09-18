@@ -247,3 +247,4 @@ void ground(P &p,QRandomGenerator &rng) {
         shrub(p,x,y,7+i%3*3);
     }
     for (const auto &center : {V(14,249),V(393,376),V(547,471),V(637,530)}) {
+        for(int i=0;i<10;++i) {
