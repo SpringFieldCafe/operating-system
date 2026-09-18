@@ -259,3 +259,4 @@ void ground(P &p,QRandomGenerator &rng) {
 }
 
 void cottage(P &p,const Camera &cam) {
+    V center(680,79);
