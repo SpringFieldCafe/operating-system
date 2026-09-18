@@ -260,3 +260,4 @@ void ground(P &p,QRandomGenerator &rng) {
 
 void cottage(P &p,const Camera &cam) {
     V center(680,79);
+    auto corner=[&](double x,double y){
