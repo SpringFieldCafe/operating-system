@@ -264,3 +264,4 @@ void cottage(P &p,const Camera &cam) {
         return center+V(.92*x-.392*y,.392*x+.92*y);
     };
     V a=corner(-72,-43),b=corner(72,-43),c=corner(72,43),d=corner(-72,43);
+    V u=cam.project(a,55),v=cam.project(b,55),w=cam.project(c,55),q=cam.project(d,55);
