@@ -250,3 +250,4 @@ void ground(P &p,QRandomGenerator &rng) {
         for(int i=0;i<10;++i) {
             const V a=center+V(rng.bounded(57)-25,rng.bounded(37)-18);
             const double r=6+rng.bounded(13);
+            disc(p,a.x()+3,a.y()+5,r+1,r*.85,QColor(34,73,72,109));
