@@ -257,3 +257,5 @@ void ground(P &p,QRandomGenerator &rng) {
         }
     }
 }
+
+void cottage(P &p,const Camera &cam) {
