@@ -269,3 +269,4 @@ void cottage(P &p,const Camera &cam) {
     poly(p,{a,d,q,u},"#ffe6ae");poly(p,{d,c,w,q},"#d0af7d");
     for(double j:{.13,.56,.75}) {
         V l=d+(c-d)*j, r=l+(c-d)*.1;
+        poly(p,{cam.project(l,12),cam.project(r,12),cam.project(r,41),cam.project(l,41)},"#315567");
