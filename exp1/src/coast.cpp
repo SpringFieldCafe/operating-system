@@ -225,3 +225,6 @@ void road(P &p, QRandomGenerator &rng) {
     }
     p.restore();
 }
+
+
+void ground(P &p,QRandomGenerator &rng) {
