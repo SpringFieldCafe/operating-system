@@ -246,3 +246,4 @@ void ground(P &p,QRandomGenerator &rng) {
         double x=42+i*77, y=.43*x+89+7*sin(i*3);
         shrub(p,x,y,7+i%3*3);
     }
+    for (const auto &center : {V(14,249),V(393,376),V(547,471),V(637,530)}) {
