@@ -231,3 +231,4 @@ void ground(P &p,QRandomGenerator &rng) {
     for(int i=0;i<67;++i) {
         double x=350+rng.bounded(870);
         double y=-63+rng.bounded(90);
+        if(x>1035) y=rng.bounded(272)-30;
