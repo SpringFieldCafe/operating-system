@@ -239,3 +239,4 @@ void ground(P &p,QRandomGenerator &rng) {
     disc(p,869,164,79,79,"#a5bf6b");
     disc(p,869,164,75,75,"#f9e9be");
     disc(p,869,164,66,66,"#d7d4ae");
+    disc(p,869,164,61,61,"#ffedbe");
