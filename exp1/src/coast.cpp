@@ -224,3 +224,4 @@ void road(P &p, QRandomGenerator &rng) {
         box(p,x,-117,7,13,1,"#ffffe9");box(p,x,-114,7,5,0,"#df7041");
     }
     p.restore();
+}
