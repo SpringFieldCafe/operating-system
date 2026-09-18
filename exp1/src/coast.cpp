@@ -253,3 +253,4 @@ void ground(P &p,QRandomGenerator &rng) {
             disc(p,a.x()+3,a.y()+5,r+1,r*.85,QColor(34,73,72,109));
             disc(p,a.x(),a.y(),r,r*.82,"#9f8e75");
             disc(p,a.x()-r*.16,a.y()-r*.23,r*.78,r*.56,"#c2b49a");
+            disc(p,a.x()-r*.22,a.y()-r*.41,r*.47,r*.24,"#f2dcb8");
