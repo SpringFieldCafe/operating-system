@@ -248,3 +248,4 @@ void ground(P &p,QRandomGenerator &rng) {
     }
     for (const auto &center : {V(14,249),V(393,376),V(547,471),V(637,530)}) {
         for(int i=0;i<10;++i) {
+            const V a=center+V(rng.bounded(57)-25,rng.bounded(37)-18);
