@@ -232,3 +232,4 @@ void ground(P &p,QRandomGenerator &rng) {
         double x=350+rng.bounded(870);
         double y=-63+rng.bounded(90);
         if(x>1035) y=rng.bounded(272)-30;
+        shrub(p,x,y,14+rng.bounded(22));
