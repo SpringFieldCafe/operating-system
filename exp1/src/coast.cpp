@@ -228,3 +228,4 @@ void road(P &p, QRandomGenerator &rng) {
 
 
 void ground(P &p,QRandomGenerator &rng) {
+    for(int i=0;i<67;++i) {
