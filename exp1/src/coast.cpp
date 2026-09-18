@@ -234,3 +234,4 @@ void ground(P &p,QRandomGenerator &rng) {
         if(x>1035) y=rng.bounded(272)-30;
         shrub(p,x,y,14+rng.bounded(22));
     }
+    for(int i=0;i<9;++i) shrub(p,636-rng.bounded(134),113-rng.bounded(30),10+rng.bounded(14));
