@@ -268,3 +268,4 @@ void cottage(P &p,const Camera &cam) {
     poly(p,{a,b,cam.shadow(b,60),cam.shadow(c,60),cam.shadow(d,60),d},QColor(26,86,64,68));
     poly(p,{a,d,q,u},"#ffe6ae");poly(p,{d,c,w,q},"#d0af7d");
     for(double j:{.13,.56,.75}) {
+        V l=d+(c-d)*j, r=l+(c-d)*.1;
