@@ -294,3 +294,4 @@ void lighthouse(P &p,const Camera &cam, int tier) {
     const V ground(869,164);
     auto ring=[&](double z,double r,QColor color) {
         V o=cam.project(ground,z);
+        disc(p,o.x(),o.y(),r*cam.factor(z),r*cam.factor(z),color);
