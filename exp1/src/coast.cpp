@@ -308,3 +308,4 @@ void lighthouse(P &p,const Camera &cam, int tier) {
         ring(0,47,"#a99c79");ring(6,46,"#faffed");
     }
     for (int z=8;z<=157;z+=2) {
+        if (z/33 != tier) continue;
