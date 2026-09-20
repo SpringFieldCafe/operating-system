@@ -284,3 +284,4 @@ void cottage(P &p,const Camera &cam) {
     stroke(p,g,h,6,"#a8422b");stroke(p,g-V(0,2),h-V(0,2),4,"#ffc074");
     V chimney=cam.project(corner(30,-24),85);
     p.save();p.translate(chimney);p.rotate(heading);
+    box(p,-11,-8,18,20,1,"#a94126");
