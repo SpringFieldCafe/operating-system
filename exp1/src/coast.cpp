@@ -311,3 +311,4 @@ void lighthouse(P &p,const Camera &cam, int tier) {
         if (z/33 != tier) continue;
         const V o=cam.project(ground,z);
         double r=(40.-.102*z)*cam.factor(z);
+        QLinearGradient paint(o-V(r*.7,r*.7),o+V(r*.7,r*.7));
