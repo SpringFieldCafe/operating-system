@@ -297,3 +297,4 @@ void lighthouse(P &p,const Camera &cam, int tier) {
         disc(p,o.x(),o.y(),r*cam.factor(z),r*cam.factor(z),color);
     };
     if (tier == 0) {
+        const V shade=cam.shadow(ground,200);
