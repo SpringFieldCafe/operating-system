@@ -293,3 +293,4 @@ void cottage(P &p,const Camera &cam) {
 void lighthouse(P &p,const Camera &cam, int tier) {
     const V ground(869,164);
     auto ring=[&](double z,double r,QColor color) {
+        V o=cam.project(ground,z);
