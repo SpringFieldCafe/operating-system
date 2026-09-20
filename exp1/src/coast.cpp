@@ -280,3 +280,4 @@ void cottage(P &p,const Camera &cam) {
         stroke(p,q+(g-q)*f,w+(h-w)*f,1.6,"#c54e35");
     }
     for(auto pt:{u,q}) stroke(p,pt,g,4,"#ffbd75");
+    for(auto pt:{v,w}) stroke(p,pt,h,4,"#fa8959");
