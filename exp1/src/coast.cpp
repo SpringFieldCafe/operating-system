@@ -298,3 +298,4 @@ void lighthouse(P &p,const Camera &cam, int tier) {
     };
     if (tier == 0) {
         const V shade=cam.shadow(ground,200);
+        QPainterPath shadow;
