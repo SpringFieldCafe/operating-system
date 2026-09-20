@@ -300,3 +300,4 @@ void lighthouse(P &p,const Camera &cam, int tier) {
         const V shade=cam.shadow(ground,200);
         QPainterPath shadow;
         shadow.moveTo(ground+V(-35,25));
+        shadow.lineTo(shade+V(-19,18));shadow.lineTo(shade+V(24,-16));
