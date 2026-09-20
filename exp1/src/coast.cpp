@@ -302,3 +302,4 @@ void lighthouse(P &p,const Camera &cam, int tier) {
         shadow.moveTo(ground+V(-35,25));
         shadow.lineTo(shade+V(-19,18));shadow.lineTo(shade+V(24,-16));
         shadow.lineTo(ground+V(35,-24));shadow.closeSubpath();
+        p.fillPath(shadow,QColor(35,80,65,69));
