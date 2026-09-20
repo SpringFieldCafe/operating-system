@@ -288,3 +288,4 @@ void cottage(P &p,const Camera &cam) {
     box(p,-9,-11,19,19,1,"#fff2cf");
     box(p,-5,-7,11,11,1,"#594c42");
     p.restore();
+}
