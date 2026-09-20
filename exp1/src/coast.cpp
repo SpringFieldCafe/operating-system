@@ -315,3 +315,4 @@ void lighthouse(P &p,const Camera &cam, int tier) {
         bool red=(z/33)%2;
         paint.setColorAt(0,red?"#ff7552":"#fff9d7");
         paint.setColorAt(1,red?"#bb3733":"#c9c5b1");
+        p.setPen(Qt::NoPen);
