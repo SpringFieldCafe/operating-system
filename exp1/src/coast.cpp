@@ -318,3 +318,4 @@ void lighthouse(P &p,const Camera &cam, int tier) {
         p.setPen(Qt::NoPen);
         p.setBrush(paint);
         p.drawEllipse(o,r,r);
+    }
