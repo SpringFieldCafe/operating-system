@@ -289,3 +289,5 @@ void cottage(P &p,const Camera &cam) {
     box(p,-5,-7,11,11,1,"#594c42");
     p.restore();
 }
+
+void lighthouse(P &p,const Camera &cam, int tier) {
