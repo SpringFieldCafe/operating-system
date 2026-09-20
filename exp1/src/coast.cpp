@@ -313,3 +313,4 @@ void lighthouse(P &p,const Camera &cam, int tier) {
         double r=(40.-.102*z)*cam.factor(z);
         QLinearGradient paint(o-V(r*.7,r*.7),o+V(r*.7,r*.7));
         bool red=(z/33)%2;
+        paint.setColorAt(0,red?"#ff7552":"#fff9d7");
