@@ -306,3 +306,4 @@ void lighthouse(P &p,const Camera &cam, int tier) {
         disc(p,shade.x(),shade.y(),26,26,QColor(35,80,65,69));
 
         ring(0,47,"#a99c79");ring(6,46,"#faffed");
+    }
