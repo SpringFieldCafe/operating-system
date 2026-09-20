@@ -276,3 +276,4 @@ void cottage(P &p,const Camera &cam) {
     poly(p,{w,q,g,h},"#e7613c"); poly(p,{q,u,g},"#ffb160");
     for (int i=1; i<10; ++i) {
         const double f=i*.1;
+        stroke(p,u+(g-u)*f,v+(h-v)*f,1.7,"#e77945");
