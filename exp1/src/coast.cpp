@@ -286,3 +286,4 @@ void cottage(P &p,const Camera &cam) {
     p.save();p.translate(chimney);p.rotate(heading);
     box(p,-11,-8,18,20,1,"#a94126");
     box(p,-9,-11,19,19,1,"#fff2cf");
+    box(p,-5,-7,11,11,1,"#594c42");
