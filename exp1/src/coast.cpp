@@ -291,3 +291,4 @@ void cottage(P &p,const Camera &cam) {
 }
 
 void lighthouse(P &p,const Camera &cam, int tier) {
+    const V ground(869,164);
