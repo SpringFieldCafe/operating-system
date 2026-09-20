@@ -296,3 +296,4 @@ void lighthouse(P &p,const Camera &cam, int tier) {
         V o=cam.project(ground,z);
         disc(p,o.x(),o.y(),r*cam.factor(z),r*cam.factor(z),color);
     };
+    if (tier == 0) {
