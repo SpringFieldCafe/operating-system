@@ -364,3 +364,4 @@ QImage sportsCar() {
         box(p,-48-d, -20-d,104+2*d,49+2*d,16,QColor(7,31,49,39));
     for (double x:{-39.,23.})
         for(double y:{-26.,18.}) box(p,x,y,21,8,3,"#152d3b");
+    box(p,-54,-21,108,44,12,"#632e36");
