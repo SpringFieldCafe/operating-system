@@ -358,3 +358,4 @@ QImage sportsCar() {
     img.fill(Qt::transparent);
     P p(&img);
     p.setRenderHint(P::Antialiasing);
+    p.translate(150,78);
