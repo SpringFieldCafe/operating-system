@@ -338,3 +338,5 @@ void lighthouse(P &p,const Camera &cam, int tier) {
     }
     ring(209,5,"#fee1a4");ring(213,3,"#25475b");
 }
+
+void trees(P &p,const Camera &cam,bool groundOnly) {
