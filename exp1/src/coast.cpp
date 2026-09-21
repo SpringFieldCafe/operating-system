@@ -333,3 +333,4 @@ void lighthouse(P &p,const Camera &cam, int tier) {
     V apex=cam.project(ground,208);
     for(int i=0;i<12;++i) {
         const double a=i*pi/6;
+        V l=ground+V(cos(a),sin(a))*23,r=ground+V(cos(a+pi/6),sin(a+pi/6))*23;
