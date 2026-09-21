@@ -324,3 +324,4 @@ void lighthouse(P &p,const Camera &cam, int tier) {
     ring(166,24,"#183848");
     for(int i=0;i<16;++i) {
         const double a=i*pi/8;
+        V pt=ground+V(cos(a),sin(a))*32;
