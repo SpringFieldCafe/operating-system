@@ -359,3 +359,4 @@ QImage sportsCar() {
     P p(&img);
     p.setRenderHint(P::Antialiasing);
     p.translate(150,78);
+    p.scale(2,2);
