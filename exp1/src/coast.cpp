@@ -335,3 +335,4 @@ void lighthouse(P &p,const Camera &cam, int tier) {
         const double a=i*pi/6;
         V l=ground+V(cos(a),sin(a))*23,r=ground+V(cos(a+pi/6),sin(a+pi/6))*23;
         poly(p,{cam.project(l,194),cam.project(r,194),apex},i%2?"#fa6246":"#d64236");
+    }
