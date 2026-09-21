@@ -343,3 +343,4 @@ void trees(P &p,const Camera &cam,bool groundOnly) {
     palm(p,cam,{492,59},.88,37,groundOnly);
     palm(p,cam,{560,68},.65,8,groundOnly);
     palm(p,cam,{992,117},1.09,12,groundOnly);
+    palm(p,cam,{1030,174},.81,67,groundOnly);
