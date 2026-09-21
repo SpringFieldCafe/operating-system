@@ -361,3 +361,4 @@ QImage sportsCar() {
     p.translate(150,78);
     p.scale(2,2);
     for (int d=0;d<5;++d)
+        box(p,-48-d, -20-d,104+2*d,49+2*d,16,QColor(7,31,49,39));
