@@ -326,3 +326,4 @@ void lighthouse(P &p,const Camera &cam, int tier) {
         const double a=i*pi/8;
         V pt=ground+V(cos(a),sin(a))*32;
         stroke(p,cam.project(pt,165),cam.project(pt,178),1.5,"#143d4a");
+    }
