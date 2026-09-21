@@ -357,3 +357,4 @@ QImage sportsCar() {
     QImage img(300,156,QImage::Format_ARGB32_Premultiplied);
     img.fill(Qt::transparent);
     P p(&img);
+    p.setRenderHint(P::Antialiasing);
