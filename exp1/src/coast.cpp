@@ -352,3 +352,5 @@ void trees(P &p,const Camera &cam,bool groundOnly) {
     palm(p,cam,{738,469},.96,51,groundOnly);
     palm(p,cam,{800,494},.73,22,groundOnly);
 }
+
+QImage sportsCar() {
