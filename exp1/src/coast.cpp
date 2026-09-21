@@ -319,3 +319,4 @@ void lighthouse(P &p,const Camera &cam, int tier) {
         p.setBrush(paint);
         p.drawEllipse(o,r,r);
     }
+    if (tier != 5) return;
