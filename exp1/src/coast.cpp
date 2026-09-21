@@ -340,3 +340,4 @@ void lighthouse(P &p,const Camera &cam, int tier) {
 }
 
 void trees(P &p,const Camera &cam,bool groundOnly) {
+    palm(p,cam,{492,59},.88,37,groundOnly);
