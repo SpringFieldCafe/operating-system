@@ -328,3 +328,4 @@ void lighthouse(P &p,const Camera &cam, int tier) {
         stroke(p,cam.project(pt,165),cam.project(pt,178),1.5,"#143d4a");
     }
     p.setBrush(Qt::NoBrush);p.setPen(QPen(QColor("#193d4b"),2));
+    p.drawEllipse(cam.project(ground,178),37,37);
