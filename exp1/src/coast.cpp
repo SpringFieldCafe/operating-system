@@ -365,3 +365,4 @@ QImage sportsCar() {
     for (double x:{-39.,23.})
         for(double y:{-26.,18.}) box(p,x,y,21,8,3,"#152d3b");
     box(p,-54,-21,108,44,12,"#632e36");
+    box(p,-55,-19,109,39,9,"#dadfdb");
