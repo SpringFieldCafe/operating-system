@@ -405,3 +405,4 @@ void boat(P &p, const Camera &cam,double t) {
     p.save();
     p.translate(pos);p.rotate(-28+3*sin(1.1*t));
     for(int j=0;j<3;++j) {
+        QPainterPath w(V(-19-j*5,42+j*7+sin(t*2)*2));
