@@ -402,3 +402,4 @@ QImage sportsCar() {
 
 void boat(P &p, const Camera &cam,double t) {
     V pos(144+7*sin(.55*t),378+5*sin(1.2*t));
+    p.save();
