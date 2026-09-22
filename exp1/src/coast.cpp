@@ -379,3 +379,4 @@ QImage sportsCar() {
         box(p,-51,y+1,3,4,1,"#ff9961");
     }
     for(int i=0;i<3;++i)
+        for(int y:{-15,10}) box(p,29+3*i,y,1.5,5,1,"#ae352f");
