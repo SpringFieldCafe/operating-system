@@ -372,3 +372,4 @@ QImage sportsCar() {
     red.setColorAt(.67,"#fb4838");red.setColorAt(1,"#d32e2e");
     box(p,-51,-23,103,45,12,red);
     for(int y:{-8,2}) box(p,-51,y,102,6,0,"#fff3cf");
+    for(int y:{-19,13}) {
