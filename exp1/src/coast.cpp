@@ -367,3 +367,4 @@ QImage sportsCar() {
     box(p,-54,-21,108,44,12,"#632e36");
     box(p,-55,-19,109,39,9,"#dadfdb");
     box(p,-51,-24,101,48,13,"#b73331");
+    QLinearGradient red(0,-24,0,22);
