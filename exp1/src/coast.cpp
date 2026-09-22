@@ -398,3 +398,6 @@ QImage sportsCar() {
     box(p,-54,-5,3,10,1,"#fff1b6");
     return img;
 }
+
+
+void boat(P &p, const Camera &cam,double t) {
