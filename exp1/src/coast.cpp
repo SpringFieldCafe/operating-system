@@ -388,3 +388,4 @@ QImage sportsCar() {
     box(p,-34,-19.5,58,39,10,"#ffc29a");
     box(p,-33,-18.5,56,37,9,"#152f41");
     QPainterPath glass(V(8,-15));
+    glass.cubicTo(25,-18,25,18,8,15);glass.lineTo(8,-15);
