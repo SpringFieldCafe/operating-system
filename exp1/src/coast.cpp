@@ -396,3 +396,4 @@ QImage sportsCar() {
     for(int y:{-8,2}) box(p,-22,y,31,6,0,"#fff5d6");
     stroke(p,{-17,-15},{6,-15},1.8,"#ffc193");
     box(p,-54,-5,3,10,1,"#fff1b6");
+    return img;
