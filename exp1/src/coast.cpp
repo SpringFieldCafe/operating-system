@@ -370,3 +370,4 @@ QImage sportsCar() {
     QLinearGradient red(0,-24,0,22);
     red.setColorAt(0,"#ffb078");red.setColorAt(.18,"#ff6246");
     red.setColorAt(.67,"#fb4838");red.setColorAt(1,"#d32e2e");
+    box(p,-51,-23,103,45,12,red);
