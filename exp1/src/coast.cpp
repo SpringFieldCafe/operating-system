@@ -409,3 +409,4 @@ void boat(P &p, const Camera &cam,double t) {
         w.quadTo(0,57+j*7,19+j*5,42+j*7);
         path(p,w,2,QColor(202,255,247,158-j*40));
     }
+    QPainterPath hull(V(0,-57));
