@@ -390,3 +390,4 @@ QImage sportsCar() {
     QPainterPath glass(V(8,-15));
     glass.cubicTo(25,-18,25,18,8,15);glass.lineTo(8,-15);
     p.fillPath(glass,QColor("#31617a"));
+    poly(p,{{10,-13},{16,-12},{21,-3},{20,3},{10,-6}},"#7db8c6");
