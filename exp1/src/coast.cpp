@@ -411,3 +411,4 @@ void boat(P &p, const Camera &cam,double t) {
     }
     QPainterPath hull(V(0,-57));
     hull.cubicTo(21,-34,25,-13,18,37);
+    hull.quadTo(0,42,-18,37);
