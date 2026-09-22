@@ -384,3 +384,4 @@ QImage sportsCar() {
         stroke(p,{14,side*19.},{12,side*27.},3,"#263f50");
         box(p,8,side*26-3,10,6,3,"#ee4131");
         stroke(p,{-41,side*20.},{37,side*20.},1.2,"#ffa882");
+    }
