@@ -404,3 +404,4 @@ void boat(P &p, const Camera &cam,double t) {
     V pos(144+7*sin(.55*t),378+5*sin(1.2*t));
     p.save();
     p.translate(pos);p.rotate(-28+3*sin(1.1*t));
+    for(int j=0;j<3;++j) {
