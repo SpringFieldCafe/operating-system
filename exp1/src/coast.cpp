@@ -455,3 +455,4 @@ void nature(P &p,const Camera &cam,double t) {
             path(p,q,3,"#fffef0");
         }
     }
+}
