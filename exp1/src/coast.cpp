@@ -432,3 +432,4 @@ void boat(P &p, const Camera &cam,double t) {
 
 void nature(P &p,const Camera &cam,double t) {
     p.save(); alongRoad(p);
+    for(int k=0;k<11;++k) {
