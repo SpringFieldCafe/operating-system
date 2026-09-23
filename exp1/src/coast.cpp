@@ -449,3 +449,4 @@ void nature(P &p,const Camera &cam,double t) {
         const double x=317+i*45+24*sin(.34*t+i*.25), y=434+(i==1?24:0)+10*cos(.66*t+i);
         const double wing=9+5*sin(3*t+i);
         for (double d:{-1.,1.}) {
+            QPainterPath q(V(x,y));
