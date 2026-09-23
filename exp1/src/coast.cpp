@@ -454,3 +454,4 @@ void nature(P &p,const Camera &cam,double t) {
             p.save();p.translate(6,12);path(p,q,3,QColor(9,106,133,109));p.restore();
             path(p,q,3,"#fffef0");
         }
+    }
