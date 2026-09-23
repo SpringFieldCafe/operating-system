@@ -435,3 +435,4 @@ void nature(P &p,const Camera &cam,double t) {
     for(int k=0;k<11;++k) {
         const double phase=t*1.5+k*1.9;
         path(p,foam(20+74*k,81+74*k,11+4*sin(phase),phase),3,QColor(255,255,251,197));
+        path(p,foam(46+74*k,88+74*k,21+4*sin(phase),phase),2,QColor(255,255,250,144));
