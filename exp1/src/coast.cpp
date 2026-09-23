@@ -422,3 +422,4 @@ void boat(P &p, const Camera &cam,double t) {
     for(int i=0;i<6;++i) stroke(p,{-12.,27.-i*4},{12.,27.-i*4},1,"#af6f48");
     disc(p,0,-32,7,8,"#94c7ca");
     box(p,-13,17,26,6,2,"#fef8e6");
+    p.restore();
