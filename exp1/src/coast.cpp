@@ -459,3 +459,4 @@ void nature(P &p,const Camera &cam,double t) {
 }
 
 Coast::Coast()
+    : landscape(Motion::width+180,Motion::height+100,QImage::Format_RGB32), car(sportsCar()) {
