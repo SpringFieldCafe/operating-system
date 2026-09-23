@@ -438,3 +438,4 @@ void nature(P &p,const Camera &cam,double t) {
         path(p,foam(46+74*k,88+74*k,21+4*sin(phase),phase),2,QColor(255,255,250,144));
     }
     p.restore();
+    for(int i=0;i<75;++i) {
