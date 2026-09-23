@@ -428,3 +428,4 @@ void boat(P &p, const Camera &cam,double t) {
     box(p,-12,-13,24,25,6,"#f3faf1");
     box(p,-9,-9,18,7,2,"#6ec7d5");
     p.restore();
+}
