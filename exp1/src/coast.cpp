@@ -414,3 +414,4 @@ void boat(P &p, const Camera &cam,double t) {
     hull.quadTo(0,42,-18,37);
     hull.cubicTo(-25,-13,-21,-34,0,-57);
     p.translate(6,3);
+    p.fillPath(hull,QColor(0,78,113,100));
