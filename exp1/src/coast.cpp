@@ -445,3 +445,4 @@ void nature(P &p,const Camera &cam,double t) {
         stroke(p,{x,y},{x+4+a*13,y},1+a,QColor(210,255,253,50+int(132*a)));
     }
     boat(p,cam,t);
+    for(int i=0;i<3;++i) {
