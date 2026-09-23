@@ -419,3 +419,4 @@ void boat(P &p, const Camera &cam,double t) {
     p.fillPath(hull,QColor("#fffbe6"));
     path(p,hull,2,"#d2dfc8");
     box(p,-14,-12,28,46,4,"#dc9760");
+    for(int i=0;i<6;++i) stroke(p,{-12.,27.-i*4},{12.,27.-i*4},1,"#af6f48");
