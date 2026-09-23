@@ -441,3 +441,4 @@ void nature(P &p,const Camera &cam,double t) {
     for(int i=0;i<75;++i) {
         double x=std::fmod(51.*i+7.*i*i,650.), y=std::fmod(139.*i,275.)+238;
         if(y<250+.43*x)continue;
+        const double a=.5+.5*sin(2*t+i*5.);
