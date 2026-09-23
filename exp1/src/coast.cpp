@@ -426,3 +426,4 @@ void boat(P &p, const Camera &cam,double t) {
     p.save();p.translate(cam.project(pos,12));p.rotate(-28+3*sin(1.1*t));
     box(p,-15,-20,30,30,9,"#15506a");
     box(p,-12,-13,24,25,6,"#f3faf1");
+    box(p,-9,-9,18,7,2,"#6ec7d5");
