@@ -450,3 +450,4 @@ void nature(P &p,const Camera &cam,double t) {
         const double wing=9+5*sin(3*t+i);
         for (double d:{-1.,1.}) {
             QPainterPath q(V(x,y));
+            q.quadTo(x+7*d,y-wing,x+16*d,y-wing*.7);
