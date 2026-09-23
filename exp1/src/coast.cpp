@@ -446,3 +446,4 @@ void nature(P &p,const Camera &cam,double t) {
     }
     boat(p,cam,t);
     for(int i=0;i<3;++i) {
+        const double x=317+i*45+24*sin(.34*t+i*.25), y=434+(i==1?24:0)+10*cos(.66*t+i);
