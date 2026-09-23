@@ -439,3 +439,4 @@ void nature(P &p,const Camera &cam,double t) {
     }
     p.restore();
     for(int i=0;i<75;++i) {
+        double x=std::fmod(51.*i+7.*i*i,650.), y=std::fmod(139.*i,275.)+238;
