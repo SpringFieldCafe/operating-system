@@ -416,3 +416,4 @@ void boat(P &p, const Camera &cam,double t) {
     p.translate(6,3);
     p.fillPath(hull,QColor(0,78,113,100));
     p.translate(-6,-3);
+    p.fillPath(hull,QColor("#fffbe6"));
