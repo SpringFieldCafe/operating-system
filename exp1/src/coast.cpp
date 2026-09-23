@@ -429,3 +429,5 @@ void boat(P &p, const Camera &cam,double t) {
     box(p,-9,-9,18,7,2,"#6ec7d5");
     p.restore();
 }
+
+void nature(P &p,const Camera &cam,double t) {
