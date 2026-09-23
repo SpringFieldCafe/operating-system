@@ -418,3 +418,4 @@ void boat(P &p, const Camera &cam,double t) {
     p.translate(-6,-3);
     p.fillPath(hull,QColor("#fffbe6"));
     path(p,hull,2,"#d2dfc8");
+    box(p,-14,-12,28,46,4,"#dc9760");
