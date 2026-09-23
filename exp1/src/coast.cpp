@@ -444,3 +444,4 @@ void nature(P &p,const Camera &cam,double t) {
         const double a=.5+.5*sin(2*t+i*5.);
         stroke(p,{x,y},{x+4+a*13,y},1+a,QColor(210,255,253,50+int(132*a)));
     }
+    boat(p,cam,t);
