@@ -456,3 +456,4 @@ void nature(P &p,const Camera &cam,double t) {
         }
     }
 }
+}
