@@ -452,3 +452,4 @@ void nature(P &p,const Camera &cam,double t) {
             QPainterPath q(V(x,y));
             q.quadTo(x+7*d,y-wing,x+16*d,y-wing*.7);
             p.save();p.translate(6,12);path(p,q,3,QColor(9,106,133,109));p.restore();
+            path(p,q,3,"#fffef0");
