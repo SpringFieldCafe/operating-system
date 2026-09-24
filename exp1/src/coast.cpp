@@ -468,3 +468,4 @@ Coast::Coast()
     coastLine(p,rng);
     road(p,rng);
     ground(p,rng);
+    Camera fixed(.5);
