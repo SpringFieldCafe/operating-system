@@ -481,3 +481,4 @@ Coast::Coast()
         layers.append({sprite, bbox.topLeft(), z});
     };
     layer({535,-40,295,249},55,[&](P &a){cottage(a,fixed);});
+    for (int i=0;i<=5;++i) {
