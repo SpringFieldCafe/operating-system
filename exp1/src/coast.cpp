@@ -497,3 +497,4 @@ void Coast::draw(QPainter &p, const Motion &m) const {
     for(const Layer &layer: layers)
         p.drawImage(layer.origin + cam.offset*(1-cam.factor(layer.height)),layer.image);
     p.translate(V(m.x(),m.y())+cam.offset);
+    p.rotate(heading);
