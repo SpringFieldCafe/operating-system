@@ -500,3 +500,4 @@ void Coast::draw(QPainter &p, const Motion &m) const {
     p.rotate(heading);
     for(int i=0;i<3;++i) {
         double y=(i-1)*13;
+        const double len=(8.+m.gear*5)*(1+.19*sin(12*m.seconds()+i*3));
