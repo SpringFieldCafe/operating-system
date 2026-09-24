@@ -502,3 +502,4 @@ void Coast::draw(QPainter &p, const Motion &m) const {
         double y=(i-1)*13;
         const double len=(8.+m.gear*5)*(1+.19*sin(12*m.seconds()+i*3));
         stroke(p,{-64-len,y},{-61.,y},2,QColor(255,252,222,146));
+    }
