@@ -476,3 +476,4 @@ Coast::Coast()
         QPainter painter(&sprite);
         painter.setRenderHint(P::Antialiasing);
         painter.translate(-bbox.topLeft());
+        draw(painter);
