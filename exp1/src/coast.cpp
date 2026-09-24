@@ -493,3 +493,4 @@ void Coast::draw(QPainter &p, const Motion &m) const {
     p.setRenderHint(P::SmoothPixmapTransform);
     p.translate(-cam.offset);
     p.drawImage(V(-90,-50),landscape);
+    nature(p,cam,m.seconds());
