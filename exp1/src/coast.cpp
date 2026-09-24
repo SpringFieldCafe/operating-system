@@ -499,3 +499,4 @@ void Coast::draw(QPainter &p, const Motion &m) const {
     p.translate(V(m.x(),m.y())+cam.offset);
     p.rotate(heading);
     for(int i=0;i<3;++i) {
+        double y=(i-1)*13;
