@@ -469,3 +469,4 @@ Coast::Coast()
     road(p,rng);
     ground(p,rng);
     Camera fixed(.5);
+    trees(p,fixed,true);
