@@ -484,3 +484,4 @@ Coast::Coast()
     for (int i=0;i<=5;++i) {
         layer({790,60,242,270},i==5?185:i*33+15,
               [&](P &a){lighthouse(a,fixed,i);});
+    }
