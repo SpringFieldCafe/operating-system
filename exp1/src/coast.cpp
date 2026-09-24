@@ -478,3 +478,4 @@ Coast::Coast()
         painter.translate(-bbox.topLeft());
         draw(painter);
         painter.end();
+        layers.append({sprite, bbox.topLeft(), z});
