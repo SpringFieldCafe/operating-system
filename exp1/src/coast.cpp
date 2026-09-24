@@ -467,3 +467,4 @@ Coast::Coast()
     p.translate(90,50);
     coastLine(p,rng);
     road(p,rng);
+    ground(p,rng);
