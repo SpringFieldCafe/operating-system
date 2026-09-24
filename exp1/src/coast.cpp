@@ -477,3 +477,4 @@ Coast::Coast()
         painter.setRenderHint(P::Antialiasing);
         painter.translate(-bbox.topLeft());
         draw(painter);
+        painter.end();
