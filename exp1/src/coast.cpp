@@ -464,3 +464,4 @@ Coast::Coast()
     P p(&landscape);
     p.setRenderHint(P::Antialiasing);
     QRandomGenerator rng(47);
+    p.translate(90,50);
