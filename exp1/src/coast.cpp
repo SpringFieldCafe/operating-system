@@ -503,3 +503,4 @@ void Coast::draw(QPainter &p, const Motion &m) const {
         const double len=(8.+m.gear*5)*(1+.19*sin(12*m.seconds()+i*3));
         stroke(p,{-64-len,y},{-61.,y},2,QColor(255,252,222,146));
     }
+    p.drawImage(QRectF(-75,-39,150,78),car);
