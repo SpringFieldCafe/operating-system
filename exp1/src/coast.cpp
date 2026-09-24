@@ -463,3 +463,4 @@ Coast::Coast()
     landscape.fill(QColor("#a6db79"));
     P p(&landscape);
     p.setRenderHint(P::Antialiasing);
+    QRandomGenerator rng(47);
