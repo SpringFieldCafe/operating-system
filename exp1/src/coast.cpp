@@ -505,3 +505,5 @@ void Coast::draw(QPainter &p, const Motion &m) const {
     }
     p.drawImage(QRectF(-75,-39,150,78),car);
 }
+
+QIcon Coast::icon() {
