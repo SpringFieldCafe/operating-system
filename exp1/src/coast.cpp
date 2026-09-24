@@ -465,3 +465,4 @@ Coast::Coast()
     p.setRenderHint(P::Antialiasing);
     QRandomGenerator rng(47);
     p.translate(90,50);
+    coastLine(p,rng);
