@@ -475,3 +475,4 @@ Coast::Coast()
         sprite.fill(Qt::transparent);
         QPainter painter(&sprite);
         painter.setRenderHint(P::Antialiasing);
+        painter.translate(-bbox.topLeft());
