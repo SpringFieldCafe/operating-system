@@ -473,3 +473,4 @@ Coast::Coast()
     auto layer=[&](QRect bbox,double z,auto draw) {
         QImage sprite(bbox.size(),QImage::Format_ARGB32_Premultiplied);
         sprite.fill(Qt::transparent);
+        QPainter painter(&sprite);
