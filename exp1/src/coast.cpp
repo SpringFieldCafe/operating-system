@@ -471,3 +471,4 @@ Coast::Coast()
     Camera fixed(.5);
     trees(p,fixed,true);
     auto layer=[&](QRect bbox,double z,auto draw) {
+        QImage sprite(bbox.size(),QImage::Format_ARGB32_Premultiplied);
