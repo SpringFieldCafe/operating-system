@@ -470,3 +470,4 @@ Coast::Coast()
     ground(p,rng);
     Camera fixed(.5);
     trees(p,fixed,true);
+    auto layer=[&](QRect bbox,double z,auto draw) {
