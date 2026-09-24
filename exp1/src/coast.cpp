@@ -508,3 +508,4 @@ void Coast::draw(QPainter &p, const Motion &m) const {
 
 QIcon Coast::icon() {
     QPixmap icon(96,96);
+    icon.fill(Qt::transparent);
