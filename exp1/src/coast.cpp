@@ -474,3 +474,4 @@ Coast::Coast()
         QImage sprite(bbox.size(),QImage::Format_ARGB32_Premultiplied);
         sprite.fill(Qt::transparent);
         QPainter painter(&sprite);
+        painter.setRenderHint(P::Antialiasing);
