@@ -487,3 +487,5 @@ Coast::Coast()
     }
     layer({-90,-50,1300,620},76,[&](P &a){trees(a,fixed,false);});
 }
+
+void Coast::draw(QPainter &p, const Motion &m) const {
