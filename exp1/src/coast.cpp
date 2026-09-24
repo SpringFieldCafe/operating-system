@@ -485,3 +485,4 @@ Coast::Coast()
         layer({790,60,242,270},i==5?185:i*33+15,
               [&](P &a){lighthouse(a,fixed,i);});
     }
+    layer({-90,-50,1300,620},76,[&](P &a){trees(a,fixed,false);});
