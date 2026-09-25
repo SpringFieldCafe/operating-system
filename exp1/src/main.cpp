@@ -8,3 +8,4 @@
 #include <QPushButton>
 #include <QShortcut>
 #include <QSocketNotifier>
+#include <QSystemTrayIcon>
