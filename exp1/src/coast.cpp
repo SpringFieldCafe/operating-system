@@ -519,3 +519,4 @@ QIcon Coast::icon() {
     }
     p.end();
     return QIcon(icon);
+}
