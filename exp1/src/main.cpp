@@ -3,3 +3,4 @@
 #include <QButtonGroup>
 #include <QCloseEvent>
 #include <QFile>
+#include <QFontDatabase>
