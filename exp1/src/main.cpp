@@ -35,3 +35,4 @@ void label(QPainter &p, int x, int y, const QString &s, int size,
     p.setFont(uiFont(size, bold, digits));
     p.setPen(color);
     p.drawText(x, y, s);
+}
