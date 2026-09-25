@@ -31,3 +31,4 @@ QFont uiFont(int size, bool bold = false, bool digits = false) {
 }
 
 void label(QPainter &p, int x, int y, const QString &s, int size,
+           QColor color, bool bold = false, bool digits = false) {
