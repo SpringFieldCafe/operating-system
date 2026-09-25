@@ -27,3 +27,4 @@ QFont uiFont(int size, bool bold = false, bool digits = false) {
     if (digits) f.setFamily("DejaVu Sans");
     f.setPixelSize(size);
     f.setBold(bold);
+    return f;
