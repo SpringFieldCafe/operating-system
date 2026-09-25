@@ -518,3 +518,4 @@ QIcon Coast::icon() {
         path(p,w,12,"#006f70");path(p,w,6,y==48?"#fff4cd":"#6ae8d1");
     }
     p.end();
+    return QIcon(icon);
