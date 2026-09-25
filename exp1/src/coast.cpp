@@ -510,3 +510,4 @@ QIcon Coast::icon() {
     QPixmap icon(96,96);
     icon.fill(Qt::transparent);
     P p(&icon); p.setRenderHint(P::Antialiasing);
+    box(p,0,0,96,96,24,"#006f70");
