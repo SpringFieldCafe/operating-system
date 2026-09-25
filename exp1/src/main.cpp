@@ -29,3 +29,5 @@ QFont uiFont(int size, bool bold = false, bool digits = false) {
     f.setBold(bold);
     return f;
 }
+
+void label(QPainter &p, int x, int y, const QString &s, int size,
