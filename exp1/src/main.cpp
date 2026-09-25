@@ -9,3 +9,4 @@
 #include <QShortcut>
 #include <QSocketNotifier>
 #include <QSystemTrayIcon>
+#include <algorithm>
