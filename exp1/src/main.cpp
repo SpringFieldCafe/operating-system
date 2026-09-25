@@ -11,3 +11,4 @@
 #include <QSystemTrayIcon>
 #include <algorithm>
 #include <cerrno>
+#include <iostream>
