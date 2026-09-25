@@ -515,3 +515,4 @@ QIcon Coast::icon() {
     for(int y:{48,64}) {
         QPainterPath w(V(13,y));
         w.cubicTo(36,y-16,58,y+16,83,y);
+        path(p,w,12,"#006f70");path(p,w,6,y==48?"#fff4cd":"#6ae8d1");
