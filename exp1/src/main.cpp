@@ -18,3 +18,4 @@
 
 namespace {
 constexpr int top = 60, bottom = top + Motion::height;
+constexpr int windowHeight = bottom + 96;
