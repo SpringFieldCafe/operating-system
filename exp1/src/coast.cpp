@@ -512,3 +512,4 @@ QIcon Coast::icon() {
     P p(&icon); p.setRenderHint(P::Antialiasing);
     box(p,0,0,96,96,24,"#006f70");
     disc(p,48,41,24,24,"#ffb24a");
+    for(int y:{48,64}) {
