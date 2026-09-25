@@ -23,3 +23,4 @@ constexpr auto ink = "#133745";
 constexpr auto muted = "#53727c";
 
 QFont uiFont(int size, bool bold = false, bool digits = false) {
+    auto f = QApplication::font();
