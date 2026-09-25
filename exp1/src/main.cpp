@@ -10,3 +10,4 @@
 #include <QSocketNotifier>
 #include <QSystemTrayIcon>
 #include <algorithm>
+#include <cerrno>
