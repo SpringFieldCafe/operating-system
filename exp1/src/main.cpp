@@ -6,3 +6,4 @@
 #include <QFontDatabase>
 #include <QMenu>
 #include <QPushButton>
+#include <QShortcut>
