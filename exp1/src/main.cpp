@@ -17,3 +17,4 @@
 #include <unistd.h>
 
 namespace {
+constexpr int top = 60, bottom = top + Motion::height;
