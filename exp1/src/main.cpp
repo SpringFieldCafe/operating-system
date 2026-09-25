@@ -26,3 +26,4 @@ QFont uiFont(int size, bool bold = false, bool digits = false) {
     auto f = QApplication::font();
     if (digits) f.setFamily("DejaVu Sans");
     f.setPixelSize(size);
+    f.setBold(bold);
