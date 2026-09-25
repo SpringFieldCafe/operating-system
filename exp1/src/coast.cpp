@@ -513,3 +513,4 @@ QIcon Coast::icon() {
     box(p,0,0,96,96,24,"#006f70");
     disc(p,48,41,24,24,"#ffb24a");
     for(int y:{48,64}) {
+        QPainterPath w(V(13,y));
