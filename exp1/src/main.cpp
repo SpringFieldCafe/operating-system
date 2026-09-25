@@ -28,3 +28,4 @@ QFont uiFont(int size, bool bold = false, bool digits = false) {
     f.setPixelSize(size);
     f.setBold(bold);
     return f;
+}
