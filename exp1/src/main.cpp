@@ -7,3 +7,4 @@
 #include <QMenu>
 #include <QPushButton>
 #include <QShortcut>
+#include <QSocketNotifier>
