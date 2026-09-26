@@ -83,3 +83,4 @@ class Drive : public QWidget {
         const auto previousLap = m.laps();
         m.advance(Motion::now());
         m.ticks += count;
+        ++m.callbacks;
