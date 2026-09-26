@@ -48,3 +48,4 @@ class Drive : public QWidget {
     Motion m;
     QSystemTrayIcon tray{Coast::icon(), this};
     QMenu menu;
+    QPushButton *details;
