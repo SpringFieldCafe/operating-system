@@ -61,3 +61,4 @@ class Drive : public QWidget {
             + QByteArray::number(m.kmh()) + ',' + QByteArray::number(m.distance) + ','
             + QByteArray::number(m.laps()) + ',' + QByteArray::number(m.x(), 'f', 3) + ','
             + QByteArray::number(m.y(), 'f', 3) + ',' + QByteArray::number(m.ticks) + ','
+            + QByteArray::number(m.callbacks) + ',' + QByteArray::number(m.paints) + ','
