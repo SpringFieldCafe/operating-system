@@ -42,3 +42,5 @@ QString durationText(Motion::I64 ns) {
     return QString("%1:%2.%3").arg(tenths / 600, 2, 10, QChar('0'))
         .arg(tenths / 10 % 60, 2, 10, QChar('0')).arg(tenths % 10);
 }
+
+class Drive : public QWidget {
