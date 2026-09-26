@@ -63,3 +63,4 @@ class Drive : public QWidget {
             + QByteArray::number(m.y(), 'f', 3) + ',' + QByteArray::number(m.ticks) + ','
             + QByteArray::number(m.callbacks) + ',' + QByteArray::number(m.paints) + ','
             + QByteArray::number(m.maxBatch) + ',' + QByteArray::number(m.hidden) + ','
+            + QByteArray::number(m.background) + ',' + QByteArray::number(r.center().x()) + ','
