@@ -39,3 +39,4 @@ void label(QPainter &p, int x, int y, const QString &s, int size,
 
 QString durationText(Motion::I64 ns) {
     const auto tenths = ns / 100'000'000;
+    return QString("%1:%2.%3").arg(tenths / 600, 2, 10, QChar('0'))
