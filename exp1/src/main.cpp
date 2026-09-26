@@ -59,3 +59,4 @@ class Drive : public QWidget {
         const auto r = tray.geometry();
         const QByteArray line = QByteArray(event) + ',' + QByteArray::number(m.elapsed) + ','
             + QByteArray::number(m.kmh()) + ',' + QByteArray::number(m.distance) + ','
+            + QByteArray::number(m.laps()) + ',' + QByteArray::number(m.x(), 'f', 3) + ','
