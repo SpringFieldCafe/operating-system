@@ -81,3 +81,4 @@ class Drive : public QWidget {
             return;
         }
         const auto previousLap = m.laps();
+        m.advance(Motion::now());
