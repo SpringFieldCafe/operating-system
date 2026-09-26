@@ -49,3 +49,4 @@ class Drive : public QWidget {
     QSystemTrayIcon tray{Coast::icon(), this};
     QMenu menu;
     QPushButton *details;
+    QFile log;
