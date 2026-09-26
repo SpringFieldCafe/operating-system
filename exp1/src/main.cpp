@@ -57,3 +57,4 @@ class Drive : public QWidget {
 
     void record(const char *event) {
         const auto r = tray.geometry();
+        const QByteArray line = QByteArray(event) + ',' + QByteArray::number(m.elapsed) + ','
