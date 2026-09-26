@@ -74,3 +74,4 @@ class Drive : public QWidget {
     void onTick() {
         std::uint64_t count;
         const ssize_t n = ::read(fd, &count, sizeof count);
+        if (n < 0 && (errno == EAGAIN || errno == EINTR)) return;
