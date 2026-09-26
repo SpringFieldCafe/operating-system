@@ -54,3 +54,5 @@ class Drive : public QWidget {
     Motion::I64 lastSample = 0, lastTrayCheck = 0, hiddenAt = 0;
     bool trayReady = false, exiting = false;
     QString warning;
+
+    void record(const char *event) {
