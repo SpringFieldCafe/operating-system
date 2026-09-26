@@ -47,3 +47,4 @@ class Drive : public QWidget {
     Coast coast;
     Motion m;
     QSystemTrayIcon tray{Coast::icon(), this};
+    QMenu menu;
