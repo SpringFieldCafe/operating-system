@@ -78,3 +78,4 @@ class Drive : public QWidget {
         if (n != sizeof count) {
             qCritical("timerfd read failed");
             QApplication::exit(3);
+            return;
