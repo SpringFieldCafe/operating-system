@@ -68,3 +68,4 @@ class Drive : public QWidget {
         if (log.write(line) != line.size() || !log.flush()) {
             qCritical("CSV write failed");
             QApplication::exit(2);
+        }
