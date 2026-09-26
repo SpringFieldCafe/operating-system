@@ -52,3 +52,4 @@ class Drive : public QWidget {
     QFile log;
     int fd = -1;
     Motion::I64 lastSample = 0, lastTrayCheck = 0, hiddenAt = 0;
+    bool trayReady = false, exiting = false;
