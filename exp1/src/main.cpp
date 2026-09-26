@@ -69,3 +69,4 @@ class Drive : public QWidget {
             qCritical("CSV write failed");
             QApplication::exit(2);
         }
+    }
