@@ -45,3 +45,4 @@ QString durationText(Motion::I64 ns) {
 
 class Drive : public QWidget {
     Coast coast;
+    Motion m;
