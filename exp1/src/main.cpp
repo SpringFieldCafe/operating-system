@@ -84,3 +84,4 @@ class Drive : public QWidget {
         m.advance(Motion::now());
         m.ticks += count;
         ++m.callbacks;
+        m.maxBatch = std::max(m.maxBatch, count);
