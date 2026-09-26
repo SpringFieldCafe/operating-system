@@ -56,3 +56,4 @@ class Drive : public QWidget {
     QString warning;
 
     void record(const char *event) {
+        const auto r = tray.geometry();
