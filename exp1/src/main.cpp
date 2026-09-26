@@ -73,3 +73,4 @@ class Drive : public QWidget {
 
     void onTick() {
         std::uint64_t count;
+        const ssize_t n = ::read(fd, &count, sizeof count);
