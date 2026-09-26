@@ -50,3 +50,4 @@ class Drive : public QWidget {
     QMenu menu;
     QPushButton *details;
     QFile log;
+    int fd = -1;
