@@ -80,3 +80,4 @@ class Drive : public QWidget {
             QApplication::exit(3);
             return;
         }
+        const auto previousLap = m.laps();
