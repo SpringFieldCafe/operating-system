@@ -76,3 +76,4 @@ class Drive : public QWidget {
         const ssize_t n = ::read(fd, &count, sizeof count);
         if (n < 0 && (errno == EAGAIN || errno == EINTR)) return;
         if (n != sizeof count) {
+            qCritical("timerfd read failed");
