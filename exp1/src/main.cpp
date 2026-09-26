@@ -72,3 +72,4 @@ class Drive : public QWidget {
     }
 
     void onTick() {
+        std::uint64_t count;
