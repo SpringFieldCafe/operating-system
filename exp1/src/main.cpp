@@ -79,3 +79,4 @@ class Drive : public QWidget {
             qCritical("timerfd read failed");
             QApplication::exit(3);
             return;
+        }
