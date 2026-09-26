@@ -70,3 +70,5 @@ class Drive : public QWidget {
             QApplication::exit(2);
         }
     }
+
+    void onTick() {
