@@ -65,3 +65,4 @@ class Drive : public QWidget {
             + QByteArray::number(m.maxBatch) + ',' + QByteArray::number(m.hidden) + ','
             + QByteArray::number(m.background) + ',' + QByteArray::number(r.center().x()) + ','
             + QByteArray::number(r.center().y()) + '\n';
+        if (log.write(line) != line.size() || !log.flush()) {
