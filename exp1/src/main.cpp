@@ -36,3 +36,5 @@ void label(QPainter &p, int x, int y, const QString &s, int size,
     p.setPen(color);
     p.drawText(x, y, s);
 }
+
+QString durationText(Motion::I64 ns) {
