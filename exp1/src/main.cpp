@@ -116,3 +116,4 @@ class Drive : public QWidget {
             return;
         }
         warning.clear();
+        m.advance(Motion::now());
