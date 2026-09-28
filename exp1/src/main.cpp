@@ -112,3 +112,4 @@ class Drive : public QWidget {
         if (m.hidden) return;
         if (!QSystemTrayIcon::isSystemTrayAvailable()) {
             warning = "无托盘 · Ctrl+Q 退出";
+            update();
