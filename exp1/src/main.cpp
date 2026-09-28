@@ -128,3 +128,4 @@ class Drive : public QWidget {
     void restore() {
         if (!m.hidden) return;
         m.advance(Motion::now());
+        m.hidden = false;
