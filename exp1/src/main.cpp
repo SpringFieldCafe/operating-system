@@ -121,3 +121,4 @@ class Drive : public QWidget {
         m.hidden = true;
         trayReady = false;
         tray.show();
+        hide();
