@@ -90,3 +90,4 @@ class Drive : public QWidget {
             record("sample");
             lastSample = m.elapsed;
         }
+        if (!m.hidden) {
