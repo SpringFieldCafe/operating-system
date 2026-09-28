@@ -108,3 +108,4 @@ class Drive : public QWidget {
 
     void closeEvent(QCloseEvent *e) override {
         if (exiting) { e->accept(); return; }
+        e->ignore();
