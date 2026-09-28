@@ -95,3 +95,4 @@ class Drive : public QWidget {
             return;
         }
         if (m.elapsed - lastTrayCheck >= Motion::second / 5) {
+            lastTrayCheck = m.elapsed;
