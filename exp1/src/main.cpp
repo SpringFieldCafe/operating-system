@@ -86,3 +86,4 @@ class Drive : public QWidget {
         ++m.callbacks;
         m.maxBatch = std::max(m.maxBatch, count);
         if (previousLap != m.laps()) record("lap");
+        if (m.elapsed - lastSample >= Motion::second / 10) {
