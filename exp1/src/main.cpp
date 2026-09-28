@@ -89,3 +89,4 @@ class Drive : public QWidget {
         if (m.elapsed - lastSample >= Motion::second / 10) {
             record("sample");
             lastSample = m.elapsed;
+        }
