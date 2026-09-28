@@ -102,3 +102,4 @@ class Drive : public QWidget {
             } else if (trayReady || m.elapsed - hiddenAt > Motion::second * 3) {
                 warning = "托盘断开";
                 restore();
+            }
