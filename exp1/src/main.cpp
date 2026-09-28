@@ -130,3 +130,4 @@ class Drive : public QWidget {
         m.advance(Motion::now());
         m.hidden = false;
         tray.hide();
+        showNormal();
