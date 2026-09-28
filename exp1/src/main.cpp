@@ -94,3 +94,4 @@ class Drive : public QWidget {
             if (!isMinimized()) update();
             return;
         }
+        if (m.elapsed - lastTrayCheck >= Motion::second / 5) {
