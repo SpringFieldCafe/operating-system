@@ -115,3 +115,4 @@ class Drive : public QWidget {
             update();
             return;
         }
+        warning.clear();
