@@ -103,3 +103,4 @@ class Drive : public QWidget {
                 warning = "托盘断开";
                 restore();
             }
+        }
