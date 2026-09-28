@@ -101,3 +101,4 @@ class Drive : public QWidget {
                 tray.setToolTip(QString("海岸公路 · %1 圈").arg(m.laps()));
             } else if (trayReady || m.elapsed - hiddenAt > Motion::second * 3) {
                 warning = "托盘断开";
+                restore();
