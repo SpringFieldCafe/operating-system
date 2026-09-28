@@ -92,3 +92,4 @@ class Drive : public QWidget {
         }
         if (!m.hidden) {
             if (!isMinimized()) update();
+            return;
