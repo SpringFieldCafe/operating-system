@@ -104,3 +104,4 @@ class Drive : public QWidget {
                 restore();
             }
         }
+    }
