@@ -110,3 +110,4 @@ class Drive : public QWidget {
         if (exiting) { e->accept(); return; }
         e->ignore();
         if (m.hidden) return;
+        if (!QSystemTrayIcon::isSystemTrayAvailable()) {
