@@ -105,3 +105,5 @@ class Drive : public QWidget {
             }
         }
     }
+
+    void closeEvent(QCloseEvent *e) override {
