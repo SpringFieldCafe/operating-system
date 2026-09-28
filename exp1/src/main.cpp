@@ -119,3 +119,4 @@ class Drive : public QWidget {
         m.advance(Motion::now());
         lastTrayCheck = hiddenAt = m.elapsed;
         m.hidden = true;
+        trayReady = false;
