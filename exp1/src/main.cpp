@@ -91,3 +91,4 @@ class Drive : public QWidget {
             lastSample = m.elapsed;
         }
         if (!m.hidden) {
+            if (!isMinimized()) update();
