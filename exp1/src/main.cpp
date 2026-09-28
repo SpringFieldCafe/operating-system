@@ -96,3 +96,4 @@ class Drive : public QWidget {
         }
         if (m.elapsed - lastTrayCheck >= Motion::second / 5) {
             lastTrayCheck = m.elapsed;
+            if (QSystemTrayIcon::isSystemTrayAvailable() && !tray.geometry().isEmpty()) {
