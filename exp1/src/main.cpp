@@ -129,3 +129,4 @@ class Drive : public QWidget {
         if (!m.hidden) return;
         m.advance(Motion::now());
         m.hidden = false;
+        tray.hide();
