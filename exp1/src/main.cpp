@@ -126,3 +126,4 @@ class Drive : public QWidget {
     }
 
     void restore() {
+        if (!m.hidden) return;
