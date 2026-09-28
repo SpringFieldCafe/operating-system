@@ -114,3 +114,4 @@ class Drive : public QWidget {
             warning = "无托盘 · Ctrl+Q 退出";
             update();
             return;
+        }
