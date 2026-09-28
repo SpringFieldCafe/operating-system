@@ -99,3 +99,4 @@ class Drive : public QWidget {
             if (QSystemTrayIcon::isSystemTrayAvailable() && !tray.geometry().isEmpty()) {
                 if (!trayReady) { trayReady = true; record("tray_ready"); }
                 tray.setToolTip(QString("海岸公路 · %1 圈").arg(m.laps()));
+            } else if (trayReady || m.elapsed - hiddenAt > Motion::second * 3) {
