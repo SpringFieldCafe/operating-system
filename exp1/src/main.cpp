@@ -85,3 +85,4 @@ class Drive : public QWidget {
         m.ticks += count;
         ++m.callbacks;
         m.maxBatch = std::max(m.maxBatch, count);
+        if (previousLap != m.laps()) record("lap");
