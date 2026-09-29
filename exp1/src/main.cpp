@@ -144,3 +144,5 @@ class Drive : public QWidget {
         tray.hide();
         QApplication::quit();
     }
+
+    void stats(QPainter &p) {
