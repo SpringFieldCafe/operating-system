@@ -146,3 +146,4 @@ class Drive : public QWidget {
     }
 
     void stats(QPainter &p) {
+        p.setPen(Qt::NoPen);
