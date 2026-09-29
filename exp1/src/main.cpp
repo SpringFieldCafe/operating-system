@@ -141,3 +141,4 @@ class Drive : public QWidget {
         exiting = true;
         m.advance(Motion::now());
         record("exit");
+        tray.hide();
