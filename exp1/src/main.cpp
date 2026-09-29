@@ -173,3 +173,4 @@ class Drive : public QWidget {
         p.save();
         p.translate(0,top);
         p.setClipRect(0,0,Motion::width,Motion::height);
+        coast.draw(p, m);
