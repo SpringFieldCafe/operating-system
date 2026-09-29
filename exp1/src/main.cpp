@@ -151,3 +151,4 @@ class Drive : public QWidget {
         p.drawRoundedRect(QRectF(840,top+14,256,137), 14, 14);
         int y = top+52;
         auto row = [&](const QString &title, const QString &value) {
+            label(p, 862, y, title, 15, "#c3dfe2");
