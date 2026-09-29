@@ -161,3 +161,5 @@ class Drive : public QWidget {
         row("后台", durationText(m.background));
         row("圈数", QString::number(m.laps()));
     }
+
+    void paintEvent(QPaintEvent *) override {
