@@ -148,3 +148,4 @@ class Drive : public QWidget {
     void stats(QPainter &p) {
         p.setPen(Qt::NoPen);
         p.setBrush(QColor(10, 45, 58, 242));
+        p.drawRoundedRect(QRectF(840,top+14,256,137), 14, 14);
