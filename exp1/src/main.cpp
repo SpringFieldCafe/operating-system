@@ -139,3 +139,4 @@ class Drive : public QWidget {
     void finish() {
         if (exiting) return;
         exiting = true;
+        m.advance(Motion::now());
