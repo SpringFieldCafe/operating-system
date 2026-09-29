@@ -180,3 +180,4 @@ class Drive : public QWidget {
         label(p, 28, bottom+55, "车速", 16, muted, true);
         auto metric = [&](int x, const QString &caption, const QString &value) {
             p.setPen(QColor("#dce4df"));
+            p.drawLine(x-36, bottom+26, x-36, bottom+70);
