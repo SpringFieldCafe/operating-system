@@ -152,3 +152,4 @@ class Drive : public QWidget {
         int y = top+52;
         auto row = [&](const QString &title, const QString &value) {
             label(p, 862, y, title, 15, "#c3dfe2");
+            p.setFont(uiFont(15, true, true));
