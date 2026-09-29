@@ -157,3 +157,4 @@ class Drive : public QWidget {
             p.drawText(QRect(938, y-18, 136, 23), Qt::AlignRight|Qt::AlignVCenter, value);
             y += 34;
         };
+        row("用时", durationText(m.elapsed));
