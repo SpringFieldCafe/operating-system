@@ -171,3 +171,4 @@ class Drive : public QWidget {
         label(p, 74, 38, "海岸公路", 22, ink, true);
         if (!warning.isEmpty()) label(p, 742, 36, warning, 14, "#aa3b24");
         p.save();
+        p.translate(0,top);
