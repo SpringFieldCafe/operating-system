@@ -156,3 +156,4 @@ class Drive : public QWidget {
             p.setPen(Qt::white);
             p.drawText(QRect(938, y-18, 136, 23), Qt::AlignRight|Qt::AlignVCenter, value);
             y += 34;
+        };
