@@ -166,3 +166,4 @@ class Drive : public QWidget {
         ++m.paints;
         QPainter p(this);
         p.setRenderHint(QPainter::Antialiasing);
+        p.fillRect(rect(), QColor("#fffdf7"));
