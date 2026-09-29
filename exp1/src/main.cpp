@@ -158,3 +158,4 @@ class Drive : public QWidget {
             y += 34;
         };
         row("用时", durationText(m.elapsed));
+        row("后台", durationText(m.background));
