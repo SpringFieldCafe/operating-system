@@ -143,3 +143,4 @@ class Drive : public QWidget {
         record("exit");
         tray.hide();
         QApplication::quit();
+    }
