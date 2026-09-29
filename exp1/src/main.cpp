@@ -172,3 +172,4 @@ class Drive : public QWidget {
         if (!warning.isEmpty()) label(p, 742, 36, warning, 14, "#aa3b24");
         p.save();
         p.translate(0,top);
+        p.setClipRect(0,0,Motion::width,Motion::height);
