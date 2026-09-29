@@ -163,3 +163,4 @@ class Drive : public QWidget {
     }
 
     void paintEvent(QPaintEvent *) override {
+        ++m.paints;
