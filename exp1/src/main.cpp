@@ -135,3 +135,5 @@ class Drive : public QWidget {
         activateWindow();
         record("restore");
     }
+
+    void finish() {
