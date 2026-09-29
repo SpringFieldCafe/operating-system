@@ -168,3 +168,4 @@ class Drive : public QWidget {
         p.setRenderHint(QPainter::Antialiasing);
         p.fillRect(rect(), QColor("#fffdf7"));
         p.drawPixmap(24, 11, 38, 38, windowIcon().pixmap(76, 76));
+        label(p, 74, 38, "海岸公路", 22, ink, true);
