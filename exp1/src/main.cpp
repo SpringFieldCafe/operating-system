@@ -160,3 +160,4 @@ class Drive : public QWidget {
         row("用时", durationText(m.elapsed));
         row("后台", durationText(m.background));
         row("圈数", QString::number(m.laps()));
+    }
