@@ -175,3 +175,4 @@ class Drive : public QWidget {
         p.setClipRect(0,0,Motion::width,Motion::height);
         coast.draw(p, m);
         p.restore();
+        if (details->isChecked()) stats(p);
