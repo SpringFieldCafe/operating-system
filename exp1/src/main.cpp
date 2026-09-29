@@ -154,3 +154,4 @@ class Drive : public QWidget {
             label(p, 862, y, title, 15, "#c3dfe2");
             p.setFont(uiFont(15, true, true));
             p.setPen(Qt::white);
+            p.drawText(QRect(938, y-18, 136, 23), Qt::AlignRight|Qt::AlignVCenter, value);
