@@ -178,3 +178,4 @@ class Drive : public QWidget {
         if (details->isChecked()) stats(p);
 
         label(p, 28, bottom+55, "车速", 16, muted, true);
+        auto metric = [&](int x, const QString &caption, const QString &value) {
