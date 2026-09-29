@@ -165,3 +165,4 @@ class Drive : public QWidget {
     void paintEvent(QPaintEvent *) override {
         ++m.paints;
         QPainter p(this);
+        p.setRenderHint(QPainter::Antialiasing);
