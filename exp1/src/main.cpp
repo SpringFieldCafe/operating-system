@@ -176,3 +176,5 @@ class Drive : public QWidget {
         coast.draw(p, m);
         p.restore();
         if (details->isChecked()) stats(p);
+
+        label(p, 28, bottom+55, "车速", 16, muted, true);
