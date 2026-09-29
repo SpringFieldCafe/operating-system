@@ -137,3 +137,4 @@ class Drive : public QWidget {
     }
 
     void finish() {
+        if (exiting) return;
