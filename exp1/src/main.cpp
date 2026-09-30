@@ -219,3 +219,4 @@ class Drive : public QWidget {
         hideButton->setToolTip("转入托盘");
         hideButton->setFont(uiFont(26));
         connect(hideButton, &QPushButton::clicked, this, &QWidget::close);
+        auto *group = new QButtonGroup(this);
