@@ -195,3 +195,5 @@ class Drive : public QWidget {
         b->setFont(uiFont(15, true));
         return b;
     }
+
+    void setupControls() {
