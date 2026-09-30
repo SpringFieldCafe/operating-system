@@ -193,3 +193,4 @@ class Drive : public QWidget {
         b->setGeometry(x,y,w,h);
         b->setCursor(Qt::PointingHandCursor);
         b->setFont(uiFont(15, true));
+        return b;
