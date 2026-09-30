@@ -204,3 +204,4 @@ class Drive : public QWidget {
           QPushButton:focus { border: 2px solid #68b6a8; }
           QPushButton#hide { border:none; background:transparent; color:#385765; }
           QPushButton#hide:hover { background:#ffe3d9; color:#b63924; }
+        )");
