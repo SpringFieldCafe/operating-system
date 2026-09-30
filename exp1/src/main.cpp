@@ -220,3 +220,4 @@ class Drive : public QWidget {
         hideButton->setFont(uiFont(26));
         connect(hideButton, &QPushButton::clicked, this, &QWidget::close);
         auto *group = new QButtonGroup(this);
+        const QStringList gears{"0.5×", "1×", "1.5×", "2×"};
