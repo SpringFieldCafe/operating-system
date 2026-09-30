@@ -209,3 +209,4 @@ class Drive : public QWidget {
         details->setCheckable(true);
         connect(details, &QPushButton::toggled, this, [this](bool on) {
             details->setText(on ? "收起  ▴" : "数据  ▾");
+            m.advance(Motion::now());
