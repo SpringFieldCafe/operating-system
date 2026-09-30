@@ -222,3 +222,4 @@ class Drive : public QWidget {
         auto *group = new QButtonGroup(this);
         const QStringList gears{"0.5×", "1×", "1.5×", "2×"};
         for (int i=0; i<4; ++i) {
+            auto *b = button(gears[i], 90+i*105, bottom+24, 96, 48);
