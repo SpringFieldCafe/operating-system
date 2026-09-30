@@ -202,3 +202,4 @@ class Drive : public QWidget {
           QPushButton:hover { background:#dceee7; border-color:#84b7ae; }
           QPushButton:checked { background:#00766e; border-color:#00766e; color:white; }
           QPushButton:focus { border: 2px solid #68b6a8; }
+          QPushButton#hide { border:none; background:transparent; color:#385765; }
