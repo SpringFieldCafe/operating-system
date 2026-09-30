@@ -206,3 +206,4 @@ class Drive : public QWidget {
           QPushButton#hide:hover { background:#ffe3d9; color:#b63924; }
         )");
         details = button("数据  ▾", 960, 12, 92, 36);
+        details->setCheckable(true);
