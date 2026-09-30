@@ -208,3 +208,4 @@ class Drive : public QWidget {
         details = button("数据  ▾", 960, 12, 92, 36);
         details->setCheckable(true);
         connect(details, &QPushButton::toggled, this, [this](bool on) {
+            details->setText(on ? "收起  ▴" : "数据  ▾");
