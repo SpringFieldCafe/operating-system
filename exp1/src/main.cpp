@@ -205,3 +205,4 @@ class Drive : public QWidget {
           QPushButton#hide { border:none; background:transparent; color:#385765; }
           QPushButton#hide:hover { background:#ffe3d9; color:#b63924; }
         )");
+        details = button("数据  ▾", 960, 12, 92, 36);
