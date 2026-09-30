@@ -228,3 +228,4 @@ class Drive : public QWidget {
             b->setCheckable(true);
             b->setChecked(i==m.gear);
             b->setShortcut(QKeySequence(QString::number(i+1)));
+        }
