@@ -197,3 +197,4 @@ class Drive : public QWidget {
     }
 
     void setupControls() {
+        setStyleSheet(R"(
