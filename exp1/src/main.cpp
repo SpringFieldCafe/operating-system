@@ -217,3 +217,4 @@ class Drive : public QWidget {
         hideButton->setObjectName("hide");
         hideButton->setAccessibleName("关闭到托盘");
         hideButton->setToolTip("转入托盘");
+        hideButton->setFont(uiFont(26));
