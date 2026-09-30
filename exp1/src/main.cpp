@@ -225,3 +225,4 @@ class Drive : public QWidget {
             auto *b = button(gears[i], 90+i*105, bottom+24, 96, 48);
             b->setFont(uiFont(16,true,true));
             group->addButton(b, i);
+            b->setCheckable(true);
