@@ -226,3 +226,4 @@ class Drive : public QWidget {
             b->setFont(uiFont(16,true,true));
             group->addButton(b, i);
             b->setCheckable(true);
+            b->setChecked(i==m.gear);
