@@ -183,3 +183,4 @@ class Drive : public QWidget {
             p.drawLine(x-36, bottom+26, x-36, bottom+70);
             label(p, x, bottom+54, caption, 15, muted);
             label(p, x+80, bottom+56, value, 23, ink, true, true);
+        };
