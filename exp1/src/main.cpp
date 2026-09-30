@@ -192,3 +192,4 @@ class Drive : public QWidget {
         auto *b = new QPushButton(name, this);
         b->setGeometry(x,y,w,h);
         b->setCursor(Qt::PointingHandCursor);
+        b->setFont(uiFont(15, true));
