@@ -214,3 +214,4 @@ class Drive : public QWidget {
             update();
         });
         auto *hideButton = button("×", 1062, 11, 42, 38);
+        hideButton->setObjectName("hide");
