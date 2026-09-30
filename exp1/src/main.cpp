@@ -210,3 +210,4 @@ class Drive : public QWidget {
         connect(details, &QPushButton::toggled, this, [this](bool on) {
             details->setText(on ? "收起  ▴" : "数据  ▾");
             m.advance(Motion::now());
+            record(on ? "details_on" : "details_off");
