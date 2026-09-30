@@ -190,3 +190,4 @@ class Drive : public QWidget {
 
     QPushButton *button(const QString &name, int x, int y, int w, int h) {
         auto *b = new QPushButton(name, this);
+        b->setGeometry(x,y,w,h);
