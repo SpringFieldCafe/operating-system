@@ -187,3 +187,5 @@ class Drive : public QWidget {
         metric(571, "位置", QString("(%1, %2)").arg(qRound(m.x())).arg(qRound(m.y())));
         metric(883, "定时次数", QString::number(m.ticks));
     }
+
+    QPushButton *button(const QString &name, int x, int y, int w, int h) {
