@@ -229,3 +229,4 @@ class Drive : public QWidget {
             b->setChecked(i==m.gear);
             b->setShortcut(QKeySequence(QString::number(i+1)));
         }
+        connect(group, &QButtonGroup::idClicked, this, [this](int gear) {
