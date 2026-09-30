@@ -221,3 +221,4 @@ class Drive : public QWidget {
         connect(hideButton, &QPushButton::clicked, this, &QWidget::close);
         auto *group = new QButtonGroup(this);
         const QStringList gears{"0.5×", "1×", "1.5×", "2×"};
+        for (int i=0; i<4; ++i) {
