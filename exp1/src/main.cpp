@@ -212,3 +212,4 @@ class Drive : public QWidget {
             m.advance(Motion::now());
             record(on ? "details_on" : "details_off");
             update();
+        });
