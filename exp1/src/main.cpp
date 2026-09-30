@@ -184,3 +184,4 @@ class Drive : public QWidget {
             label(p, x, bottom+54, caption, 15, muted);
             label(p, x+80, bottom+56, value, 23, ink, true, true);
         };
+        metric(571, "位置", QString("(%1, %2)").arg(qRound(m.x())).arg(qRound(m.y())));
