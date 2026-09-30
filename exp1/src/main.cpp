@@ -213,3 +213,4 @@ class Drive : public QWidget {
             record(on ? "details_on" : "details_off");
             update();
         });
+        auto *hideButton = button("×", 1062, 11, 42, 38);
