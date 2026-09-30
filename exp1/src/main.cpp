@@ -200,3 +200,4 @@ class Drive : public QWidget {
         setStyleSheet(R"(
           QPushButton { border: 1px solid #d7e3df; border-radius: 9px; color: #214854; background: #f3f6f2; }
           QPushButton:hover { background:#dceee7; border-color:#84b7ae; }
+          QPushButton:checked { background:#00766e; border-color:#00766e; color:white; }
