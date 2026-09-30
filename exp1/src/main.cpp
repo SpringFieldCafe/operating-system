@@ -215,3 +215,4 @@ class Drive : public QWidget {
         });
         auto *hideButton = button("×", 1062, 11, 42, 38);
         hideButton->setObjectName("hide");
+        hideButton->setAccessibleName("关闭到托盘");
