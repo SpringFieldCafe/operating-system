@@ -211,3 +211,4 @@ class Drive : public QWidget {
             details->setText(on ? "收起  ▴" : "数据  ▾");
             m.advance(Motion::now());
             record(on ? "details_on" : "details_off");
+            update();
