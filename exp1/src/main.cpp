@@ -271,3 +271,4 @@ public:
         if (fd < 0) throw std::system_error(errno, std::generic_category(), "timerfd_create");
         auto *notifier = new QSocketNotifier(fd, QSocketNotifier::Read, this);
         connect(notifier, &QSocketNotifier::activated, this, [this]{ onTick(); });
+        m.started = Motion::now();
