@@ -260,3 +260,4 @@ public:
         setWindowTitle("Coast Drive");
         setWindowIcon(Coast::icon());
         setWindowFlags(Qt::Window | Qt::FramelessWindowHint);
+        setFixedSize(Motion::width, windowHeight);
