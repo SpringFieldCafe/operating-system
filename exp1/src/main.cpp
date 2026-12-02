@@ -247,3 +247,4 @@ class Drive : public QWidget {
         menu.addAction("退出", this, [this]{ finish(); });
         connect(&menu, &QMenu::aboutToShow, this, [this]{
             m.advance(Motion::now());
+            record("menu");
