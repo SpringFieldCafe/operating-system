@@ -267,3 +267,4 @@ public:
             throw std::runtime_error("Cannot create a new run CSV");
         log.write("event,elapsed_ns,kmh,distance_nm,laps,x,y,expirations,callbacks,paints,"
                   "max_batch,hidden,background_ns,tray_x,tray_y\n");
+        fd = timerfd_create(CLOCK_MONOTONIC, TFD_NONBLOCK | TFD_CLOEXEC);
