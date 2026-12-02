@@ -249,3 +249,4 @@ class Drive : public QWidget {
             m.advance(Motion::now());
             record("menu");
         });
+        tray.setContextMenu(&menu);
