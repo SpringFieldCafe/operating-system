@@ -234,3 +234,4 @@ class Drive : public QWidget {
             m.gear = gear;
             record("speed");
             update();
+        });
