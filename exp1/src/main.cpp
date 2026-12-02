@@ -233,3 +233,4 @@ class Drive : public QWidget {
             m.advance(Motion::now());
             m.gear = gear;
             record("speed");
+            update();
