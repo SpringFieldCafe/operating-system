@@ -253,3 +253,4 @@ class Drive : public QWidget {
         connect(&tray, &QSystemTrayIcon::activated, this, [this](auto reason){
             if (reason == QSystemTrayIcon::DoubleClick) restore();
         });
+    }
