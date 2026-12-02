@@ -240,3 +240,4 @@ class Drive : public QWidget {
 
         menu.setStyleSheet(R"(
           QMenu { background:#fffdf7; color:#163a48; border:1px solid #b8cdc6; padding:5px; }
+          QMenu::item { padding:8px 42px; border-radius:5px; }
