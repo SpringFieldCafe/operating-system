@@ -243,3 +243,4 @@ class Drive : public QWidget {
           QMenu::item { padding:8px 42px; border-radius:5px; }
           QMenu::item:selected { background:#00766e; color:white; }
         )");
+        menu.addAction("恢复", this, [this]{ restore(); });
