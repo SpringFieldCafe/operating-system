@@ -250,3 +250,4 @@ class Drive : public QWidget {
             record("menu");
         });
         tray.setContextMenu(&menu);
+        connect(&tray, &QSystemTrayIcon::activated, this, [this](auto reason){
