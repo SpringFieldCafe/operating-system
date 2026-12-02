@@ -232,3 +232,4 @@ class Drive : public QWidget {
         connect(group, &QButtonGroup::idClicked, this, [this](int gear) {
             m.advance(Motion::now());
             m.gear = gear;
+            record("speed");
