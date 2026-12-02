@@ -235,3 +235,4 @@ class Drive : public QWidget {
             record("speed");
             update();
         });
+        new QShortcut(QKeySequence("Ctrl+Q"), this, [this]{ finish(); });
