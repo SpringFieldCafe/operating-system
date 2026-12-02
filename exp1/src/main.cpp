@@ -273,3 +273,4 @@ public:
         connect(notifier, &QSocketNotifier::activated, this, [this]{ onTick(); });
         m.started = Motion::now();
         const itimerspec spec{{0,Motion::period}, {0,Motion::period}};
+        if (timerfd_settime(fd, 0, &spec, nullptr) < 0)
