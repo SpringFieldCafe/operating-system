@@ -276,3 +276,4 @@ public:
         if (timerfd_settime(fd, 0, &spec, nullptr) < 0)
             throw std::system_error(errno, std::generic_category(), "timerfd_settime");
         record("start");
+    }
