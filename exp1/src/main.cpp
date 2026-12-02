@@ -264,3 +264,4 @@ public:
         move(0, 0);
         setupControls();
         if (!log.open(QIODevice::WriteOnly | QIODevice::NewOnly))
+            throw std::runtime_error("Cannot create a new run CSV");
