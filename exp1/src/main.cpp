@@ -248,3 +248,4 @@ class Drive : public QWidget {
         connect(&menu, &QMenu::aboutToShow, this, [this]{
             m.advance(Motion::now());
             record("menu");
+        });
