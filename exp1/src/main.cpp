@@ -245,3 +245,4 @@ class Drive : public QWidget {
         )");
         menu.addAction("恢复", this, [this]{ restore(); });
         menu.addAction("退出", this, [this]{ finish(); });
+        connect(&menu, &QMenu::aboutToShow, this, [this]{
