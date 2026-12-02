@@ -252,3 +252,4 @@ class Drive : public QWidget {
         tray.setContextMenu(&menu);
         connect(&tray, &QSystemTrayIcon::activated, this, [this](auto reason){
             if (reason == QSystemTrayIcon::DoubleClick) restore();
+        });
