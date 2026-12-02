@@ -258,3 +258,4 @@ class Drive : public QWidget {
 public:
     explicit Drive(const QString &path) : log(path) {
         setWindowTitle("Coast Drive");
+        setWindowIcon(Coast::icon());
