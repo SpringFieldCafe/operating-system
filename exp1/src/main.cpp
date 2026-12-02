@@ -261,3 +261,4 @@ public:
         setWindowIcon(Coast::icon());
         setWindowFlags(Qt::Window | Qt::FramelessWindowHint);
         setFixedSize(Motion::width, windowHeight);
+        move(0, 0);
