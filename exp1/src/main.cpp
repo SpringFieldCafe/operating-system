@@ -269,3 +269,4 @@ public:
                   "max_batch,hidden,background_ns,tray_x,tray_y\n");
         fd = timerfd_create(CLOCK_MONOTONIC, TFD_NONBLOCK | TFD_CLOEXEC);
         if (fd < 0) throw std::system_error(errno, std::generic_category(), "timerfd_create");
+        auto *notifier = new QSocketNotifier(fd, QSocketNotifier::Read, this);
