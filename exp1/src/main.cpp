@@ -254,3 +254,5 @@ class Drive : public QWidget {
             if (reason == QSystemTrayIcon::DoubleClick) restore();
         });
     }
+
+public:
