@@ -236,3 +236,4 @@ class Drive : public QWidget {
             update();
         });
         new QShortcut(QKeySequence("Ctrl+Q"), this, [this]{ finish(); });
+        new QShortcut(QKeySequence("D"), this, [this]{ details->click(); });
