@@ -268,3 +268,4 @@ public:
         log.write("event,elapsed_ns,kmh,distance_nm,laps,x,y,expirations,callbacks,paints,"
                   "max_batch,hidden,background_ns,tray_x,tray_y\n");
         fd = timerfd_create(CLOCK_MONOTONIC, TFD_NONBLOCK | TFD_CLOEXEC);
+        if (fd < 0) throw std::system_error(errno, std::generic_category(), "timerfd_create");
