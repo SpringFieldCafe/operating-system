@@ -239,3 +239,4 @@ class Drive : public QWidget {
         new QShortcut(QKeySequence("D"), this, [this]{ details->click(); });
 
         menu.setStyleSheet(R"(
+          QMenu { background:#fffdf7; color:#163a48; border:1px solid #b8cdc6; padding:5px; }
