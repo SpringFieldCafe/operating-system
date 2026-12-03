@@ -18,3 +18,6 @@ def load(lib, name, result, *args):
     f = getattr(lib, name)
     f.restype, f.argtypes = result, args
     return f
+
+
+def require(condition, message):
