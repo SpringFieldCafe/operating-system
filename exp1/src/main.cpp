@@ -295,3 +295,4 @@ int main(int argc, char **argv) {
     app.setFont(ui);
     try {
         Drive drive(QString::fromLocal8Bit(argv[1]));
+        drive.show();
