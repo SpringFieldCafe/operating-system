@@ -287,3 +287,4 @@ int main(int argc, char **argv) {
     QApplication app(argc,argv);
     app.setQuitOnLastWindowClosed(false);
     if (argc != 2) { std::cerr << "Usage: coast NEW.csv\n"; return 1; }
+    for (auto file : {"msyh.ttc","msyhbd.ttc"})
