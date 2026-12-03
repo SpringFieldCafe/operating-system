@@ -298,3 +298,4 @@ int main(int argc, char **argv) {
         drive.show();
         return app.exec();
     } catch (const std::exception &e) {
+        std::cerr << e.what() << '\n';
