@@ -291,3 +291,4 @@ int main(int argc, char **argv) {
         QFontDatabase::addApplicationFont(QString("/mnt/c/Windows/Fonts/") + file);
     QFont ui;
     ui.setFamilies({"Microsoft YaHei", "Noto Sans CJK SC", "WenQuanYi Zen Hei", "DejaVu Sans"});
+    ui.setPixelSize(16);
