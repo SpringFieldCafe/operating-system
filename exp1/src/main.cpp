@@ -294,3 +294,4 @@ int main(int argc, char **argv) {
     ui.setPixelSize(16);
     app.setFont(ui);
     try {
+        Drive drive(QString::fromLocal8Bit(argv[1]));
