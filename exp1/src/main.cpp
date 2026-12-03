@@ -279,3 +279,4 @@ public:
     }
     ~Drive() override {
         if (fd >= 0) ::close(fd);
+    }
