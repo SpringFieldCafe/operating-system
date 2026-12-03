@@ -12,3 +12,6 @@ import zlib
 
 out = Path('results')
 csv_file = out / 'drive.csv'
+
+
+def load(lib, name, result, *args):
