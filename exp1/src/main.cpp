@@ -290,3 +290,4 @@ int main(int argc, char **argv) {
     for (auto file : {"msyh.ttc","msyhbd.ttc"})
         QFontDatabase::addApplicationFont(QString("/mnt/c/Windows/Fonts/") + file);
     QFont ui;
+    ui.setFamilies({"Microsoft YaHei", "Noto Sans CJK SC", "WenQuanYi Zen Hei", "DejaVu Sans"});
