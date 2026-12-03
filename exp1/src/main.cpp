@@ -281,3 +281,4 @@ public:
         if (fd >= 0) ::close(fd);
     }
 };
+}
