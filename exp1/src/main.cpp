@@ -297,3 +297,4 @@ int main(int argc, char **argv) {
         Drive drive(QString::fromLocal8Bit(argv[1]));
         drive.show();
         return app.exec();
+    } catch (const std::exception &e) {
