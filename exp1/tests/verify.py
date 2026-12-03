@@ -21,3 +21,4 @@ def load(lib, name, result, *args):
 
 
 def require(condition, message):
+    if not condition:
