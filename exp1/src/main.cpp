@@ -277,3 +277,4 @@ public:
             throw std::system_error(errno, std::generic_category(), "timerfd_settime");
         record("start");
     }
+    ~Drive() override {
