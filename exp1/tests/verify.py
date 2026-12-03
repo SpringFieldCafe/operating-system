@@ -15,3 +15,4 @@ csv_file = out / 'drive.csv'
 
 
 def load(lib, name, result, *args):
+    f = getattr(lib, name)
