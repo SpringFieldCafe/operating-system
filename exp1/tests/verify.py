@@ -67,3 +67,4 @@ class XImage(c.Structure):
     _fields_ = [('width', integer), ('height', integer), ('xoffset', integer),
                 ('format', integer), ('data', ptr), ('order', integer),
                 ('unit', integer), ('bits', integer), ('pad', integer),
+                ('depth', integer), ('stride', integer), ('bpp', integer)]
