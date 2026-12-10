@@ -76,3 +76,4 @@ destroy = load(X, 'XDestroyImage', integer, c.POINTER(XImage))
 
 
 def screenshot(name):
+    w, h = 1120, 710
