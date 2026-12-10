@@ -28,3 +28,4 @@ def require(condition, message):
 def wait_for(read, reason, timeout=4):
     end = time.monotonic() + timeout
     while time.monotonic() < end:
+        value = read()
