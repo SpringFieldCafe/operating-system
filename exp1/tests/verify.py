@@ -50,3 +50,4 @@ sync = load(X, 'XSync', integer, ptr, integer)
 
 def point(x, y):
     move(display, 0, x, y, 0)
+    sync(display, 0)
