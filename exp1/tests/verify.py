@@ -43,3 +43,4 @@ ptr, window, integer, uint = c.c_void_p, c.c_ulong, c.c_int, c.c_uint
 display = load(X, 'XOpenDisplay', ptr, c.c_char_p)(None)
 require(display, "Cannot connect to nested X11 display")
 root = load(X, 'XDefaultRootWindow', window, ptr)(display)
+move = load(Xtst, 'XTestFakeMotionEvent', integer, ptr, integer, integer, integer, window)
