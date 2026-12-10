@@ -80,3 +80,4 @@ def screenshot(name):
     buf = get_image(display, root, 0, 0, w, h, ~0, 2)
     require(buf, 'XGetImage failed')
     try:
+        im = buf.contents
