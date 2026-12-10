@@ -32,3 +32,4 @@ def wait_for(read, reason, timeout=4):
         if value:
             return value
         time.sleep(.04)
+    raise RuntimeError(reason)
