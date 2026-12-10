@@ -54,3 +54,4 @@ def point(x, y):
 
 
 def click(x, y, button=1):
+    point(x, y)
