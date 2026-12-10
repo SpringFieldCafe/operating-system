@@ -46,3 +46,6 @@ root = load(X, 'XDefaultRootWindow', window, ptr)(display)
 move = load(Xtst, 'XTestFakeMotionEvent', integer, ptr, integer, integer, integer, window)
 press = load(Xtst, 'XTestFakeButtonEvent', integer, ptr, uint, integer, window)
 sync = load(X, 'XSync', integer, ptr, integer)
+
+
+def point(x, y):
