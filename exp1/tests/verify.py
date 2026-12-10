@@ -40,3 +40,4 @@ require(os.environ.get('XAUTHORITY') == str(Path.cwd() / 'auth') and
 X = c.CDLL("libX11.so.6")
 Xtst = c.CDLL("libXtst.so.6")
 ptr, window, integer, uint = c.c_void_p, c.c_ulong, c.c_int, c.c_uint
+display = load(X, 'XOpenDisplay', ptr, c.c_char_p)(None)
