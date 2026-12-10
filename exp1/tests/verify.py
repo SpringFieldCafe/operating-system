@@ -61,3 +61,6 @@ def click(x, y, button=1):
         press(display, button, down, 0)
         sync(display, 0)
         time.sleep(.05)
+
+
+class XImage(c.Structure):
