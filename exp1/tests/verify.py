@@ -60,3 +60,4 @@ def click(x, y, button=1):
         move(display, 0, x, y, 0)
         press(display, button, down, 0)
         sync(display, 0)
+        time.sleep(.05)
