@@ -68,3 +68,6 @@ class XImage(c.Structure):
                 ('format', integer), ('data', ptr), ('order', integer),
                 ('unit', integer), ('bits', integer), ('pad', integer),
                 ('depth', integer), ('stride', integer), ('bpp', integer)]
+
+
+get_image = load(X, 'XGetImage', c.POINTER(XImage), ptr, window,
