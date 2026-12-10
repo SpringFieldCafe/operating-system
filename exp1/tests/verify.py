@@ -30,3 +30,4 @@ def wait_for(read, reason, timeout=4):
     while time.monotonic() < end:
         value = read()
         if value:
+            return value
