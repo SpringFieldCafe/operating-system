@@ -78,3 +78,4 @@ destroy = load(X, 'XDestroyImage', integer, c.POINTER(XImage))
 def screenshot(name):
     w, h = 1120, 710
     buf = get_image(display, root, 0, 0, w, h, ~0, 2)
+    require(buf, 'XGetImage failed')
