@@ -56,3 +56,4 @@ def point(x, y):
 def click(x, y, button=1):
     point(x, y)
     time.sleep(.045)
+    for down in [1, 0]:
