@@ -64,3 +64,4 @@ def click(x, y, button=1):
 
 
 class XImage(c.Structure):
+    _fields_ = [('width', integer), ('height', integer), ('xoffset', integer),
