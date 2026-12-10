@@ -38,3 +38,4 @@ def wait_for(read, reason, timeout=4):
 require(os.environ.get('XAUTHORITY') == str(Path.cwd() / 'auth') and
         Path('auth').is_file() and os.environ['DISPLAY'] != ':0', 'Use run.sh --verify')
 X = c.CDLL("libX11.so.6")
+Xtst = c.CDLL("libXtst.so.6")
