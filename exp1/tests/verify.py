@@ -39,3 +39,4 @@ require(os.environ.get('XAUTHORITY') == str(Path.cwd() / 'auth') and
         Path('auth').is_file() and os.environ['DISPLAY'] != ':0', 'Use run.sh --verify')
 X = c.CDLL("libX11.so.6")
 Xtst = c.CDLL("libXtst.so.6")
+ptr, window, integer, uint = c.c_void_p, c.c_ulong, c.c_int, c.c_uint
