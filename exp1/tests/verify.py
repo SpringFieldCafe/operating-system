@@ -71,3 +71,4 @@ class XImage(c.Structure):
 
 
 get_image = load(X, 'XGetImage', c.POINTER(XImage), ptr, window,
+                 integer, integer, uint, uint, window, integer)
