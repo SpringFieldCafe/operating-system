@@ -31,3 +31,4 @@ def wait_for(read, reason, timeout=4):
         value = read()
         if value:
             return value
+        time.sleep(.04)
