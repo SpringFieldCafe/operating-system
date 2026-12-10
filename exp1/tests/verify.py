@@ -33,3 +33,6 @@ def wait_for(read, reason, timeout=4):
             return value
         time.sleep(.04)
     raise RuntimeError(reason)
+
+
+require(os.environ.get('XAUTHORITY') == str(Path.cwd() / 'auth') and
