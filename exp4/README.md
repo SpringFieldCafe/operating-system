@@ -11,11 +11,11 @@
 
 ## 运行方法
 
-在仓库根目录执行，依赖版本见 [requirements.txt](requirements.txt)：
+使用 Python 3.10 或更高版本。在仓库根目录执行以下命令，依赖清单见 [requirements.txt](requirements.txt)。
 
 ```powershell
 python -m pip install --timeout 60 -r exp4/requirements.txt
-python -m jupyter lab
+python -m jupyterlab
 ```
 
 打开任意一份 Notebook，选择 Python 3 内核，从上到下运行全部单元格。在交互区修改参数后点击“初始化”，再使用“单步调度”或“运行到结束”。优先数须为整数，运行时间须为正整数。随机版重新运行第 5 节可生成新参数，再运行第 6、8 节更新静态结果与交互区。
@@ -29,7 +29,7 @@ GitHub 上的静态预览不能运行交互按钮。未执行版需在 Jupyter �
 ```powershell
 New-Item -ItemType Directory -Force .privacy-review/exp4-recheck | Out-Null
 Get-ChildItem -LiteralPath exp4/src -Filter *.ipynb | ForEach-Object {
-    python -m jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=90 --output-dir=.privacy-review/exp4-recheck $_.FullName
+    python -m nbconvert --to notebook --execute --ExecutePreprocessor.timeout=90 --output-dir=.privacy-review/exp4-recheck $_.FullName
     if ($LASTEXITCODE -ne 0) { throw "Notebook execution failed" }
 }
 ```
