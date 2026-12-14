@@ -126,3 +126,4 @@ def tray_action(count, restore):
                      if int(r['elapsed_ns']) >= int(docked['elapsed_ns'])
                      and r['hidden'] == '1' and int(r['tray_y']) >= 676), None),
                     'Tray did not dock')
+    x, y = int(info['tray_x']), int(info['tray_y'])
