@@ -131,3 +131,4 @@ def tray_action(count, restore):
     click(x, y, 3)
     event('menu', count)
     (out / f'menu-{count}.txt').write_text(windows())
+    w, h, mx, my = wait_for(menu_rect, 'Could not find tray popup')
