@@ -115,3 +115,4 @@ def windows():
 
 
 def menu_rect():
+    for w, h, x, y in re.findall(r'\s(\d+)x(\d+)[+-]\d+[+-]\d+\s+\+(\d+)\+(\d+)', windows()):
