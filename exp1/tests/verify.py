@@ -90,3 +90,4 @@ def screenshot(name):
     rows = b''.join(b'\0' + rgb[i:i+w*3] for i in range(0, len(rgb), w*3))
 
     def chunk(kind, data):
+        return struct.pack('!I', len(data)) + kind + data + struct.pack('!I', zlib.crc32(kind+data))
