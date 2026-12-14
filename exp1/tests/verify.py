@@ -142,3 +142,4 @@ def tray_action(count, restore):
 def exercise(app):
     event('start')
     point(740, 689)
+    wait_for(lambda: any(int(r['paints']) >= 2 for r in rows()), 'First frame missing')
