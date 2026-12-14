@@ -100,3 +100,4 @@ def rows():
     if not csv_file.exists():
         return []
     with csv_file.open() as fp:
+        return [r for r in csv.DictReader(fp) if r.get('tray_y')]
