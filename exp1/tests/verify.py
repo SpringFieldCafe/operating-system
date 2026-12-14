@@ -129,3 +129,4 @@ def tray_action(count, restore):
     x, y = int(info['tray_x']), int(info['tray_y'])
     require(0 < x < 1120 and 676 <= y < 710, f'Unexpected tray position {x},{y}')
     click(x, y, 3)
+    event('menu', count)
