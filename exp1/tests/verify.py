@@ -106,3 +106,4 @@ def rows():
 def event(kind, count=1):
     def find():
         items = [r for r in rows() if r['event'] == kind]
+        return items[count-1] if len(items) >= count else None
