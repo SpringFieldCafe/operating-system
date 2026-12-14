@@ -94,3 +94,6 @@ def screenshot(name):
     header = struct.pack('!2I5B', w, h, 8, 2, 0, 0, 0)
     (out / (name+'.png')).write_bytes(b'\x89PNG\r\n\x1a\n'+chunk(b'IHDR', header)
                                        + chunk(b'IDAT', zlib.compress(rows, 2)) + chunk(b'IEND', b''))
+
+
+def rows():
