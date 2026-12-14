@@ -135,3 +135,4 @@ def tray_action(count, restore):
     tx, ty = mx+w//2, my+(h//4 if restore else h*3//4)
     point(tx, ty)
     time.sleep(.18)
+    screenshot('09-restore-menu' if restore else '12-exit-menu')
