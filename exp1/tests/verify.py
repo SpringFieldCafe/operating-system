@@ -101,3 +101,6 @@ def rows():
         return []
     with csv_file.open() as fp:
         return [r for r in csv.DictReader(fp) if r.get('tray_y')]
+
+
+def event(kind, count=1):
