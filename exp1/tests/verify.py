@@ -124,3 +124,4 @@ def tray_action(count, restore):
     docked = event('tray_ready', count)
     info = wait_for(lambda: next((r for r in reversed(rows())
                      if int(r['elapsed_ns']) >= int(docked['elapsed_ns'])
+                     and r['hidden'] == '1' and int(r['tray_y']) >= 676), None),
