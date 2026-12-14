@@ -134,3 +134,4 @@ def tray_action(count, restore):
     w, h, mx, my = wait_for(menu_rect, 'Could not find tray popup')
     tx, ty = mx+w//2, my+(h//4 if restore else h*3//4)
     point(tx, ty)
+    time.sleep(.18)
