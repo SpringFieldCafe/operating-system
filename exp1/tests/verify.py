@@ -121,3 +121,4 @@ def menu_rect():
 
 
 def tray_action(count, restore):
+    docked = event('tray_ready', count)
