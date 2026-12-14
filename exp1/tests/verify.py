@@ -104,3 +104,4 @@ def rows():
 
 
 def event(kind, count=1):
+    def find():
