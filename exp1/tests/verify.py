@@ -98,3 +98,4 @@ def screenshot(name):
 
 def rows():
     if not csv_file.exists():
+        return []
