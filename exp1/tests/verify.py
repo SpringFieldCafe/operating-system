@@ -137,3 +137,6 @@ def tray_action(count, restore):
     time.sleep(.18)
     screenshot('09-restore-menu' if restore else '12-exit-menu')
     click(tx, ty)
+
+
+def exercise(app):
