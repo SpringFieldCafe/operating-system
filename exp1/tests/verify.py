@@ -140,3 +140,4 @@ def tray_action(count, restore):
 
 
 def exercise(app):
+    event('start')
