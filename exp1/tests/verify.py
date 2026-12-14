@@ -88,3 +88,5 @@ def screenshot(name):
     rgb = bytearray(w*h*3)
     rgb[::3], rgb[1::3], rgb[2::3] = raw[2::4], raw[1::4], raw[::4]
     rows = b''.join(b'\0' + rgb[i:i+w*3] for i in range(0, len(rgb), w*3))
+
+    def chunk(kind, data):
