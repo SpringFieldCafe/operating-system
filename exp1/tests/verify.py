@@ -123,3 +123,4 @@ def menu_rect():
 def tray_action(count, restore):
     docked = event('tray_ready', count)
     info = wait_for(lambda: next((r for r in reversed(rows())
+                     if int(r['elapsed_ns']) >= int(docked['elapsed_ns'])
