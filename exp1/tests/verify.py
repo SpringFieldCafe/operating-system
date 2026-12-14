@@ -116,3 +116,4 @@ def windows():
 
 def menu_rect():
     for w, h, x, y in re.findall(r'\s(\d+)x(\d+)[+-]\d+[+-]\d+\s+\+(\d+)\+(\d+)', windows()):
+        if 90 <= int(w) <= 220 and 60 <= int(h) <= 118 and int(y) > 480:
