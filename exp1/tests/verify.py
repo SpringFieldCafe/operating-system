@@ -99,3 +99,4 @@ def screenshot(name):
 def rows():
     if not csv_file.exists():
         return []
+    with csv_file.open() as fp:
