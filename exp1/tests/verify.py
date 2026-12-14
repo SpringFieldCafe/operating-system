@@ -85,3 +85,4 @@ def screenshot(name):
         raw = c.string_at(im.data, im.stride*h)
     finally:
         destroy(buf)
+    rgb = bytearray(w*h*3)
