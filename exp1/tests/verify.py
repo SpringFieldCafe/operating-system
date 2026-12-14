@@ -84,3 +84,4 @@ def screenshot(name):
         require((im.bpp, im.order, im.stride) == (32, 0, w * 4), 'Unexpected X11 pixel format')
         raw = c.string_at(im.data, im.stride*h)
     finally:
+        destroy(buf)
