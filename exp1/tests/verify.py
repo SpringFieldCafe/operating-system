@@ -86,3 +86,4 @@ def screenshot(name):
     finally:
         destroy(buf)
     rgb = bytearray(w*h*3)
+    rgb[::3], rgb[1::3], rgb[2::3] = raw[2::4], raw[1::4], raw[::4]
