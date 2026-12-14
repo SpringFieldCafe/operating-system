@@ -111,3 +111,4 @@ def event(kind, count=1):
 
 
 def windows():
+    return subprocess.check_output(['xwininfo', '-root', '-tree'], text=True)
