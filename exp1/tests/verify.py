@@ -91,3 +91,4 @@ def screenshot(name):
 
     def chunk(kind, data):
         return struct.pack('!I', len(data)) + kind + data + struct.pack('!I', zlib.crc32(kind+data))
+    header = struct.pack('!2I5B', w, h, 8, 2, 0, 0, 0)
