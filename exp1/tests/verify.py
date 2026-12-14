@@ -141,3 +141,4 @@ def tray_action(count, restore):
 
 def exercise(app):
     event('start')
+    point(740, 689)
