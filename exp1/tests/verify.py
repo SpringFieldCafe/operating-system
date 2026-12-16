@@ -151,3 +151,4 @@ def exercise(app):
         require(int(r['kmh']) == speed, 'Wrong speed')
         time.sleep(1.1)
         screenshot(f'0{i+2}-speed-{speed}')
+    first = rows()[-1]
