@@ -147,3 +147,4 @@ def exercise(app):
     (out / 'windows.txt').write_text(windows())
     for i, speed in enumerate((36,72,108,144)):
         click(138+105*i, 628)
+        r = event('speed', i+1)
