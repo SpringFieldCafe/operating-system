@@ -165,3 +165,4 @@ def exercise(app):
                 for sign,r in ((1,last),(-1,first)))
     require(extra >= 8, 'Missed accumulated timer expirations')
     screenshot('06-details')
+    click(994,30)
