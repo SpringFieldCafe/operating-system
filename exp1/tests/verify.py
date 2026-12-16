@@ -149,3 +149,4 @@ def exercise(app):
         click(138+105*i, 628)
         r = event('speed', i+1)
         require(int(r['kmh']) == speed, 'Wrong speed')
+        time.sleep(1.1)
