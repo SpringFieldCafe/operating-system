@@ -182,3 +182,4 @@ def exercise(app):
     screenshot('10-restored')
     click(1082, 30)
     event('hide',2)
+    event('tray_ready',2)
