@@ -167,3 +167,4 @@ def exercise(app):
     screenshot('06-details')
     click(994,30)
     event('details_off')
+    click(243,628)
