@@ -144,3 +144,4 @@ def exercise(app):
     point(740, 689)
     wait_for(lambda: any(int(r['paints']) >= 2 for r in rows()), 'First frame missing')
     screenshot('01-start')
+    (out / 'windows.txt').write_text(windows())
