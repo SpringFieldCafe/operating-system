@@ -185,3 +185,4 @@ def exercise(app):
     event('tray_ready',2)
     screenshot('11-hidden')
     tray_action(2, False)
+    require(app.wait(timeout=5) == 0, 'Tray exit failed')
