@@ -184,3 +184,4 @@ def exercise(app):
     event('hide',2)
     event('tray_ready',2)
     screenshot('11-hidden')
+    tray_action(2, False)
