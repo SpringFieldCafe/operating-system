@@ -179,3 +179,4 @@ def exercise(app):
     tray_action(1, True)
     event('restore')
     time.sleep(.3)
+    screenshot('10-restored')
