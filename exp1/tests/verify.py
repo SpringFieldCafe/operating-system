@@ -148,3 +148,4 @@ def exercise(app):
     for i, speed in enumerate((36,72,108,144)):
         click(138+105*i, 628)
         r = event('speed', i+1)
+        require(int(r['kmh']) == speed, 'Wrong speed')
