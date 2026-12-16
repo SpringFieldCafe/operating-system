@@ -161,3 +161,4 @@ def exercise(app):
     event('details_on')
     time.sleep(.45)
     last = rows()[-1]
+    extra = sum(sign*(int(r['expirations'])-int(r['callbacks']))
