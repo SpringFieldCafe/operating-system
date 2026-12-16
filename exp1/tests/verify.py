@@ -168,3 +168,4 @@ def exercise(app):
     click(994,30)
     event('details_off')
     click(243,628)
+    event('speed',5)
