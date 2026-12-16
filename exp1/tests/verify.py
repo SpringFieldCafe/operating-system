@@ -162,3 +162,4 @@ def exercise(app):
     time.sleep(.45)
     last = rows()[-1]
     extra = sum(sign*(int(r['expirations'])-int(r['callbacks']))
+                for sign,r in ((1,last),(-1,first)))
