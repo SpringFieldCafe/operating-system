@@ -178,3 +178,4 @@ def exercise(app):
     time.sleep(5)
     tray_action(1, True)
     event('restore')
+    time.sleep(.3)
