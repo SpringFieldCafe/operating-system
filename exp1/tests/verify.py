@@ -187,3 +187,4 @@ def exercise(app):
     tray_action(2, False)
     require(app.wait(timeout=5) == 0, 'Tray exit failed')
     time.sleep(.35)
+    screenshot('13-exited')
