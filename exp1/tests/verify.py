@@ -155,3 +155,4 @@ def exercise(app):
     app.send_signal(signal.SIGSTOP)
     try:
         time.sleep(.22)
+    finally:
