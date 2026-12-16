@@ -145,3 +145,4 @@ def exercise(app):
     wait_for(lambda: any(int(r['paints']) >= 2 for r in rows()), 'First frame missing')
     screenshot('01-start')
     (out / 'windows.txt').write_text(windows())
+    for i, speed in enumerate((36,72,108,144)):
