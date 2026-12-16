@@ -173,3 +173,4 @@ def exercise(app):
     screenshot('07-foreground')
     click(1082, 30)
     event('hide')
+    event('tray_ready')
