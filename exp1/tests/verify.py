@@ -188,3 +188,4 @@ def exercise(app):
     require(app.wait(timeout=5) == 0, 'Tray exit failed')
     time.sleep(.35)
     screenshot('13-exited')
+    require('Coast Drive' not in windows(), 'Window still present after exit')
