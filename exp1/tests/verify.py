@@ -157,3 +157,4 @@ def exercise(app):
         time.sleep(.22)
     finally:
         app.send_signal(signal.SIGCONT)
+    click(994,30)
