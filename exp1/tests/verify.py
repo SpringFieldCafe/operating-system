@@ -158,3 +158,4 @@ def exercise(app):
     finally:
         app.send_signal(signal.SIGCONT)
     click(994,30)
+    event('details_on')
