@@ -160,3 +160,4 @@ def exercise(app):
     click(994,30)
     event('details_on')
     time.sleep(.45)
+    last = rows()[-1]
