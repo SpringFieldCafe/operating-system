@@ -171,3 +171,4 @@ def exercise(app):
     event('speed',5)
     wait_for(lambda: .25 < float(rows()[-1]['x'])/1120 < .54, 'Missed mid-track view', 11)
     screenshot('07-foreground')
+    click(1082, 30)
