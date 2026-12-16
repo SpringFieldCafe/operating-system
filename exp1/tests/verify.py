@@ -176,3 +176,4 @@ def exercise(app):
     event('tray_ready')
     screenshot('08-tray')
     time.sleep(5)
+    tray_action(1, True)
