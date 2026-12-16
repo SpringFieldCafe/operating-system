@@ -166,3 +166,4 @@ def exercise(app):
     require(extra >= 8, 'Missed accumulated timer expirations')
     screenshot('06-details')
     click(994,30)
+    event('details_off')
