@@ -153,3 +153,4 @@ def exercise(app):
         screenshot(f'0{i+2}-speed-{speed}')
     first = rows()[-1]
     app.send_signal(signal.SIGSTOP)
+    try:
