@@ -181,3 +181,4 @@ def exercise(app):
     time.sleep(.3)
     screenshot('10-restored')
     click(1082, 30)
+    event('hide',2)
