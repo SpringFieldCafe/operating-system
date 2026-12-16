@@ -180,3 +180,4 @@ def exercise(app):
     event('restore')
     time.sleep(.3)
     screenshot('10-restored')
+    click(1082, 30)
