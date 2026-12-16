@@ -154,3 +154,4 @@ def exercise(app):
     first = rows()[-1]
     app.send_signal(signal.SIGSTOP)
     try:
+        time.sleep(.22)
