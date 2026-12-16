@@ -164,3 +164,4 @@ def exercise(app):
     extra = sum(sign*(int(r['expirations'])-int(r['callbacks']))
                 for sign,r in ((1,last),(-1,first)))
     require(extra >= 8, 'Missed accumulated timer expirations')
+    screenshot('06-details')
