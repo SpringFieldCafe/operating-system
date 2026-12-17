@@ -204,3 +204,4 @@ def analyse(extra):
         require(int(b['laps']) == laps and abs(float(b['x'])-62-996*f)<.001 and
                 abs(float(b['y'])-46-428*f)<.001, 'Position does not match route')
         if dt > 0:
+            speeds[a['kmh']] = round(3.6*ds/dt, 3)
