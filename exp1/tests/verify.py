@@ -232,3 +232,4 @@ if __name__ == '__main__':
     finally:
         if process.poll() is None:
             process.terminate()
+            process.wait(timeout=4)
