@@ -205,3 +205,4 @@ def analyse(extra):
                 abs(float(b['y'])-46-428*f)<.001, 'Position does not match route')
         if dt > 0:
             speeds[a['kmh']] = round(3.6*ds/dt, 3)
+    require(sorted(speeds.values()) == [36,72,108,144], 'Missing speed')
