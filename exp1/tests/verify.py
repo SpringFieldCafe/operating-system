@@ -218,3 +218,4 @@ def analyse(extra):
                    hidden_seconds=diff('elapsed_ns')/1e9, hidden_metres=diff('distance_nm')/1e9,
                    hidden_paints=diff('paints'), hidden_expirations=diff('expirations'),
                    expirations=int(end['expirations']), callbacks=int(end['callbacks']),
+                   max_batch=int(end['max_batch']), extra_during_delay=extra, tray_exit=0)
