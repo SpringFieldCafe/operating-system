@@ -230,3 +230,4 @@ if __name__ == '__main__':
     try:
         analyse(exercise(process))
     finally:
+        if process.poll() is None:
