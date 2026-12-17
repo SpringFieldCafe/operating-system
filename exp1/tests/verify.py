@@ -216,3 +216,4 @@ def analyse(extra):
     require(int(end['laps']) >= 1, 'No completed lap')
     results = dict(speed_kmh=speeds, laps=int(end['laps']), samples=len(trace),
                    hidden_seconds=diff('elapsed_ns')/1e9, hidden_metres=diff('distance_nm')/1e9,
+                   hidden_paints=diff('paints'), hidden_expirations=diff('expirations'),
