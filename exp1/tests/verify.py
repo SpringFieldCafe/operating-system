@@ -223,3 +223,6 @@ def analyse(extra):
     print('PASS  four speeds / position / laps / hidden timer / restore / tray exit')
     for k,v in results.items():
         print(f'{k:22} {v}')
+
+
+if __name__ == '__main__':
