@@ -195,3 +195,4 @@ def exercise(app):
 def analyse(extra):
     trace = rows()
     speeds = {}
+    for a,b in zip(trace,trace[1:]):
