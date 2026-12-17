@@ -193,3 +193,4 @@ def exercise(app):
 
 
 def analyse(extra):
+    trace = rows()
