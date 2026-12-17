@@ -200,3 +200,4 @@ def analyse(extra):
         ds = int(b['distance_nm'])-int(a['distance_nm'])
         require(dt >= 0 and ds*36 == int(a['kmh'])*10*dt, 'Speed discontinuity')
         laps, remaining = divmod(int(b['distance_nm']), 200_000_000_000)
+        f = remaining/200_000_000_000
