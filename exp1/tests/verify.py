@@ -213,3 +213,4 @@ def analyse(extra):
     require(diff('background_ns') == diff('elapsed_ns'), 'Background accounting error')
     require(int(end['max_batch']) >= 5 and int(end['expirations']) > int(end['callbacks']),
             'Missed delayed read')
+    require(int(end['laps']) >= 1, 'No completed lap')
