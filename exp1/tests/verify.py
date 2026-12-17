@@ -229,3 +229,4 @@ if __name__ == '__main__':
     process = subprocess.Popen(['./coast', str(csv_file)])
     try:
         analyse(exercise(process))
+    finally:
