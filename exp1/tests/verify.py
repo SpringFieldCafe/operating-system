@@ -231,3 +231,4 @@ if __name__ == '__main__':
         analyse(exercise(process))
     finally:
         if process.poll() is None:
+            process.terminate()
