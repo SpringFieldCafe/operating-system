@@ -190,3 +190,6 @@ def exercise(app):
     screenshot('13-exited')
     require('Coast Drive' not in windows(), 'Window still present after exit')
     return extra
+
+
+def analyse(extra):
