@@ -217,3 +217,4 @@ def analyse(extra):
     results = dict(speed_kmh=speeds, laps=int(end['laps']), samples=len(trace),
                    hidden_seconds=diff('elapsed_ns')/1e9, hidden_metres=diff('distance_nm')/1e9,
                    hidden_paints=diff('paints'), hidden_expirations=diff('expirations'),
+                   expirations=int(end['expirations']), callbacks=int(end['callbacks']),
