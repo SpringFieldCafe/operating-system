@@ -207,3 +207,4 @@ def analyse(extra):
             speeds[a['kmh']] = round(3.6*ds/dt, 3)
     require(sorted(speeds.values()) == [36,72,108,144], 'Missing speed')
     hide, back, end = event('hide'), event('restore'), event('exit')
+    diff = lambda key: int(back[key])-int(hide[key])
