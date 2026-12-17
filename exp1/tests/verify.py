@@ -214,3 +214,4 @@ def analyse(extra):
     require(int(end['max_batch']) >= 5 and int(end['expirations']) > int(end['callbacks']),
             'Missed delayed read')
     require(int(end['laps']) >= 1, 'No completed lap')
+    results = dict(speed_kmh=speeds, laps=int(end['laps']), samples=len(trace),
