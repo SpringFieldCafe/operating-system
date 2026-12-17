@@ -211,3 +211,4 @@ def analyse(extra):
     require(diff('elapsed_ns') >= 5_000_000_000 and diff('distance_nm') > 0, 'No hidden motion')
     require(diff('paints') == 0 and diff('expirations') > 0, 'Hidden rendering/timer failure')
     require(diff('background_ns') == diff('elapsed_ns'), 'Background accounting error')
+    require(int(end['max_batch']) >= 5 and int(end['expirations']) > int(end['callbacks']),
