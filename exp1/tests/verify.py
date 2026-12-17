@@ -196,3 +196,4 @@ def analyse(extra):
     trace = rows()
     speeds = {}
     for a,b in zip(trace,trace[1:]):
+        dt = int(b['elapsed_ns'])-int(a['elapsed_ns'])
