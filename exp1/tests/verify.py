@@ -221,3 +221,4 @@ def analyse(extra):
                    max_batch=int(end['max_batch']), extra_during_delay=extra, tray_exit=0)
     (out / 'checks.json').write_text(json.dumps(results, indent=2)+'\n')
     print('PASS  four speeds / position / laps / hidden timer / restore / tray exit')
+    for k,v in results.items():
