@@ -233,3 +233,4 @@ if __name__ == '__main__':
         if process.poll() is None:
             process.terminate()
             process.wait(timeout=4)
+        load(X,'XCloseDisplay',integer,ptr)(display)
