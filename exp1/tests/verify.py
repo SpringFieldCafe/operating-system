@@ -222,3 +222,4 @@ def analyse(extra):
     (out / 'checks.json').write_text(json.dumps(results, indent=2)+'\n')
     print('PASS  four speeds / position / laps / hidden timer / restore / tray exit')
     for k,v in results.items():
+        print(f'{k:22} {v}')
