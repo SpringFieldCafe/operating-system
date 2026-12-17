@@ -209,3 +209,4 @@ def analyse(extra):
     hide, back, end = event('hide'), event('restore'), event('exit')
     diff = lambda key: int(back[key])-int(hide[key])
     require(diff('elapsed_ns') >= 5_000_000_000 and diff('distance_nm') > 0, 'No hidden motion')
+    require(diff('paints') == 0 and diff('expirations') > 0, 'Hidden rendering/timer failure')
