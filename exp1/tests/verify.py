@@ -198,3 +198,4 @@ def analyse(extra):
     for a,b in zip(trace,trace[1:]):
         dt = int(b['elapsed_ns'])-int(a['elapsed_ns'])
         ds = int(b['distance_nm'])-int(a['distance_nm'])
+        require(dt >= 0 and ds*36 == int(a['kmh'])*10*dt, 'Speed discontinuity')
