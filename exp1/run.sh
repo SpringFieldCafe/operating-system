@@ -47,3 +47,4 @@ record(){
     for file in "$work"/*.cpp "$work"/*.h "$work"/coast.pro; do
         cmp -s "$file" "${file##*/}" || cp -- "$file" .
     done
+    record 12-build 'qmake6 -v && qmake6 coast.pro && make -j2 && file ./coast'
