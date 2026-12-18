@@ -11,3 +11,4 @@ mkdir -p "$base/report/runs"
 out=$(mktemp -d "$base/report/runs/$(date +%Y%m%d-%H%M%S)-$mode-XXXXXX")
 echo "Run: report/runs/${out##*/}"
 work=$(mktemp -d)
+cleanup(){
