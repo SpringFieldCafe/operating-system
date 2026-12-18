@@ -13,3 +13,4 @@ echo "Run: report/runs/${out##*/}"
 work=$(mktemp -d)
 cleanup(){
     local rc=$?
+    trap - EXIT
