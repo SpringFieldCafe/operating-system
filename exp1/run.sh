@@ -19,3 +19,4 @@ cleanup(){
     if [[ "$work" =~ ^/tmp/tmp\.[a-zA-Z0-9]+$ ]]; then rm -rf -- "$work"; fi
     echo "$(date -Is) exit=$rc" >> "$out/timeline.log"
     echo "$rc" > "$out/exit.code"
+    if ((rc)); then echo "Run failed. See report/runs/${out##*/}" >&2; fi
