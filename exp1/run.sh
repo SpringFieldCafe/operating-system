@@ -38,3 +38,4 @@ mkdir -p "$build"
 cp -- *.cpp *.h coast.pro "$work/"
 cd "$build"
 record(){
+    export LAB_LINE="$2"
