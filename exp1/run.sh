@@ -17,3 +17,4 @@ cleanup(){
     for pid in ${panel:-} ${wm:-} ${server:-}; do kill "$pid" 2>/dev/null || true; done
     wait || true
     if [[ "$work" =~ ^/tmp/tmp\.[a-zA-Z0-9]+$ ]]; then rm -rf -- "$work"; fi
+    echo "$(date -Is) exit=$rc" >> "$out/timeline.log"
