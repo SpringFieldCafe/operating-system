@@ -45,3 +45,4 @@ record(){
 (
     flock -x 8
     for file in "$work"/*.cpp "$work"/*.h "$work"/coast.pro; do
+        cmp -s "$file" "${file##*/}" || cp -- "$file" .
