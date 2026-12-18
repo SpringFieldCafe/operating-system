@@ -18,3 +18,4 @@ cleanup(){
     wait || true
     if [[ "$work" =~ ^/tmp/tmp\.[a-zA-Z0-9]+$ ]]; then rm -rf -- "$work"; fi
     echo "$(date -Is) exit=$rc" >> "$out/timeline.log"
+    echo "$rc" > "$out/exit.code"
