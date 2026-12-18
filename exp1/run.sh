@@ -39,3 +39,4 @@ cp -- *.cpp *.h coast.pro "$work/"
 cd "$build"
 record(){
     export LAB_LINE="$2"
+    script -qef -T "$out/$1.time" -O "$out/$1.tty" -c \
