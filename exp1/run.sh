@@ -7,3 +7,4 @@ if [[ $# -gt 0 ]]; then
     [[ $# == 1 && $1 == --verify ]] || { echo 'Usage: bash run.sh [--verify]' >&2; exit 2; }
     mode=verify
 fi
+mkdir -p "$base/report/runs"
