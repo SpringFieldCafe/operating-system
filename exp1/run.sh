@@ -8,3 +8,4 @@ if [[ $# -gt 0 ]]; then
     mode=verify
 fi
 mkdir -p "$base/report/runs"
+out=$(mktemp -d "$base/report/runs/$(date +%Y%m%d-%H%M%S)-$mode-XXXXXX")
