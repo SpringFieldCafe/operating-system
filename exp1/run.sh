@@ -21,3 +21,4 @@ cleanup(){
     echo "$rc" > "$out/exit.code"
     if ((rc)); then echo "Run failed. See report/runs/${out##*/}" >&2; fi
     exit "$rc"
+}
