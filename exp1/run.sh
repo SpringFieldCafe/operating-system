@@ -37,3 +37,4 @@ build="$HOME/.cache/os-coast/$key"
 mkdir -p "$build"
 cp -- *.cpp *.h coast.pro "$work/"
 cd "$build"
+record(){
