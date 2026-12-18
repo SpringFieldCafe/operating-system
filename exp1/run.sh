@@ -31,3 +31,4 @@ done
 xdpyinfo >/dev/null || { echo 'Start from a Linux graphical session (WSLg).' >&2; exit 1; }
 
 cd "$base/src"
+sha256sum *.cpp *.h coast.pro > "$out/source.sha256"
