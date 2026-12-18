@@ -4,3 +4,4 @@ export PATH=/usr/bin:/bin LC_ALL=C.UTF-8
 base=$(cd -- "$(dirname -- "$0")" && pwd -P)
 mode=drive
 if [[ $# -gt 0 ]]; then
+    [[ $# == 1 && $1 == --verify ]] || { echo 'Usage: bash run.sh [--verify]' >&2; exit 2; }
