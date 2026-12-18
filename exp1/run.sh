@@ -28,3 +28,4 @@ echo "$(date -Is) $mode" > "$out/timeline.log"
 for bin in Xephyr xauth mcookie xdpyinfo openbox tint2 qmake6 g++ make script; do
     command -v "$bin" >/dev/null || { echo "Missing $bin" >&2; exit 1; }
 done
+xdpyinfo >/dev/null || { echo 'Start from a Linux graphical session (WSLg).' >&2; exit 1; }
