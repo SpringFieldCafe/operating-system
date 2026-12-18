@@ -34,3 +34,4 @@ cd "$base/src"
 sha256sum *.cpp *.h coast.pro > "$out/source.sha256"
 key=$({ cat "$out/source.sha256"; qmake6 -v; g++ -dumpfullversion; } | sha256sum | cut -c1-20)
 build="$HOME/.cache/os-coast/$key"
+mkdir -p "$build"
