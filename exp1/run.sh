@@ -14,3 +14,4 @@ work=$(mktemp -d)
 cleanup(){
     local rc=$?
     trap - EXIT
+    for pid in ${panel:-} ${wm:-} ${server:-}; do kill "$pid" 2>/dev/null || true; done
