@@ -42,3 +42,4 @@ record(){
     script -qef -T "$out/$1.time" -O "$out/$1.tty" -c \
         'stty cols 108 rows 28; printf "\033[1;36m$\033[0m %s\n" "$LAB_LINE"; bash -o pipefail -c "{ $LAB_LINE; } 2>&1 | sed -u -E \"s@/home/[^/ ]+@~@g; s@/mnt/[a-z]/[Uu]sers/[^/ ]+@~@g\" " ' </dev/null
 }
+(
