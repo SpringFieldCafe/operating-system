@@ -24,3 +24,4 @@ cleanup(){
 }
 trap cleanup EXIT
 trap 'exit 130' INT TERM
+echo "$(date -Is) $mode" > "$out/timeline.log"
