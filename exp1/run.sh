@@ -48,3 +48,4 @@ record(){
         cmp -s "$file" "${file##*/}" || cp -- "$file" .
     done
     record 12-build 'qmake6 -v && qmake6 coast.pro && make -j2 && file ./coast'
+) 8>build.lock
