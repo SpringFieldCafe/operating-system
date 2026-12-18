@@ -23,3 +23,4 @@ cleanup(){
     exit "$rc"
 }
 trap cleanup EXIT
+trap 'exit 130' INT TERM
