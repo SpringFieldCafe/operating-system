@@ -93,3 +93,4 @@ echo "$(date -Is) start $DISPLAY" >> "$out/timeline.log"
 ln -s "$out" results
 if [[ $mode == verify ]]; then
     cp "$base/tests/verify.py" .
+    record 13-check 'python3 -u verify.py'
