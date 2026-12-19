@@ -79,3 +79,4 @@ sed -e 's/^panel_items = .*/panel_items = TSC/' \
     -e 's/^taskbar_name = .*/taskbar_name = 0/' \
     -e 's/^time2_format = .*/time2_format = /' \
     -e 's/^time1_format = .*/time1_format = %H:%M/' \
+    -e 's/^background_color = #000000 60/background_color = #102f3c 100/' \
