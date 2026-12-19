@@ -82,3 +82,4 @@ sed -e 's/^panel_items = .*/panel_items = TSC/' \
     -e 's/^background_color = #000000 60/background_color = #102f3c 100/' \
     /etc/xdg/tint2/tint2rc > panel.rc
 tint2 -c "$work/panel.rc" >"$out/tint2.log" 2>&1 &
+panel=$!
