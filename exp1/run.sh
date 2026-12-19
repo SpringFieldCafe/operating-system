@@ -80,3 +80,4 @@ sed -e 's/^panel_items = .*/panel_items = TSC/' \
     -e 's/^time2_format = .*/time2_format = /' \
     -e 's/^time1_format = .*/time1_format = %H:%M/' \
     -e 's/^background_color = #000000 60/background_color = #102f3c 100/' \
+    /etc/xdg/tint2/tint2rc > panel.rc
