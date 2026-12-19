@@ -89,3 +89,4 @@ for i in {1..50}; do
     sleep .1
 done
 sleep .25
+echo "$(date -Is) start $DISPLAY" >> "$out/timeline.log"
