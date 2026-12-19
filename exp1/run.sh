@@ -84,3 +84,4 @@ sed -e 's/^panel_items = .*/panel_items = TSC/' \
 tint2 -c "$work/panel.rc" >"$out/tint2.log" 2>&1 &
 panel=$!
 for i in {1..50}; do
+    kill -0 "$panel" "$wm"
