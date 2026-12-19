@@ -83,3 +83,4 @@ sed -e 's/^panel_items = .*/panel_items = TSC/' \
     /etc/xdg/tint2/tint2rc > panel.rc
 tint2 -c "$work/panel.rc" >"$out/tint2.log" 2>&1 &
 panel=$!
+for i in {1..50}; do
