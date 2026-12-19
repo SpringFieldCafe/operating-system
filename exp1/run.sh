@@ -64,3 +64,4 @@ server=$!
 export DISPLAY=":$n" XAUTHORITY="$work/auth" QT_QPA_PLATFORM=xcb QT_SCALE_FACTOR=1
 export XDG_CONFIG_HOME="$work/config" XDG_CACHE_HOME="$work/cache" XDG_DATA_HOME="$work/data"
 unset WAYLAND_DISPLAY SESSION_MANAGER
+mkdir -p "$XDG_CONFIG_HOME" "$XDG_CACHE_HOME" "$XDG_DATA_HOME"
