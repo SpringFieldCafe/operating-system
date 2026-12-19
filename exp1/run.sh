@@ -71,3 +71,4 @@ for i in {1..60}; do
     sleep .1
 done
 xdpyinfo >/dev/null
+openbox --sm-disable >"$out/openbox.log" 2>&1 &
