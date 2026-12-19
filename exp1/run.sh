@@ -56,3 +56,4 @@ for ((n=91; n<180; n++)); do
     if [[ ! -e "/tmp/.X$n-lock" && ! -S "/tmp/.X11-unix/X$n" ]]; then break; fi
 done
 ((n<180)) || exit 1
+touch auth
