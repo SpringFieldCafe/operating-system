@@ -62,3 +62,4 @@ Xephyr ":$n" -screen 1120x710 -nolisten tcp -auth "$work/auth" -noreset \
     -title 'Coast Drive | Ubuntu' >"$out/xephyr.log" 2>&1 &
 server=$!
 export DISPLAY=":$n" XAUTHORITY="$work/auth" QT_QPA_PLATFORM=xcb QT_SCALE_FACTOR=1
+export XDG_CONFIG_HOME="$work/config" XDG_CACHE_HOME="$work/cache" XDG_DATA_HOME="$work/data"
