@@ -69,3 +69,4 @@ for i in {1..60}; do
     kill -0 "$server"
     if xdpyinfo >/dev/null 2>&1; then break; fi
     sleep .1
+done
