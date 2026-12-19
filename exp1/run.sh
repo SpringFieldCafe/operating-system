@@ -73,3 +73,4 @@ done
 xdpyinfo >/dev/null
 openbox --sm-disable >"$out/openbox.log" 2>&1 &
 wm=$!
+sleep .45
