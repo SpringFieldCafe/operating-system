@@ -85,3 +85,4 @@ tint2 -c "$work/panel.rc" >"$out/tint2.log" 2>&1 &
 panel=$!
 for i in {1..50}; do
     kill -0 "$panel" "$wm"
+    if [[ -f "$out/tint2.log" ]] && grep -q 'systray started' "$out/tint2.log"; then break; fi
