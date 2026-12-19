@@ -74,3 +74,4 @@ xdpyinfo >/dev/null
 openbox --sm-disable >"$out/openbox.log" 2>&1 &
 wm=$!
 sleep .45
+sed -e 's/^panel_items = .*/panel_items = TSC/' \
