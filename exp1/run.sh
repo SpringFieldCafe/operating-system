@@ -70,3 +70,4 @@ for i in {1..60}; do
     if xdpyinfo >/dev/null 2>&1; then break; fi
     sleep .1
 done
+xdpyinfo >/dev/null
