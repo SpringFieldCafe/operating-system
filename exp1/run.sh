@@ -68,3 +68,4 @@ mkdir -p "$XDG_CONFIG_HOME" "$XDG_CACHE_HOME" "$XDG_DATA_HOME"
 for i in {1..60}; do
     kill -0 "$server"
     if xdpyinfo >/dev/null 2>&1; then break; fi
+    sleep .1
