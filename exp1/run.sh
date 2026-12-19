@@ -75,3 +75,4 @@ openbox --sm-disable >"$out/openbox.log" 2>&1 &
 wm=$!
 sleep .45
 sed -e 's/^panel_items = .*/panel_items = TSC/' \
+    -e 's/^panel_size = .*/panel_size = 100% 34/' \
