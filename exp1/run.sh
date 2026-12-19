@@ -51,3 +51,5 @@ record(){
 ) 8>build.lock
 cp ./coast "$work/"
 cd "$work"
+
+for ((n=91; n<180; n++)); do
