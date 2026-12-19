@@ -92,3 +92,4 @@ sleep .25
 echo "$(date -Is) start $DISPLAY" >> "$out/timeline.log"
 ln -s "$out" results
 if [[ $mode == verify ]]; then
+    cp "$base/tests/verify.py" .
