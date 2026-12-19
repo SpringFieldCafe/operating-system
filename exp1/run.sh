@@ -76,3 +76,4 @@ wm=$!
 sleep .45
 sed -e 's/^panel_items = .*/panel_items = TSC/' \
     -e 's/^panel_size = .*/panel_size = 100% 34/' \
+    -e 's/^taskbar_name = .*/taskbar_name = 0/' \
