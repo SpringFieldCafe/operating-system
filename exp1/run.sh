@@ -59,3 +59,4 @@ done
 touch auth
 xauth -f "$work/auth" add ":$n" . "$(mcookie)"
 Xephyr ":$n" -screen 1120x710 -nolisten tcp -auth "$work/auth" -noreset \
+    -title 'Coast Drive | Ubuntu' >"$out/xephyr.log" 2>&1 &
