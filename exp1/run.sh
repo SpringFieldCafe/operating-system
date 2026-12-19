@@ -57,3 +57,4 @@ for ((n=91; n<180; n++)); do
 done
 ((n<180)) || exit 1
 touch auth
+xauth -f "$work/auth" add ":$n" . "$(mcookie)"
