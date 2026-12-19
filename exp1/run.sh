@@ -58,3 +58,4 @@ done
 ((n<180)) || exit 1
 touch auth
 xauth -f "$work/auth" add ":$n" . "$(mcookie)"
+Xephyr ":$n" -screen 1120x710 -nolisten tcp -auth "$work/auth" -noreset \
