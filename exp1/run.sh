@@ -86,3 +86,4 @@ panel=$!
 for i in {1..50}; do
     kill -0 "$panel" "$wm"
     if [[ -f "$out/tint2.log" ]] && grep -q 'systray started' "$out/tint2.log"; then break; fi
+    sleep .1
