@@ -6,3 +6,4 @@ set print thread-events off
 set disable-randomization off
 set trace-commands on
 break motion.h:33
+run
