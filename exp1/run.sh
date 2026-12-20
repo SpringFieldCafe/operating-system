@@ -96,3 +96,4 @@ if [[ $mode == verify ]]; then
     record 13-check 'python3 -u verify.py'
 else
     record 13-drive './coast results/drive.csv'
+fi
