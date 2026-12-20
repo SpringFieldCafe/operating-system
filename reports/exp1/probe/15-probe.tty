@@ -1,0 +1,6 @@
+Script started on 2026-12-19 20:07:15+08:00 [COMMAND="stty cols 108 rows 28; printf "\033[1;36m$\033[0m %s\n" "$LAB_LINE"; bash -c "gdb(){ command gdb -nx --data-directory=\"\$GDBDATA\" \"\$@\"; }; $LAB_LINE"" <not executed on terminal>]
+[1;36m$[0m g++ -std=c++17 -g -O0 -Wall -Wextra motion_probe.cpp -o motion_probe && ./motion_probe
+distance_nm=368481826480 background_ns=5810144475
+x=901.039 y=406.551
+
+Script done on 2026-12-19 20:07:16+08:00 [COMMAND_EXIT_CODE="0"]
