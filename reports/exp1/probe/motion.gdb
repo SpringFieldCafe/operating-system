@@ -12,3 +12,4 @@ print gear
 print distance
 next
 print distance
+finish
