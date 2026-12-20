@@ -8,3 +8,4 @@ set trace-commands on
 break motion.h:33
 run
 print dt
+print gear
