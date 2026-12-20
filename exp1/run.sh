@@ -95,3 +95,4 @@ if [[ $mode == verify ]]; then
     cp "$base/tests/verify.py" .
     record 13-check 'python3 -u verify.py'
 else
+    record 13-drive './coast results/drive.csv'
