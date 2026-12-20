@@ -11,3 +11,4 @@ print dt
 print gear
 print distance
 next
+print distance
