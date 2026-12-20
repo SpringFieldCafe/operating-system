@@ -3,3 +3,4 @@ setlocal
 pushd "%~dp0" || exit /b 1
 set "mode="
 if /i "%~1"=="--verify" set "mode=--verify"
+wsl.exe -d Ubuntu --exec /bin/bash ./run.sh %mode%
