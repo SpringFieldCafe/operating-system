@@ -1,0 +1,9 @@
+image	terminal	end_byte
+14-download-start.png	14-download.tty	1888
+14-download-fetched.png	14-download.tty	6224
+14-download-end.png	14-download.tty	6224
+14b-download-start.png	14b-download.tty	1818
+14b-download-fetched.png	14b-download.tty	6802
+14b-download-end.png	14b-download.tty	6802
+15-probe-end.png	15-probe.tty	411
+16-gdb-end.png	16-gdb.tty	1098
