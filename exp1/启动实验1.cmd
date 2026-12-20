@@ -6,3 +6,4 @@ if /i "%~1"=="--verify" set "mode=--verify"
 wsl.exe -d Ubuntu --exec /bin/bash ./run.sh %mode%
 set "rc=%errorlevel%"
 popd
+if not "%rc%"=="0" pause
