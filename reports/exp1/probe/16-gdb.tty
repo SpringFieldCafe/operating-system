@@ -1,0 +1,32 @@
+Script started on 2026-12-19 20:07:16+08:00 [COMMAND="stty cols 108 rows 28; printf "\033[1;36m$\033[0m %s\n" "$LAB_LINE"; bash -c "gdb(){ command gdb -nx --data-directory=\"\$GDBDATA\" \"\$@\"; }; $LAB_LINE"" <not executed on terminal>]
+[1;36m$[0m gdb -q -batch -x motion.gdb ./motion_probe
++break motion.h:33
+Breakpoint 1: file /tmp/lab1-gdb.sbmNKdmv/motion.h, line 33.
++run
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/usr/lib/x86_64-linux-gnu/libthread_db.so.1".
+
+Breakpoint 1, Motion::advance (this=, timestamp=15897977365) at /tmp/lab1-gdb.sbmNKdmv/motion.h:33
+33	        distance += speed[gear] * dt;
++print dt
+$1 = 5810144475
++print gear
+$2 = 1
++print distance
+$3 = 252278936980
++next
+34	        if (hidden) background += dt;
++print distance
+$4 = 368481826480
++finish
+main () at motion_probe.cpp:12
+12	    std::cout << "distance_nm=" << m.distance
++print m.background
+$5 = 5810144475
++continue
+distance_nm=368481826480 background_ns=5810144475
+x=901.039 y=406.551
+[Inferior 1 (process 760) exited normally]
++quit $_exitcode
+
+Script done on 2026-12-19 20:07:17+08:00 [COMMAND_EXIT_CODE="0"]
