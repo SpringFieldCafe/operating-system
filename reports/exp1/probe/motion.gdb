@@ -15,3 +15,4 @@ print distance
 finish
 print m.background
 continue
+quit $_exitcode
