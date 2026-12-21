@@ -5,3 +5,4 @@
 int main() {
     Motion m;
     m.gear = 1;
+    m.elapsed = 10'087'832'890;
