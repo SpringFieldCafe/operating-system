@@ -1,0 +1,8 @@
+2026-12-19T20:05:40+08:00
+2026-12-19T20:06:01+08:00 download exit=0
+2026-12-19T20:06:52+08:00
+2026-12-19T20:07:15+08:00 download exit=0
+2026-12-19T20:07:15+08:00 start 15-probe g++ -std=c++17 -g -O0 -Wall -Wextra motion_probe.cpp -o motion_probe && ./motion_probe
+2026-12-19T20:07:16+08:00 end 15-probe exit=0
+2026-12-19T20:07:16+08:00 start 16-gdb gdb -q -batch -x motion.gdb ./motion_probe
+2026-12-19T20:07:17+08:00 end 16-gdb exit=0
