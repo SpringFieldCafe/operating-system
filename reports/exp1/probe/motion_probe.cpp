@@ -3,3 +3,4 @@
 #include <iostream>
 
 int main() {
+    Motion m;
