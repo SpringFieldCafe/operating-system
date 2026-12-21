@@ -12,3 +12,4 @@ int main() {
     std::cout << "distance_nm=" << m.distance
               << " background_ns=" << m.background << '\n'
               << std::fixed << std::setprecision(3)
+              << "x=" << m.x() << " y=" << m.y() << '\n';
