@@ -9,3 +9,4 @@ int main() {
     m.distance = 252'278'936'980;
     m.hidden = true;
     m.advance(15'897'977'365);
+    std::cout << "distance_nm=" << m.distance
