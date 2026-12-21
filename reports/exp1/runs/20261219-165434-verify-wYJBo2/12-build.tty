@@ -1,0 +1,11 @@
+Script started on 2026-12-19 16:54:35+08:00 [COMMAND="stty cols 108 rows 28; printf "\033[1;36m$\033[0m %s\n" "$LAB_LINE"; bash -o pipefail -c "{ $LAB_LINE; } 2>&1 | sed -u -E \"s@/home/[^/ ]+@~@g; s@/mnt/[a-z]/[Uu]sers/[^/ ]+@~@g\" " " <not executed on terminal>]
+[1;36m$[0m qmake6 -v && qmake6 coast.pro && make -j2 && file ./coast
+QMake version 3.1
+Using Qt version 6.10.2 in /usr/lib/x86_64-linux-gnu
+Info: creating stash file ~/.cache/os-coast/36aacacbbd530a9c7560/.qmake.stash
+compiling main.cpp
+compiling coast.cpp
+linking coast
+./coast: ELF 64-bit LSB pie executable, x86-64, version 1 (GNU/Linux), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=94f39748025569b3c6db998ae516f888c0b7dc5d, for GNU/Linux 3.2.0, not stripped
+
+Script done on 2026-12-19 16:54:46+08:00 [COMMAND_EXIT_CODE="0"]
