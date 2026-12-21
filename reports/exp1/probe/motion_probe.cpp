@@ -11,3 +11,4 @@ int main() {
     m.advance(15'897'977'365);
     std::cout << "distance_nm=" << m.distance
               << " background_ns=" << m.background << '\n'
+              << std::fixed << std::setprecision(3)
