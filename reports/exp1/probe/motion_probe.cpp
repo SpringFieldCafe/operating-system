@@ -4,3 +4,4 @@
 
 int main() {
     Motion m;
+    m.gear = 1;
