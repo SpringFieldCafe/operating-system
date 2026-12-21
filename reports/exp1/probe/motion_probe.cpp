@@ -8,3 +8,4 @@ int main() {
     m.elapsed = 10'087'832'890;
     m.distance = 252'278'936'980;
     m.hidden = true;
+    m.advance(15'897'977'365);
