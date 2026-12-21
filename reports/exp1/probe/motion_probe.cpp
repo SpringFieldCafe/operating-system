@@ -13,3 +13,4 @@ int main() {
               << " background_ns=" << m.background << '\n'
               << std::fixed << std::setprecision(3)
               << "x=" << m.x() << " y=" << m.y() << '\n';
+    return m.distance == 368'481'826'480 && m.background == 5'810'144'475 ? 0 : 1;
