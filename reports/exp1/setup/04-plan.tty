@@ -1,0 +1,217 @@
+Script started on 2026-12-19 16:22:19+08:00 [COMMAND="stty cols 108 rows 28; printf "\033[1;36m#\033[0m %s\n" "$LAB_LINE"; bash -o pipefail -c "$LAB_LINE"" <not executed on terminal>]
+[1;36m#[0m apt-get -s --no-remove --no-install-recommends install qt6-base-dev tint2 openbox xserver-xephyr
+Reading package lists... 0%Reading package lists... 100%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 0%Reading state information... Done
+Solving dependencies... 0%Solving dependencies... 10%Solving dependencies... Done
+The following additional packages will be installed:
+  fonts-urw-base35 libb2-1 libdeflate0 libdouble-conversion3 libevdev2 libfontenc1 libgl-dev libglx-dev
+  libgs-common libgs10 libgs10-common libgudev-1.0-0 libicu78 libid3tag0 libidn12 libijs-0.35 libimlib2t64
+  libinput-bin libinput10 libjbig0 libjbig2dec0 liblerc4 libmd4c0 libmtdev1t64 libobrender32 libobt2
+  libopengl-dev libopengl0 libopenjp2-7 libpango-1.0-0 libpangocairo-1.0-0 libpangoft2-1.0-0
+  libpangoxft-1.0-0 libpaper2 libpcre2-16-0 libpcre2-8-0 libpcre2-posix3 libproxy1v5 libqt6concurrent6
+  libqt6core6t64 libqt6dbus6 libqt6gui6 libqt6network6 libqt6opengl6 libqt6openglwidgets6
+  libqt6printsupport6 libqt6sql6 libqt6test6 libqt6waylandclient6 libqt6widgets6 libqt6wlshellintegration6
+  libqt6xml6 libspectre1 libstartup-notification0 libtiff6 libts0t64 libunwind8 libvulkan-dev
+  libwacom-common libwacom9 libwebp7 libwebpdemux2 libxcb-cursor0 libxcb-icccm4 libxcb-image0
+  libxcb-keysyms1 libxcb-render-util0 libxcb-util1 libxcb-xinput0 libxcb-xkb1 libxcb-xv0 libxfont2
+  libxkbcommon-x11-0 poppler-data qmake6 qmake6-bin qt6-base-dev-tools qt6-qpa-plugins x11-xkb-utils
+  xfonts-encodings xfonts-utils xserver-common
+Suggested packages:
+  fonts-freefont-otf | fonts-freefont-ttf fonts-texgyre libwacom-bin fonts-dejavu libxml2-dev scrot
+  openbox-gnome-session openbox-kde-session poppler-utils ghostscript fonts-japanese-mincho
+  | fonts-ipafont-mincho fonts-japanese-gothic | fonts-ipafont-gothic fonts-arphic-ukai fonts-arphic-uming
+  fonts-nanum cmake
+Recommended packages:
+  fonts-droid-fallback libpaper-utils qt6-translations-l10n qt6-gtk-platformtheme qt6-svg-plugins
+  qt6-wayland libqt6sql6-sqlite | libqt6sql6-mysql | libqt6sql6-odbc | libqt6sql6-psql | libqt6sql6-ibase
+  obconf | obconf-qt xfonts-base
+The following NEW packages will be installed:
+  fonts-urw-base35 libb2-1 libdeflate0 libdouble-conversion3 libevdev2 libfontenc1 libgl-dev libglx-dev
+  libgs-common libgs10 libgs10-common libgudev-1.0-0 libicu78 libid3tag0 libidn12 libijs-0.35 libimlib2t64
+  libinput-bin libinput10 libjbig0 libjbig2dec0 liblerc4 libmd4c0 libmtdev1t64 libobrender32 libobt2
+  libopengl-dev libopengl0 libopenjp2-7 libpangoxft-1.0-0 libpaper2 libpcre2-16-0 libproxy1v5
+  libqt6concurrent6 libqt6core6t64 libqt6dbus6 libqt6gui6 libqt6network6 libqt6opengl6
+  libqt6openglwidgets6 libqt6printsupport6 libqt6sql6 libqt6test6 libqt6waylandclient6 libqt6widgets6
+  libqt6wlshellintegration6 libqt6xml6 libspectre1 libstartup-notification0 libtiff6 libts0t64 libunwind8
+  libvulkan-dev libwacom-common libwacom9 libwebp7 libwebpdemux2 libxcb-cursor0 libxcb-icccm4
+  libxcb-image0 libxcb-keysyms1 libxcb-render-util0 libxcb-util1 libxcb-xinput0 libxcb-xkb1 libxcb-xv0
+  libxfont2 libxkbcommon-x11-0 openbox poppler-data qmake6 qmake6-bin qt6-base-dev qt6-base-dev-tools
+  qt6-qpa-plugins tint2 x11-xkb-utils xfonts-encodings xfonts-utils xserver-common xserver-xephyr
+The following packages will be upgraded:
+  libpango-1.0-0 libpangocairo-1.0-0 libpangoft2-1.0-0 libpcre2-8-0 libpcre2-posix3
+5 upgraded, 81 newly installed, 0 to remove and 254 not upgraded.
+Inst poppler-data (0.4.12-1build1 Ubuntu:26.04/resolute [all])
+Inst libpcre2-8-0 [10.46-1build1] (10.46-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [amd64])
+Conf libpcre2-8-0 (10.46-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [amd64])
+Inst libevdev2 (1.13.6+dfsg-1 Ubuntu:26.04/resolute [amd64])
+Inst libfontenc1 (1:1.1.8-1build2 Ubuntu:26.04/resolute [amd64])
+Inst xfonts-encodings (1:1.0.5-0ubuntu3 Ubuntu:26.04/resolute [all])
+Inst xfonts-utils (1:7.7+7build1 Ubuntu:26.04/resolute [amd64])
+Inst fonts-urw-base35 (20200910-8build1 Ubuntu:26.04/resolute [all])
+Inst libb2-1 (0.98.1-1.1build2 Ubuntu:26.04/resolute [amd64])
+Inst libdeflate0 (1.23-2ubuntu1 Ubuntu:26.04/resolute [amd64])
+Inst libdouble-conversion3 (3.4.0-1 Ubuntu:26.04/resolute [amd64])
+Inst libglx-dev (1.7.0-3 Ubuntu:26.04/resolute [amd64])
+Inst libgl-dev (1.7.0-3 Ubuntu:26.04/resolute [amd64])
+Inst libgs-common (10.06.0~dfsg-3ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [all])
+Inst libgs10-common (10.06.0~dfsg-3ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [all])
+Inst libidn12 (1.43-2ubuntu0.26.04.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [amd64])
+Inst libijs-0.35 (0.35-16 Ubuntu:26.04/resolute [amd64])
+Inst libjbig2dec0 (0.20-1ubuntu0.26.04.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [amd64])
+Inst libopenjp2-7 (2.5.4-1ubuntu0.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [amd64])
+Inst libpaper2 (2.2.5-0.3maysync1 Ubuntu:26.04/resolute [amd64])
+Inst libjbig0 (2.1-6.1ubuntu3 Ubuntu:26.04/resolute [amd64])
+Inst liblerc4 (4.0.0+ds-5ubuntu2 Ubuntu:26.04/resolute [amd64])
+Inst libwebp7 (1.5.0-0.1build1 Ubuntu:26.04/resolute [amd64])
+Inst libtiff6 (4.7.0-3ubuntu5.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [amd64])
+Inst libgs10 (10.06.0~dfsg-3ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [amd64])
+Inst libgudev-1.0-0 (1:238-7build1 Ubuntu:26.04/resolute [amd64])
+Inst libicu78 (78.2-2ubuntu1.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [amd64])
+Inst libid3tag0 (0.16.3-4 Ubuntu:26.04/resolute [amd64])
+Inst libspectre1 (0.2.12-2 Ubuntu:26.04/resolute [amd64])
+Inst libwebpdemux2 (1.5.0-0.1build1 Ubuntu:26.04/resolute [amd64])
+Inst libimlib2t64 (1.12.6-1 Ubuntu:26.04/resolute [amd64])
+Inst libwacom-common (2.18.0-1 Ubuntu:26.04/resolute [all])
+Inst libwacom9 (2.18.0-1 Ubuntu:26.04/resolute [amd64])
+Inst libinput-bin (1.31.1-1ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [amd64])
+Inst libmtdev1t64 (1.1.7-1build1 Ubuntu:26.04/resolute [amd64])
+Inst libinput10 (1.31.1-1ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [amd64])
+Inst libmd4c0 (0.5.2-2build1 Ubuntu:26.04/resolute [amd64])
+Inst libobt2 (3.6.1-12ubuntu3 Ubuntu:26.04/resolute [amd64])
+Inst libpangocairo-1.0-0 [1.57.0-1] (1.57.0-1ubuntu0.1 Ubuntu:26.04/resolute-security [amd64]) []
+Inst libpangoft2-1.0-0 [1.57.0-1] (1.57.0-1ubuntu0.1 Ubuntu:26.04/resolute-security [amd64]) []
+Inst libpango-1.0-0 [1.57.0-1] (1.57.0-1ubuntu0.1 Ubuntu:26.04/resolute-security [amd64])
+Inst libpangoxft-1.0-0 (1.57.0-1ubuntu0.1 Ubuntu:26.04/resolute-security [amd64])
+Inst libobrender32 (3.6.1-12ubuntu3 Ubuntu:26.04/resolute [amd64])
+Inst libopengl0 (1.7.0-3 Ubuntu:26.04/resolute [amd64])
+Inst libopengl-dev (1.7.0-3 Ubuntu:26.04/resolute [amd64])
+Inst libpcre2-16-0 (10.46-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [amd64])
+Inst libpcre2-posix3 [10.46-1build1] (10.46-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [amd64])
+Inst libproxy1v5 (0.5.12-1 Ubuntu:26.04/resolute [amd64])
+Inst libqt6core6t64 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Inst libqt6concurrent6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Inst libqt6dbus6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Inst libts0t64 (1.22-1.1build2 Ubuntu:26.04/resolute [amd64])
+Inst libxcb-util1 (0.4.1-1build1 Ubuntu:26.04/resolute [amd64])
+Inst libxcb-image0 (0.4.0-2build2 Ubuntu:26.04/resolute [amd64])
+Inst libxcb-render-util0 (0.3.10-1build1 Ubuntu:26.04/resolute [amd64])
+Inst libxcb-cursor0 (0.1.6-1 Ubuntu:26.04/resolute [amd64])
+Inst libxcb-icccm4 (0.4.2-1build1 Ubuntu:26.04/resolute [amd64])
+Inst libxcb-keysyms1 (0.4.1-1build1 Ubuntu:26.04/resolute [amd64])
+Inst libxcb-xinput0 (1.17.0-2ubuntu1 Ubuntu:26.04/resolute [amd64])
+Inst libxcb-xkb1 (1.17.0-2ubuntu1 Ubuntu:26.04/resolute [amd64])
+Inst libxkbcommon-x11-0 (1.13.1-1 Ubuntu:26.04/resolute [amd64])
+Inst libqt6gui6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Inst libqt6network6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Inst libqt6opengl6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Inst libqt6widgets6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Inst libqt6openglwidgets6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Inst libqt6printsupport6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Inst libqt6sql6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Inst libqt6test6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Inst libqt6waylandclient6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Inst libqt6wlshellintegration6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Inst libqt6xml6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Inst libstartup-notification0 (0.12-8build1 Ubuntu:26.04/resolute [amd64])
+Inst libunwind8 (1.8.3-0ubuntu1 Ubuntu:26.04/resolute [amd64])
+Inst libvulkan-dev (1.4.341.0-1 Ubuntu:26.04/resolute [amd64])
+Inst libxcb-xv0 (1.17.0-2ubuntu1 Ubuntu:26.04/resolute [amd64])
+Inst libxfont2 (1:2.0.6-2ubuntu0.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [amd64])
+Inst openbox (3.6.1-12ubuntu3 Ubuntu:26.04/resolute [amd64])
+Inst qmake6-bin (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Inst qmake6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Inst qt6-base-dev-tools (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Inst qt6-qpa-plugins (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Inst qt6-base-dev (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Inst tint2 (17.0.1-1.2build1 Ubuntu:26.04/resolute [amd64])
+Inst x11-xkb-utils (7.7+9build1 Ubuntu:26.04/resolute [amd64])
+Inst xserver-common (2:21.1.22-1ubuntu1.3 Ubuntu:26.04/resolute-updates [all])
+Inst xserver-xephyr (2:21.1.22-1ubuntu1.3 Ubuntu:26.04/resolute-updates [amd64])
+Conf poppler-data (0.4.12-1build1 Ubuntu:26.04/resolute [all])
+Conf libevdev2 (1.13.6+dfsg-1 Ubuntu:26.04/resolute [amd64])
+Conf libfontenc1 (1:1.1.8-1build2 Ubuntu:26.04/resolute [amd64])
+Conf xfonts-encodings (1:1.0.5-0ubuntu3 Ubuntu:26.04/resolute [all])
+Conf xfonts-utils (1:7.7+7build1 Ubuntu:26.04/resolute [amd64])
+Conf fonts-urw-base35 (20200910-8build1 Ubuntu:26.04/resolute [all])
+Conf libb2-1 (0.98.1-1.1build2 Ubuntu:26.04/resolute [amd64])
+Conf libdeflate0 (1.23-2ubuntu1 Ubuntu:26.04/resolute [amd64])
+Conf libdouble-conversion3 (3.4.0-1 Ubuntu:26.04/resolute [amd64])
+Conf libglx-dev (1.7.0-3 Ubuntu:26.04/resolute [amd64])
+Conf libgl-dev (1.7.0-3 Ubuntu:26.04/resolute [amd64])
+Conf libgs-common (10.06.0~dfsg-3ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [all])
+Conf libgs10-common (10.06.0~dfsg-3ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [all])
+Conf libidn12 (1.43-2ubuntu0.26.04.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [amd64])
+Conf libijs-0.35 (0.35-16 Ubuntu:26.04/resolute [amd64])
+Conf libjbig2dec0 (0.20-1ubuntu0.26.04.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [amd64])
+Conf libopenjp2-7 (2.5.4-1ubuntu0.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [amd64])
+Conf libpaper2 (2.2.5-0.3maysync1 Ubuntu:26.04/resolute [amd64])
+Conf libjbig0 (2.1-6.1ubuntu3 Ubuntu:26.04/resolute [amd64])
+Conf liblerc4 (4.0.0+ds-5ubuntu2 Ubuntu:26.04/resolute [amd64])
+Conf libwebp7 (1.5.0-0.1build1 Ubuntu:26.04/resolute [amd64])
+Conf libtiff6 (4.7.0-3ubuntu5.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [amd64])
+Conf libgs10 (10.06.0~dfsg-3ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [amd64])
+Conf libgudev-1.0-0 (1:238-7build1 Ubuntu:26.04/resolute [amd64])
+Conf libicu78 (78.2-2ubuntu1.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [amd64])
+Conf libid3tag0 (0.16.3-4 Ubuntu:26.04/resolute [amd64])
+Conf libspectre1 (0.2.12-2 Ubuntu:26.04/resolute [amd64])
+Conf libwebpdemux2 (1.5.0-0.1build1 Ubuntu:26.04/resolute [amd64])
+Conf libimlib2t64 (1.12.6-1 Ubuntu:26.04/resolute [amd64])
+Conf libwacom-common (2.18.0-1 Ubuntu:26.04/resolute [all])
+Conf libwacom9 (2.18.0-1 Ubuntu:26.04/resolute [amd64])
+Conf libinput-bin (1.31.1-1ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [amd64])
+Conf libmtdev1t64 (1.1.7-1build1 Ubuntu:26.04/resolute [amd64])
+Conf libinput10 (1.31.1-1ubuntu1.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [amd64])
+Conf libmd4c0 (0.5.2-2build1 Ubuntu:26.04/resolute [amd64])
+Conf libobt2 (3.6.1-12ubuntu3 Ubuntu:26.04/resolute [amd64])
+Conf libpangocairo-1.0-0 (1.57.0-1ubuntu0.1 Ubuntu:26.04/resolute-security [amd64])
+Conf libpangoft2-1.0-0 (1.57.0-1ubuntu0.1 Ubuntu:26.04/resolute-security [amd64])
+Conf libpango-1.0-0 (1.57.0-1ubuntu0.1 Ubuntu:26.04/resolute-security [amd64])
+Conf libpangoxft-1.0-0 (1.57.0-1ubuntu0.1 Ubuntu:26.04/resolute-security [amd64])
+Conf libobrender32 (3.6.1-12ubuntu3 Ubuntu:26.04/resolute [amd64])
+Conf libopengl0 (1.7.0-3 Ubuntu:26.04/resolute [amd64])
+Conf libopengl-dev (1.7.0-3 Ubuntu:26.04/resolute [amd64])
+Conf libpcre2-16-0 (10.46-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [amd64])
+Conf libpcre2-posix3 (10.46-1ubuntu0.1 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [amd64])
+Conf libproxy1v5 (0.5.12-1 Ubuntu:26.04/resolute [amd64])
+Conf libqt6core6t64 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Conf libqt6concurrent6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Conf libqt6dbus6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Conf libts0t64 (1.22-1.1build2 Ubuntu:26.04/resolute [amd64])
+Conf libxcb-util1 (0.4.1-1build1 Ubuntu:26.04/resolute [amd64])
+Conf libxcb-image0 (0.4.0-2build2 Ubuntu:26.04/resolute [amd64])
+Conf libxcb-render-util0 (0.3.10-1build1 Ubuntu:26.04/resolute [amd64])
+Conf libxcb-cursor0 (0.1.6-1 Ubuntu:26.04/resolute [amd64])
+Conf libxcb-icccm4 (0.4.2-1build1 Ubuntu:26.04/resolute [amd64])
+Conf libxcb-keysyms1 (0.4.1-1build1 Ubuntu:26.04/resolute [amd64])
+Conf libxcb-xinput0 (1.17.0-2ubuntu1 Ubuntu:26.04/resolute [amd64])
+Conf libxcb-xkb1 (1.17.0-2ubuntu1 Ubuntu:26.04/resolute [amd64])
+Conf libxkbcommon-x11-0 (1.13.1-1 Ubuntu:26.04/resolute [amd64])
+Conf libqt6gui6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Conf libqt6network6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Conf libqt6opengl6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Conf libqt6widgets6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Conf libqt6openglwidgets6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Conf libqt6printsupport6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Conf libqt6sql6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Conf libqt6test6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Conf libqt6waylandclient6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Conf libqt6wlshellintegration6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Conf libqt6xml6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Conf libstartup-notification0 (0.12-8build1 Ubuntu:26.04/resolute [amd64])
+Conf libunwind8 (1.8.3-0ubuntu1 Ubuntu:26.04/resolute [amd64])
+Conf libvulkan-dev (1.4.341.0-1 Ubuntu:26.04/resolute [amd64])
+Conf libxcb-xv0 (1.17.0-2ubuntu1 Ubuntu:26.04/resolute [amd64])
+Conf libxfont2 (1:2.0.6-2ubuntu0.2 Ubuntu:26.04/resolute-updates, Ubuntu:26.04/resolute-security [amd64])
+Conf openbox (3.6.1-12ubuntu3 Ubuntu:26.04/resolute [amd64])
+Conf qmake6-bin (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Conf qmake6 (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Conf qt6-base-dev-tools (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Conf qt6-qpa-plugins (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Conf qt6-base-dev (6.10.2+dfsg-7 Ubuntu:26.04/resolute [amd64])
+Conf tint2 (17.0.1-1.2build1 Ubuntu:26.04/resolute [amd64])
+Conf x11-xkb-utils (7.7+9build1 Ubuntu:26.04/resolute [amd64])
+Conf xserver-common (2:21.1.22-1ubuntu1.3 Ubuntu:26.04/resolute-updates [all])
+Conf xserver-xephyr (2:21.1.22-1ubuntu1.3 Ubuntu:26.04/resolute-updates [amd64])
+
+Script done on 2026-12-19 16:22:23+08:00 [COMMAND_EXIT_CODE="0"]
