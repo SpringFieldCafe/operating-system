@@ -1,0 +1,8 @@
+Script started on 2026-12-19 16:26:54+08:00 [COMMAND="stty cols 108 rows 28; printf "\033[1;36m$\033[0m %s\n" "$LAB_LINE"; bash -o pipefail -c "$LAB_LINE"" <not executed on terminal>]
+[1;36m$[0m echo "DISPLAY=$DISPLAY" && timeout 10 ./traycheck -platform xcb
+DISPLAY=:91
+Qt 6.10.2 platform "xcb" tray available true
+Tray icon: QRect(789,514 22x22) visible true
+Desktop capture true
+
+Script done on 2026-12-19 16:26:56+08:00 [COMMAND_EXIT_CODE="0"]
