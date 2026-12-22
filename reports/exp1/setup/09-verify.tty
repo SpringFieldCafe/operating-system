@@ -1,0 +1,15 @@
+Script started on 2026-12-19 16:25:49+08:00 [COMMAND="stty cols 108 rows 28; printf "\033[1;36m#\033[0m %s\n" "$LAB_LINE"; bash -o pipefail -c "$LAB_LINE"" <not executed on terminal>]
+[1;36m#[0m qmake6 -v && dpkg-query -W qt6-base-dev qmake6 qt6-qpa-plugins openbox tint2 xserver-xephyr && command -v Xephyr tint2 openbox && dpkg --audit
+QMake version 3.1
+Using Qt version 6.10.2 in /usr/lib/x86_64-linux-gnu
+openbox	3.6.1-12ubuntu3
+qmake6:amd64	6.10.2+dfsg-7
+qt6-base-dev:amd64	6.10.2+dfsg-7
+qt6-qpa-plugins:amd64	6.10.2+dfsg-7
+tint2	17.0.1-1.2build1
+xserver-xephyr	2:21.1.22-1ubuntu1.3
+/usr/bin/Xephyr
+/usr/bin/tint2
+/usr/bin/openbox
+
+Script done on 2026-12-19 16:25:50+08:00 [COMMAND_EXIT_CODE="0"]
