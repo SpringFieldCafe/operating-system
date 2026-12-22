@@ -1,0 +1,15 @@
+image	terminal	end_byte
+01-system-end.png	01-system.tty	987
+02-display-end.png	02-display.tty	784
+03-candidates-end.png	03-candidates.tty	1127
+04-plan-command.png	04-plan.tty	388
+04-plan-end.png	04-plan.tty	16571
+05-download-command.png	05-download.tty	404
+05-download-size.png	05-download.tty	3968
+05-download-start.png	05-download.tty	4409
+05-download-qt-core.png	05-download.tty	28229
+05-download-qt-dev.png	05-download.tty	50855
+05-download-fetched.png	05-download.tty	54588
+05-download-end.png	05-download.tty	54633
+08-install-end.png	08-install.tty	596
+05-download-live.png	05-download.tty	19523
