@@ -1,0 +1,30 @@
+Script started on 2026-12-19 16:22:19+08:00 [COMMAND="stty cols 108 rows 28; printf "\033[1;36m#\033[0m %s\n" "$LAB_LINE"; bash -o pipefail -c "$LAB_LINE"" <not executed on terminal>]
+[1;36m#[0m apt-cache policy qt6-base-dev tint2 openbox xserver-xephyr
+qt6-base-dev:
+  Installed: (none)
+  Candidate: 6.10.2+dfsg-7
+  Version table:
+     6.10.2+dfsg-7 500
+        500 http://archive.ubuntu.com/ubuntu resolute/universe amd64 Packages
+tint2:
+  Installed: (none)
+  Candidate: 17.0.1-1.2build1
+  Version table:
+     17.0.1-1.2build1 500
+        500 http://archive.ubuntu.com/ubuntu resolute/universe amd64 Packages
+openbox:
+  Installed: (none)
+  Candidate: 3.6.1-12ubuntu3
+  Version table:
+     3.6.1-12ubuntu3 500
+        500 http://archive.ubuntu.com/ubuntu resolute/universe amd64 Packages
+xserver-xephyr:
+  Installed: (none)
+  Candidate: 2:21.1.22-1ubuntu1.3
+  Version table:
+     2:21.1.22-1ubuntu1.3 500
+        500 http://archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages
+     2:21.1.22-1ubuntu1 500
+        500 http://archive.ubuntu.com/ubuntu resolute/universe amd64 Packages
+
+Script done on 2026-12-19 16:22:19+08:00 [COMMAND_EXIT_CODE="0"]
