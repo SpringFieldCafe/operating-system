@@ -1,0 +1,14 @@
+Script started on 2026-12-19 16:22:19+08:00 [COMMAND="stty cols 108 rows 28; printf "\033[1;36m#\033[0m %s\n" "$LAB_LINE"; bash -o pipefail -c "$LAB_LINE"" <not executed on terminal>]
+[1;36m#[0m echo "DISPLAY=$DISPLAY WAYLAND_DISPLAY=$WAYLAND_DISPLAY" && xdpyinfo | grep -E "name of display|vendor string|dimensions:|depth of root|number of screens" && head -n 4 /mnt/wslg/versions.txt
+DISPLAY=:0 WAYLAND_DISPLAY=wayland-0
+name of display:    :0
+vendor string:    Microsoft Corporation
+number of screens:    1
+  dimensions:    1920x1080 pixels (508x285 millimeters)
+  depth of root window:    24 planes
+WSLg ( x86_64 ): 1.0.71+Branch.main.Sha.b836effa32844bc32bc858e8dd1c5360791171a5
+Built at: Mon Oct 6 20:42:03 UTC 2025
+Mariner: VERSION="2.0.20250701"
+DirectX-Headers:
+
+Script done on 2026-12-19 16:22:19+08:00 [COMMAND_EXIT_CODE="0"]
