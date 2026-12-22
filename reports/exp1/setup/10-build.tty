@@ -1,0 +1,8 @@
+Script started on 2026-12-19 16:26:46+08:00 [COMMAND="stty cols 108 rows 28; printf "\033[1;36m$\033[0m %s\n" "$LAB_LINE"; bash -o pipefail -c "$LAB_LINE"" <not executed on terminal>]
+[1;36m$[0m qmake6 check.pro && make -j2 && file ./traycheck
+Info: creating stash file /tmp/tmp.KoYdLVOwE3/.qmake.stash
+compiling traycheck.cpp
+linking traycheck
+./traycheck: ELF 64-bit LSB pie executable, x86-64, version 1 (GNU/Linux), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=f3469619fdc0c2e2947ea2668d3216a11a72f24a, for GNU/Linux 3.2.0, not stripped
+
+Script done on 2026-12-19 16:26:52+08:00 [COMMAND_EXIT_CODE="0"]
