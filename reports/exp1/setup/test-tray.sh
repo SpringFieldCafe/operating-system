@@ -8,3 +8,4 @@ cleanup(){
  wait 2>/dev/null || true
  if [[ "$work" =~ ^/tmp/tmp\.[a-zA-Z0-9]+$ ]]; then rm -rf -- "$work"; fi
 }
+trap cleanup EXIT
