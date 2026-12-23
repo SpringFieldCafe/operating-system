@@ -9,3 +9,4 @@ cleanup(){
  if [[ "$work" =~ ^/tmp/tmp\.[a-zA-Z0-9]+$ ]]; then rm -rf -- "$work"; fi
 }
 trap cleanup EXIT
+cp traycheck.cpp "$work/"
