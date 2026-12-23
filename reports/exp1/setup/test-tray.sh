@@ -6,3 +6,4 @@ work=$(mktemp -d)
 cleanup(){
  for p in ${panel:-} ${wm:-} ${server:-}; do kill "$p" 2>/dev/null || true; done
  wait 2>/dev/null || true
+ if [[ "$work" =~ ^/tmp/tmp\.[a-zA-Z0-9]+$ ]]; then rm -rf -- "$work"; fi
