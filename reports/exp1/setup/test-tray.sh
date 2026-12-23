@@ -17,3 +17,4 @@ record(){
   script -qef -T "$out/$1.time" -O "$out/$1.tty" -c 'stty cols 108 rows 28; printf "\033[1;36m$\033[0m %s\n" "$LAB_LINE"; bash -o pipefail -c "$LAB_LINE"' </dev/null
 }
 record 10-build 'qmake6 check.pro && make -j2 && file ./traycheck'
+export XDG_CONFIG_HOME="$work/config" XDG_CACHE_HOME="$work/cache" XDG_DATA_HOME="$work/data"
