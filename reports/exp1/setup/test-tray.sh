@@ -11,3 +11,4 @@ cleanup(){
 trap cleanup EXIT
 cp traycheck.cpp "$work/"
 cd "$work"
+printf 'QT += widgets\nSOURCES += traycheck.cpp\nTARGET = traycheck\nCONFIG += silent\n' > check.pro
