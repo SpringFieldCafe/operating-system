@@ -23,3 +23,4 @@ display=:91
 test ! -e /tmp/.X91-lock
 touch "$work/auth"
 xauth -f "$work/auth" add "$display" . "$(mcookie)"
+Xephyr "$display" -screen 960x540 -nolisten tcp -auth "$work/auth" -noreset -title 'Lab 1 - Qt tray check' >"$out/xephyr.log" 2>&1 &
