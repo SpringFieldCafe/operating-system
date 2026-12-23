@@ -21,3 +21,4 @@ export XDG_CONFIG_HOME="$work/config" XDG_CACHE_HOME="$work/cache" XDG_DATA_HOME
 mkdir -p "$XDG_CONFIG_HOME" "$XDG_CACHE_HOME" "$XDG_DATA_HOME"
 display=:91
 test ! -e /tmp/.X91-lock
+touch "$work/auth"
