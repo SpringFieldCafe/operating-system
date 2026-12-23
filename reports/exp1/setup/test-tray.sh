@@ -10,3 +10,4 @@ cleanup(){
 }
 trap cleanup EXIT
 cp traycheck.cpp "$work/"
+cd "$work"
