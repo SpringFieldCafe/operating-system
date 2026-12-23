@@ -27,3 +27,4 @@ Xephyr "$display" -screen 960x540 -nolisten tcp -auth "$work/auth" -noreset -tit
 server=$!
 export DISPLAY=$display XAUTHORITY="$work/auth" QT_QPA_PLATFORM=xcb
 unset WAYLAND_DISPLAY SESSION_MANAGER
+for i in {1..40}; do if xdpyinfo >/dev/null 2>&1; then break; fi; sleep 0.15; done
