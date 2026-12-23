@@ -1,0 +1,28 @@
+{
+  "tray_exit": "0",
+  "stage": "complete",
+  "exit": "0",
+  "verified": true,
+  "screenshots": 21,
+  "phases": 10,
+  "events": [
+    "2026-12-19T16:22:19+08:00 END 01-system exit=0",
+    "2026-12-19T16:22:19+08:00 END 02-display exit=0",
+    "2026-12-19T16:22:19+08:00 END 03-candidates exit=0",
+    "2026-12-19T16:22:23+08:00 END 04-plan exit=0",
+    "2026-12-19T16:24:25+08:00 END 05-download exit=0",
+    "2026-12-19T16:24:25+08:00 END 08-install exit=100",
+    "2026-12-19T16:25:49+08:00 END 08b-install exit=0",
+    "2026-12-19T16:25:50+08:00 END 09-verify exit=0"
+  ],
+  "totals": [
+    "5 upgraded, 81 newly installed, 0 to remove and 254 not upgraded.",
+    "5 upgraded, 81 newly installed, 0 to remove and 254 not upgraded.",
+    "Need to get 52.2 MB/52.8 MB of archives.",
+    "After this operation, 224 MB of additional disk space will be used.",
+    "Fetched 52.2 MB in 2min 1s (433 kB/s)",
+    "5 upgraded, 81 newly installed, 0 to remove and 254 not upgraded.",
+    "After this operation, 224 MB of additional disk space will be used.",
+    "Using Qt version 6.10.2 in /usr/lib/x86_64-linux-gnu"
+  ]
+}
