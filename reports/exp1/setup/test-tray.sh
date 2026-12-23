@@ -26,3 +26,4 @@ xauth -f "$work/auth" add "$display" . "$(mcookie)"
 Xephyr "$display" -screen 960x540 -nolisten tcp -auth "$work/auth" -noreset -title 'Lab 1 - Qt tray check' >"$out/xephyr.log" 2>&1 &
 server=$!
 export DISPLAY=$display XAUTHORITY="$work/auth" QT_QPA_PLATFORM=xcb
+unset WAYLAND_DISPLAY SESSION_MANAGER
