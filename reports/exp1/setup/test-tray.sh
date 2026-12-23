@@ -15,3 +15,4 @@ printf 'QT += widgets\nSOURCES += traycheck.cpp\nTARGET = traycheck\nCONFIG += s
 record(){
   export LAB_LINE="$2"
   script -qef -T "$out/$1.time" -O "$out/$1.tty" -c 'stty cols 108 rows 28; printf "\033[1;36m$\033[0m %s\n" "$LAB_LINE"; bash -o pipefail -c "$LAB_LINE"' </dev/null
+}
