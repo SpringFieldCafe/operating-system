@@ -18,3 +18,4 @@ record(){
 }
 record 10-build 'qmake6 check.pro && make -j2 && file ./traycheck'
 export XDG_CONFIG_HOME="$work/config" XDG_CACHE_HOME="$work/cache" XDG_DATA_HOME="$work/data"
+mkdir -p "$XDG_CONFIG_HOME" "$XDG_CACHE_HOME" "$XDG_DATA_HOME"
