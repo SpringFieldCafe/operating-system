@@ -13,3 +13,4 @@ int main(int argc,char **argv){
     bool found = QSystemTrayIcon::isSystemTrayAvailable();
     qInfo()<<"Qt"<<qVersion()<<"platform"<<app.platformName()<<"tray available"<<found;
     if(!found) return 2;
+    QSystemTrayIcon tray(app.style()->standardIcon(QStyle::SP_DialogApplyButton));
