@@ -6,3 +6,4 @@
 #include <QStyle>
 #include <QLabel>
 #include <QVBoxLayout>
+#include <QDebug>
