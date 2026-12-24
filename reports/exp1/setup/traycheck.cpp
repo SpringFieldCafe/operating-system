@@ -28,3 +28,4 @@ int main(int argc,char **argv){
     l->setStyleSheet("font:bold 25px sans-serif;");
     state->setStyleSheet("color:#6ae5c1;font:bold 18px sans-serif;");
     win.resize(445,176);win.show();
+    QTimer::singleShot(1200,[&]{
