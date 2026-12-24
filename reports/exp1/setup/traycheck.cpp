@@ -12,3 +12,4 @@ int main(int argc,char **argv){
     app.setQuitOnLastWindowClosed(false);
     bool found = QSystemTrayIcon::isSystemTrayAvailable();
     qInfo()<<"Qt"<<qVersion()<<"platform"<<app.platformName()<<"tray available"<<found;
+    if(!found) return 2;
