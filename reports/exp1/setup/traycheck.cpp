@@ -4,3 +4,4 @@
 #include <QScreen>
 #include <QPixmap>
 #include <QStyle>
+#include <QLabel>
