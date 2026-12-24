@@ -7,3 +7,4 @@
 #include <QLabel>
 #include <QVBoxLayout>
 #include <QDebug>
+int main(int argc,char **argv){
