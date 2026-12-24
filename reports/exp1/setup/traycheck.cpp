@@ -5,3 +5,4 @@
 #include <QPixmap>
 #include <QStyle>
 #include <QLabel>
+#include <QVBoxLayout>
