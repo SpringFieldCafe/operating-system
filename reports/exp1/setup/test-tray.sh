@@ -34,3 +34,4 @@ openbox --sm-disable >"$out/openbox.log" 2>&1 &
 wm=$!
 sleep .6
 tint2 -c /etc/xdg/tint2/tint2rc >"$out/tint2.log" 2>&1 &
+panel=$!
