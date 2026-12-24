@@ -38,3 +38,4 @@ panel=$!
 sleep 1
 kill -0 "$panel"
 record 11-tray 'echo "DISPLAY=$DISPLAY" && timeout 10 ./traycheck -platform xcb'
+cp desktop.png "$out/desktop.png"
