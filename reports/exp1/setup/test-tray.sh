@@ -31,3 +31,4 @@ for i in {1..40}; do if xdpyinfo >/dev/null 2>&1; then break; fi; sleep 0.15; do
 kill -0 "$server"
 xdpyinfo >/dev/null
 openbox --sm-disable >"$out/openbox.log" 2>&1 &
+wm=$!
