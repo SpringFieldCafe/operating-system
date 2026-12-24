@@ -16,3 +16,4 @@ int main(int argc,char **argv){
     QSystemTrayIcon tray(app.style()->standardIcon(QStyle::SP_DialogApplyButton));
     tray.setToolTip("Lab 1 - Qt tray check");
     tray.show();
+    QWidget win;
