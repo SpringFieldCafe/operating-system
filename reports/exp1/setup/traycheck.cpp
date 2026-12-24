@@ -14,3 +14,4 @@ int main(int argc,char **argv){
     qInfo()<<"Qt"<<qVersion()<<"platform"<<app.platformName()<<"tray available"<<found;
     if(!found) return 2;
     QSystemTrayIcon tray(app.style()->standardIcon(QStyle::SP_DialogApplyButton));
+    tray.setToolTip("Lab 1 - Qt tray check");
