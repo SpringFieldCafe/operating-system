@@ -15,3 +15,4 @@ int main(int argc,char **argv){
     if(!found) return 2;
     QSystemTrayIcon tray(app.style()->standardIcon(QStyle::SP_DialogApplyButton));
     tray.setToolTip("Lab 1 - Qt tray check");
+    tray.show();
