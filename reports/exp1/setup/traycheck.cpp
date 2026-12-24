@@ -24,3 +24,4 @@ int main(int argc,char **argv){
     auto *v=new QLabel(QString("Qt %1     •     X11 / xcb     •     tint2").arg(qVersion()));
     auto *state=new QLabel("Checking tray icon...");
     layout->addWidget(l); layout->addWidget(v);layout->addSpacing(20);layout->addWidget(state);
+    win.setStyleSheet("QWidget {background:#172437;color:#f1f6ff;font: 17px sans-serif;}");
