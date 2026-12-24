@@ -37,3 +37,4 @@ tint2 -c /etc/xdg/tint2/tint2rc >"$out/tint2.log" 2>&1 &
 panel=$!
 sleep 1
 kill -0 "$panel"
+record 11-tray 'echo "DISPLAY=$DISPLAY" && timeout 10 ./traycheck -platform xcb'
