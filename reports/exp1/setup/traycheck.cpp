@@ -17,3 +17,4 @@ int main(int argc,char **argv){
     tray.setToolTip("Lab 1 - Qt tray check");
     tray.show();
     QWidget win;
+    win.setWindowTitle("Lab 1   /   Linux display check");
