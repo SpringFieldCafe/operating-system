@@ -22,3 +22,4 @@ int main(int argc,char **argv){
     layout->setContentsMargins(34,26,34,26);
     auto *l=new QLabel("Qt Widgets   /   Linux");
     auto *v=new QLabel(QString("Qt %1     •     X11 / xcb     •     tint2").arg(qVersion()));
+    auto *state=new QLabel("Checking tray icon...");
