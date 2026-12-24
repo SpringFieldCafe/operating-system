@@ -27,3 +27,4 @@ int main(int argc,char **argv){
     win.setStyleSheet("QWidget {background:#172437;color:#f1f6ff;font: 17px sans-serif;}");
     l->setStyleSheet("font:bold 25px sans-serif;");
     state->setStyleSheet("color:#6ae5c1;font:bold 18px sans-serif;");
+    win.resize(445,176);win.show();
