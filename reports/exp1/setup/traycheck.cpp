@@ -30,3 +30,4 @@ int main(int argc,char **argv){
     win.resize(445,176);win.show();
     QTimer::singleShot(1200,[&]{
         auto geo=tray.geometry();
+        qInfo()<<"Tray icon:"<<geo<<"visible"<<tray.isVisible();
