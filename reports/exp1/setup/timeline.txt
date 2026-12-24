@@ -1,0 +1,18 @@
+2026-12-19T16:22:19+08:00 START 01-system  date -Is && uname -srmo && head -n 3 /etc/os-release && g++ --version && make --version
+2026-12-19T16:22:19+08:00 END 01-system exit=0
+2026-12-19T16:22:19+08:00 START 02-display  echo "DISPLAY=$DISPLAY WAYLAND_DISPLAY=$WAYLAND_DISPLAY" && xdpyinfo | grep -E "name of display|vendor string|dimensions:|depth of root|number of screens" && head -n 4 /mnt/wslg/versions.txt
+2026-12-19T16:22:19+08:00 END 02-display exit=0
+2026-12-19T16:22:19+08:00 START 03-candidates  apt-cache policy qt6-base-dev tint2 openbox xserver-xephyr
+2026-12-19T16:22:19+08:00 END 03-candidates exit=0
+2026-12-19T16:22:19+08:00 START 04-plan  apt-get -s --no-remove --no-install-recommends install qt6-base-dev tint2 openbox xserver-xephyr
+2026-12-19T16:22:23+08:00 END 04-plan exit=0
+2026-12-19T16:22:23+08:00 START 05-download  apt-get -y --no-remove --no-install-recommends --download-only install qt6-base-dev tint2 openbox xserver-xephyr
+2026-12-19T16:24:25+08:00 END 05-download exit=0
+2026-12-19T16:24:25+08:00 START 08-install  apt-get -y --no-remove --no-install-recommends --no-download install qt6-base-dev tint2 openbox xserver-xephyr
+2026-12-19T16:24:25+08:00 END 08-install exit=100
+2026-12-19T16:24:25+08:00 exit=100
+2026-12-19T16:25:19+08:00 START 08b-install  apt-get -o DPkg::Lock::Timeout=600 -y --no-remove --no-install-recommends --no-download install qt6-base-dev tint2 openbox xserver-xephyr
+2026-12-19T16:25:49+08:00 END 08b-install exit=0
+2026-12-19T16:25:49+08:00 START 09-verify  qmake6 -v && dpkg-query -W qt6-base-dev qmake6 qt6-qpa-plugins openbox tint2 xserver-xephyr && command -v Xephyr tint2 openbox && dpkg --audit
+2026-12-19T16:25:50+08:00 END 09-verify exit=0
+2026-12-19T16:25:50+08:00 exit=0
