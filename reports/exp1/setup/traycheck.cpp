@@ -23,3 +23,4 @@ int main(int argc,char **argv){
     auto *l=new QLabel("Qt Widgets   /   Linux");
     auto *v=new QLabel(QString("Qt %1     •     X11 / xcb     •     tint2").arg(qVersion()));
     auto *state=new QLabel("Checking tray icon...");
+    layout->addWidget(l); layout->addWidget(v);layout->addSpacing(20);layout->addWidget(state);
