@@ -18,3 +18,4 @@ int main(int argc,char **argv){
     tray.show();
     QWidget win;
     win.setWindowTitle("Lab 1   /   Linux display check");
+    auto *layout=new QVBoxLayout(&win);
