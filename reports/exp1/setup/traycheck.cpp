@@ -20,3 +20,4 @@ int main(int argc,char **argv){
     win.setWindowTitle("Lab 1   /   Linux display check");
     auto *layout=new QVBoxLayout(&win);
     layout->setContentsMargins(34,26,34,26);
+    auto *l=new QLabel("Qt Widgets   /   Linux");
