@@ -21,3 +21,4 @@ int main(int argc,char **argv){
     auto *layout=new QVBoxLayout(&win);
     layout->setContentsMargins(34,26,34,26);
     auto *l=new QLabel("Qt Widgets   /   Linux");
+    auto *v=new QLabel(QString("Qt %1     •     X11 / xcb     •     tint2").arg(qVersion()));
