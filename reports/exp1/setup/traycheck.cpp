@@ -2,3 +2,4 @@
 #include <QSystemTrayIcon>
 #include <QTimer>
 #include <QScreen>
+#include <QPixmap>
