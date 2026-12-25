@@ -39,3 +39,4 @@ int main(int argc,char **argv){
             app.exit(saved?0:4);
         });
     });
+    return app.exec();
