@@ -35,3 +35,4 @@ int main(int argc,char **argv){
         state->setText(QString("Tray icon detected    %1 × %2 px").arg(geo.width()).arg(geo.height()));
         QTimer::singleShot(350,[&]{
             bool saved=app.primaryScreen()->grabWindow(0).save("desktop.png");
+            qInfo()<<"Desktop capture"<<saved;
