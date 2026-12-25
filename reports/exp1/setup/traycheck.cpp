@@ -38,3 +38,4 @@ int main(int argc,char **argv){
             qInfo()<<"Desktop capture"<<saved;
             app.exit(saved?0:4);
         });
+    });
