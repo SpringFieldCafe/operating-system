@@ -36,3 +36,4 @@ int main(int argc,char **argv){
         QTimer::singleShot(350,[&]{
             bool saved=app.primaryScreen()->grabWindow(0).save("desktop.png");
             qInfo()<<"Desktop capture"<<saved;
+            app.exit(saved?0:4);
