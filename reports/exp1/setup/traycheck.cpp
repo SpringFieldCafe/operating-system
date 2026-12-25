@@ -33,3 +33,4 @@ int main(int argc,char **argv){
         qInfo()<<"Tray icon:"<<geo<<"visible"<<tray.isVisible();
         if(geo.isEmpty()||!tray.isVisible()){app.exit(3);return;}
         state->setText(QString("Tray icon detected    %1 × %2 px").arg(geo.width()).arg(geo.height()));
+        QTimer::singleShot(350,[&]{
