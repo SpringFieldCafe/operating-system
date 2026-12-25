@@ -1,0 +1,3415 @@
+{
+  "snapshot": {
+    "epoch": 10,
+    "slots": [
+      null,
+      null
+    ],
+    "reserved": [
+      null,
+      null
+    ],
+    "owner": null,
+    "paused": false,
+    "stepping": false,
+    "draining": false,
+    "roles": {
+      "father": {
+        "pending": 0,
+        "active": false,
+        "completed": 1,
+        "requested": 1,
+        "cancelled": 0,
+        "reason": "idle",
+        "pid": 21348
+      },
+      "mother": {
+        "pending": 0,
+        "active": false,
+        "completed": 0,
+        "requested": 0,
+        "cancelled": 0,
+        "reason": "idle",
+        "pid": 4672
+      },
+      "son": {
+        "pending": 0,
+        "active": false,
+        "completed": 0,
+        "requested": 0,
+        "cancelled": 0,
+        "reason": "idle",
+        "pid": 25052
+      },
+      "daughter": {
+        "pending": 0,
+        "active": false,
+        "completed": 1,
+        "requested": 1,
+        "cancelled": 0,
+        "reason": "idle",
+        "pid": 13840
+      }
+    }
+  },
+  "events": [
+    {
+      "seq": 1,
+      "epoch": 0,
+      "kind": "online",
+      "role": "father",
+      "pid": 21348,
+      "time": 0.0
+    },
+    {
+      "seq": 2,
+      "epoch": 0,
+      "kind": "online",
+      "role": "mother",
+      "pid": 4672,
+      "time": 0.0
+    },
+    {
+      "seq": 3,
+      "epoch": 0,
+      "kind": "online",
+      "role": "son",
+      "pid": 25052,
+      "time": 0.0
+    },
+    {
+      "seq": 4,
+      "epoch": 0,
+      "kind": "online",
+      "role": "daughter",
+      "pid": 13840,
+      "time": 0.0
+    },
+    {
+      "seq": 5,
+      "epoch": 0,
+      "kind": "cancelled",
+      "role": "father",
+      "pid": 24620,
+      "count": 0,
+      "time": 0.0
+    },
+    {
+      "seq": 6,
+      "epoch": 0,
+      "kind": "cancelled",
+      "role": "mother",
+      "pid": 24620,
+      "count": 0,
+      "time": 0.0
+    },
+    {
+      "seq": 7,
+      "epoch": 0,
+      "kind": "cancelled",
+      "role": "son",
+      "pid": 24620,
+      "count": 0,
+      "time": 0.0
+    },
+    {
+      "seq": 8,
+      "epoch": 0,
+      "kind": "cancelled",
+      "role": "daughter",
+      "pid": 24620,
+      "count": 0,
+      "time": 0.0
+    },
+    {
+      "seq": 9,
+      "epoch": 1,
+      "kind": "reset",
+      "role": null,
+      "pid": 24620,
+      "time": 0.0
+    },
+    {
+      "seq": 10,
+      "epoch": 1,
+      "kind": "submitted",
+      "role": "father",
+      "pid": 24620,
+      "count": 3,
+      "time": 0.0
+    },
+    {
+      "seq": 11,
+      "epoch": 1,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "active",
+      "time": 0.0
+    },
+    {
+      "seq": 12,
+      "epoch": 1,
+      "kind": "granted",
+      "role": "father",
+      "pid": 21348,
+      "task": 1,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "P(empty)",
+        "P(mutex)"
+      ],
+      "time": 0.0
+    },
+    {
+      "seq": 13,
+      "epoch": 1,
+      "kind": "committed",
+      "role": "father",
+      "pid": 21348,
+      "task": 1,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "V(apple)"
+      ],
+      "time": 3.36
+    },
+    {
+      "seq": 14,
+      "epoch": 1,
+      "kind": "released",
+      "role": "father",
+      "pid": 21348,
+      "task": 1,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 3.96
+    },
+    {
+      "seq": 15,
+      "epoch": 1,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "idle",
+      "time": 5.88
+    },
+    {
+      "seq": 16,
+      "epoch": 1,
+      "kind": "finished",
+      "role": "father",
+      "pid": 21348,
+      "task": 1,
+      "time": 5.88
+    },
+    {
+      "seq": 17,
+      "epoch": 1,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "active",
+      "time": 5.88
+    },
+    {
+      "seq": 18,
+      "epoch": 1,
+      "kind": "granted",
+      "role": "father",
+      "pid": 21348,
+      "task": 2,
+      "slot": 0,
+      "fruit": "apple",
+      "operations": [
+        "P(empty)",
+        "P(mutex)"
+      ],
+      "time": 5.88
+    },
+    {
+      "seq": 19,
+      "epoch": 1,
+      "kind": "committed",
+      "role": "father",
+      "pid": 21348,
+      "task": 2,
+      "slot": 0,
+      "fruit": "apple",
+      "operations": [
+        "V(apple)"
+      ],
+      "time": 9.72
+    },
+    {
+      "seq": 20,
+      "epoch": 1,
+      "kind": "released",
+      "role": "father",
+      "pid": 21348,
+      "task": 2,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 10.32
+    },
+    {
+      "seq": 21,
+      "epoch": 1,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "idle",
+      "time": 12.24
+    },
+    {
+      "seq": 22,
+      "epoch": 1,
+      "kind": "finished",
+      "role": "father",
+      "pid": 21348,
+      "task": 2,
+      "time": 12.24
+    },
+    {
+      "seq": 23,
+      "epoch": 1,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "space",
+      "time": 12.24
+    },
+    {
+      "seq": 24,
+      "epoch": 1,
+      "kind": "submitted",
+      "role": "daughter",
+      "pid": 24620,
+      "count": 3,
+      "time": 14.74
+    },
+    {
+      "seq": 25,
+      "epoch": 1,
+      "kind": "state",
+      "role": "daughter",
+      "pid": 13840,
+      "reason": "active",
+      "time": 14.74
+    },
+    {
+      "seq": 26,
+      "epoch": 1,
+      "kind": "granted",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 3,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "P(apple)",
+        "P(mutex)"
+      ],
+      "time": 14.8
+    },
+    {
+      "seq": 27,
+      "epoch": 1,
+      "kind": "committed",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 3,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "V(empty)"
+      ],
+      "time": 17.32
+    },
+    {
+      "seq": 28,
+      "epoch": 1,
+      "kind": "released",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 3,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 19.06
+    },
+    {
+      "seq": 29,
+      "epoch": 1,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "active",
+      "time": 19.06
+    },
+    {
+      "seq": 30,
+      "epoch": 1,
+      "kind": "granted",
+      "role": "father",
+      "pid": 21348,
+      "task": 4,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "P(empty)",
+        "P(mutex)"
+      ],
+      "time": 19.06
+    },
+    {
+      "seq": 31,
+      "epoch": 1,
+      "kind": "committed",
+      "role": "father",
+      "pid": 21348,
+      "task": 4,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "V(apple)"
+      ],
+      "time": 22.9
+    },
+    {
+      "seq": 32,
+      "epoch": 1,
+      "kind": "state",
+      "role": "daughter",
+      "pid": 13840,
+      "reason": "idle",
+      "time": 23.2
+    },
+    {
+      "seq": 33,
+      "epoch": 1,
+      "kind": "finished",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 3,
+      "time": 23.2
+    },
+    {
+      "seq": 34,
+      "epoch": 1,
+      "kind": "state",
+      "role": "daughter",
+      "pid": 13840,
+      "reason": "mutex",
+      "time": 23.2
+    },
+    {
+      "seq": 35,
+      "epoch": 1,
+      "kind": "released",
+      "role": "father",
+      "pid": 21348,
+      "task": 4,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 23.5
+    },
+    {
+      "seq": 36,
+      "epoch": 1,
+      "kind": "state",
+      "role": "daughter",
+      "pid": 13840,
+      "reason": "active",
+      "time": 23.5
+    },
+    {
+      "seq": 37,
+      "epoch": 1,
+      "kind": "granted",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 5,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "P(apple)",
+        "P(mutex)"
+      ],
+      "time": 23.5
+    },
+    {
+      "seq": 38,
+      "epoch": 1,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "idle",
+      "time": 25.42
+    },
+    {
+      "seq": 39,
+      "epoch": 1,
+      "kind": "finished",
+      "role": "father",
+      "pid": 21348,
+      "task": 4,
+      "time": 25.42
+    },
+    {
+      "seq": 40,
+      "epoch": 1,
+      "kind": "committed",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 5,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "V(empty)"
+      ],
+      "time": 26.02
+    },
+    {
+      "seq": 41,
+      "epoch": 1,
+      "kind": "released",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 5,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 27.76
+    },
+    {
+      "seq": 42,
+      "epoch": 1,
+      "kind": "state",
+      "role": "daughter",
+      "pid": 13840,
+      "reason": "idle",
+      "time": 31.9
+    },
+    {
+      "seq": 43,
+      "epoch": 1,
+      "kind": "finished",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 5,
+      "time": 31.9
+    },
+    {
+      "seq": 44,
+      "epoch": 1,
+      "kind": "state",
+      "role": "daughter",
+      "pid": 13840,
+      "reason": "active",
+      "time": 31.9
+    },
+    {
+      "seq": 45,
+      "epoch": 1,
+      "kind": "granted",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 6,
+      "slot": 0,
+      "fruit": "apple",
+      "operations": [
+        "P(apple)",
+        "P(mutex)"
+      ],
+      "time": 31.9
+    },
+    {
+      "seq": 46,
+      "epoch": 1,
+      "kind": "committed",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 6,
+      "slot": 0,
+      "fruit": "apple",
+      "operations": [
+        "V(empty)"
+      ],
+      "time": 34.42
+    },
+    {
+      "seq": 47,
+      "epoch": 1,
+      "kind": "released",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 6,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 35.26
+    },
+    {
+      "seq": 48,
+      "epoch": 1,
+      "kind": "state",
+      "role": "daughter",
+      "pid": 13840,
+      "reason": "idle",
+      "time": 40.24
+    },
+    {
+      "seq": 49,
+      "epoch": 1,
+      "kind": "finished",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 6,
+      "time": 40.24
+    },
+    {
+      "seq": 50,
+      "epoch": 1,
+      "kind": "cancelled",
+      "role": "father",
+      "pid": 24620,
+      "count": 0,
+      "time": 40.24
+    },
+    {
+      "seq": 51,
+      "epoch": 1,
+      "kind": "cancelled",
+      "role": "mother",
+      "pid": 24620,
+      "count": 0,
+      "time": 40.24
+    },
+    {
+      "seq": 52,
+      "epoch": 1,
+      "kind": "cancelled",
+      "role": "son",
+      "pid": 24620,
+      "count": 0,
+      "time": 40.24
+    },
+    {
+      "seq": 53,
+      "epoch": 1,
+      "kind": "cancelled",
+      "role": "daughter",
+      "pid": 24620,
+      "count": 0,
+      "time": 40.24
+    },
+    {
+      "seq": 54,
+      "epoch": 2,
+      "kind": "reset",
+      "role": null,
+      "pid": 24620,
+      "time": 0.0
+    },
+    {
+      "seq": 55,
+      "epoch": 2,
+      "kind": "submitted",
+      "role": "son",
+      "pid": 24620,
+      "count": 1,
+      "time": 0.0
+    },
+    {
+      "seq": 56,
+      "epoch": 2,
+      "kind": "state",
+      "role": "son",
+      "pid": 25052,
+      "reason": "orange",
+      "time": 0.0
+    },
+    {
+      "seq": 57,
+      "epoch": 2,
+      "kind": "submitted",
+      "role": "mother",
+      "pid": 24620,
+      "count": 1,
+      "time": 0.0
+    },
+    {
+      "seq": 58,
+      "epoch": 2,
+      "kind": "state",
+      "role": "mother",
+      "pid": 4672,
+      "reason": "active",
+      "time": 0.0
+    },
+    {
+      "seq": 59,
+      "epoch": 2,
+      "kind": "granted",
+      "role": "mother",
+      "pid": 4672,
+      "task": 7,
+      "slot": 0,
+      "fruit": "orange",
+      "operations": [
+        "P(empty)",
+        "P(mutex)"
+      ],
+      "time": 0.0
+    },
+    {
+      "seq": 60,
+      "epoch": 2,
+      "kind": "committed",
+      "role": "mother",
+      "pid": 4672,
+      "task": 7,
+      "slot": 0,
+      "fruit": "orange",
+      "operations": [
+        "V(orange)"
+      ],
+      "time": 3.36
+    },
+    {
+      "seq": 61,
+      "epoch": 2,
+      "kind": "released",
+      "role": "mother",
+      "pid": 4672,
+      "task": 7,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 3.96
+    },
+    {
+      "seq": 62,
+      "epoch": 2,
+      "kind": "state",
+      "role": "son",
+      "pid": 25052,
+      "reason": "active",
+      "time": 3.96
+    },
+    {
+      "seq": 63,
+      "epoch": 2,
+      "kind": "granted",
+      "role": "son",
+      "pid": 25052,
+      "task": 8,
+      "slot": 0,
+      "fruit": "orange",
+      "operations": [
+        "P(orange)",
+        "P(mutex)"
+      ],
+      "time": 3.96
+    },
+    {
+      "seq": 64,
+      "epoch": 2,
+      "kind": "state",
+      "role": "mother",
+      "pid": 4672,
+      "reason": "idle",
+      "time": 5.88
+    },
+    {
+      "seq": 65,
+      "epoch": 2,
+      "kind": "finished",
+      "role": "mother",
+      "pid": 4672,
+      "task": 7,
+      "time": 5.88
+    },
+    {
+      "seq": 66,
+      "epoch": 2,
+      "kind": "committed",
+      "role": "son",
+      "pid": 25052,
+      "task": 8,
+      "slot": 0,
+      "fruit": "orange",
+      "operations": [
+        "V(empty)"
+      ],
+      "time": 6.48
+    },
+    {
+      "seq": 67,
+      "epoch": 2,
+      "kind": "released",
+      "role": "son",
+      "pid": 25052,
+      "task": 8,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 7.32
+    },
+    {
+      "seq": 68,
+      "epoch": 2,
+      "kind": "state",
+      "role": "son",
+      "pid": 25052,
+      "reason": "idle",
+      "time": 12.3
+    },
+    {
+      "seq": 69,
+      "epoch": 2,
+      "kind": "finished",
+      "role": "son",
+      "pid": 25052,
+      "task": 8,
+      "time": 12.3
+    },
+    {
+      "seq": 70,
+      "epoch": 2,
+      "kind": "cancelled",
+      "role": "father",
+      "pid": 24620,
+      "count": 0,
+      "time": 12.3
+    },
+    {
+      "seq": 71,
+      "epoch": 2,
+      "kind": "cancelled",
+      "role": "mother",
+      "pid": 24620,
+      "count": 0,
+      "time": 12.3
+    },
+    {
+      "seq": 72,
+      "epoch": 2,
+      "kind": "cancelled",
+      "role": "son",
+      "pid": 24620,
+      "count": 0,
+      "time": 12.3
+    },
+    {
+      "seq": 73,
+      "epoch": 2,
+      "kind": "cancelled",
+      "role": "daughter",
+      "pid": 24620,
+      "count": 0,
+      "time": 12.3
+    },
+    {
+      "seq": 74,
+      "epoch": 3,
+      "kind": "reset",
+      "role": null,
+      "pid": 24620,
+      "time": 0.0
+    },
+    {
+      "seq": 75,
+      "epoch": 3,
+      "kind": "submitted",
+      "role": "father",
+      "pid": 24620,
+      "count": 1,
+      "time": 0.0
+    },
+    {
+      "seq": 76,
+      "epoch": 3,
+      "kind": "submitted",
+      "role": "son",
+      "pid": 24620,
+      "count": 1,
+      "time": 0.0
+    },
+    {
+      "seq": 77,
+      "epoch": 3,
+      "kind": "state",
+      "role": "son",
+      "pid": 25052,
+      "reason": "orange",
+      "time": 0.0
+    },
+    {
+      "seq": 78,
+      "epoch": 3,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "active",
+      "time": 0.0
+    },
+    {
+      "seq": 79,
+      "epoch": 3,
+      "kind": "granted",
+      "role": "father",
+      "pid": 21348,
+      "task": 9,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "P(empty)",
+        "P(mutex)"
+      ],
+      "time": 0.0
+    },
+    {
+      "seq": 80,
+      "epoch": 3,
+      "kind": "committed",
+      "role": "father",
+      "pid": 21348,
+      "task": 9,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "V(apple)"
+      ],
+      "time": 3.36
+    },
+    {
+      "seq": 81,
+      "epoch": 3,
+      "kind": "released",
+      "role": "father",
+      "pid": 21348,
+      "task": 9,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 3.96
+    },
+    {
+      "seq": 82,
+      "epoch": 3,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "idle",
+      "time": 5.88
+    },
+    {
+      "seq": 83,
+      "epoch": 3,
+      "kind": "finished",
+      "role": "father",
+      "pid": 21348,
+      "task": 9,
+      "time": 5.88
+    },
+    {
+      "seq": 84,
+      "epoch": 3,
+      "kind": "submitted",
+      "role": "mother",
+      "pid": 24620,
+      "count": 1,
+      "time": 5.88
+    },
+    {
+      "seq": 85,
+      "epoch": 3,
+      "kind": "state",
+      "role": "mother",
+      "pid": 4672,
+      "reason": "active",
+      "time": 5.88
+    },
+    {
+      "seq": 86,
+      "epoch": 3,
+      "kind": "granted",
+      "role": "mother",
+      "pid": 4672,
+      "task": 10,
+      "slot": 0,
+      "fruit": "orange",
+      "operations": [
+        "P(empty)",
+        "P(mutex)"
+      ],
+      "time": 5.88
+    },
+    {
+      "seq": 87,
+      "epoch": 3,
+      "kind": "committed",
+      "role": "mother",
+      "pid": 4672,
+      "task": 10,
+      "slot": 0,
+      "fruit": "orange",
+      "operations": [
+        "V(orange)"
+      ],
+      "time": 9.24
+    },
+    {
+      "seq": 88,
+      "epoch": 3,
+      "kind": "released",
+      "role": "mother",
+      "pid": 4672,
+      "task": 10,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 9.84
+    },
+    {
+      "seq": 89,
+      "epoch": 3,
+      "kind": "state",
+      "role": "son",
+      "pid": 25052,
+      "reason": "active",
+      "time": 9.84
+    },
+    {
+      "seq": 90,
+      "epoch": 3,
+      "kind": "granted",
+      "role": "son",
+      "pid": 25052,
+      "task": 11,
+      "slot": 0,
+      "fruit": "orange",
+      "operations": [
+        "P(orange)",
+        "P(mutex)"
+      ],
+      "time": 9.84
+    },
+    {
+      "seq": 91,
+      "epoch": 3,
+      "kind": "state",
+      "role": "mother",
+      "pid": 4672,
+      "reason": "idle",
+      "time": 11.76
+    },
+    {
+      "seq": 92,
+      "epoch": 3,
+      "kind": "finished",
+      "role": "mother",
+      "pid": 4672,
+      "task": 10,
+      "time": 11.76
+    },
+    {
+      "seq": 93,
+      "epoch": 3,
+      "kind": "committed",
+      "role": "son",
+      "pid": 25052,
+      "task": 11,
+      "slot": 0,
+      "fruit": "orange",
+      "operations": [
+        "V(empty)"
+      ],
+      "time": 12.36
+    },
+    {
+      "seq": 94,
+      "epoch": 3,
+      "kind": "released",
+      "role": "son",
+      "pid": 25052,
+      "task": 11,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 13.2
+    },
+    {
+      "seq": 95,
+      "epoch": 3,
+      "kind": "state",
+      "role": "son",
+      "pid": 25052,
+      "reason": "idle",
+      "time": 18.24
+    },
+    {
+      "seq": 96,
+      "epoch": 3,
+      "kind": "finished",
+      "role": "son",
+      "pid": 25052,
+      "task": 11,
+      "time": 18.24
+    },
+    {
+      "seq": 97,
+      "epoch": 3,
+      "kind": "cancelled",
+      "role": "father",
+      "pid": 24620,
+      "count": 0,
+      "time": 18.24
+    },
+    {
+      "seq": 98,
+      "epoch": 3,
+      "kind": "cancelled",
+      "role": "mother",
+      "pid": 24620,
+      "count": 0,
+      "time": 18.24
+    },
+    {
+      "seq": 99,
+      "epoch": 3,
+      "kind": "cancelled",
+      "role": "son",
+      "pid": 24620,
+      "count": 0,
+      "time": 18.24
+    },
+    {
+      "seq": 100,
+      "epoch": 3,
+      "kind": "cancelled",
+      "role": "daughter",
+      "pid": 24620,
+      "count": 0,
+      "time": 18.24
+    },
+    {
+      "seq": 101,
+      "epoch": 4,
+      "kind": "reset",
+      "role": null,
+      "pid": 24620,
+      "time": 0.0
+    },
+    {
+      "seq": 102,
+      "epoch": 4,
+      "kind": "submitted",
+      "role": "daughter",
+      "pid": 24620,
+      "count": 1,
+      "time": 0.0
+    },
+    {
+      "seq": 103,
+      "epoch": 4,
+      "kind": "submitted",
+      "role": "father",
+      "pid": 24620,
+      "count": 1,
+      "time": 0.0
+    },
+    {
+      "seq": 104,
+      "epoch": 4,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "active",
+      "time": 0.0
+    },
+    {
+      "seq": 105,
+      "epoch": 4,
+      "kind": "granted",
+      "role": "father",
+      "pid": 21348,
+      "task": 12,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "P(empty)",
+        "P(mutex)"
+      ],
+      "time": 0.0
+    },
+    {
+      "seq": 106,
+      "epoch": 4,
+      "kind": "state",
+      "role": "daughter",
+      "pid": 13840,
+      "reason": "apple",
+      "time": 0.0
+    },
+    {
+      "seq": 107,
+      "epoch": 4,
+      "kind": "committed",
+      "role": "father",
+      "pid": 21348,
+      "task": 12,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "V(apple)"
+      ],
+      "time": 3.36
+    },
+    {
+      "seq": 108,
+      "epoch": 4,
+      "kind": "released",
+      "role": "father",
+      "pid": 21348,
+      "task": 12,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 3.96
+    },
+    {
+      "seq": 109,
+      "epoch": 4,
+      "kind": "state",
+      "role": "daughter",
+      "pid": 13840,
+      "reason": "active",
+      "time": 3.96
+    },
+    {
+      "seq": 110,
+      "epoch": 4,
+      "kind": "granted",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 13,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "P(apple)",
+        "P(mutex)"
+      ],
+      "time": 3.96
+    },
+    {
+      "seq": 111,
+      "epoch": 4,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "idle",
+      "time": 5.88
+    },
+    {
+      "seq": 112,
+      "epoch": 4,
+      "kind": "finished",
+      "role": "father",
+      "pid": 21348,
+      "task": 12,
+      "time": 5.88
+    },
+    {
+      "seq": 113,
+      "epoch": 4,
+      "kind": "committed",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 13,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "V(empty)"
+      ],
+      "time": 6.48
+    },
+    {
+      "seq": 114,
+      "epoch": 4,
+      "kind": "released",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 13,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 7.32
+    },
+    {
+      "seq": 115,
+      "epoch": 4,
+      "kind": "state",
+      "role": "daughter",
+      "pid": 13840,
+      "reason": "idle",
+      "time": 12.3
+    },
+    {
+      "seq": 116,
+      "epoch": 4,
+      "kind": "finished",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 13,
+      "time": 12.3
+    },
+    {
+      "seq": 117,
+      "epoch": 4,
+      "kind": "cancelled",
+      "role": "father",
+      "pid": 24620,
+      "count": 0,
+      "time": 12.3
+    },
+    {
+      "seq": 118,
+      "epoch": 4,
+      "kind": "cancelled",
+      "role": "mother",
+      "pid": 24620,
+      "count": 0,
+      "time": 12.3
+    },
+    {
+      "seq": 119,
+      "epoch": 4,
+      "kind": "cancelled",
+      "role": "son",
+      "pid": 24620,
+      "count": 0,
+      "time": 12.3
+    },
+    {
+      "seq": 120,
+      "epoch": 4,
+      "kind": "cancelled",
+      "role": "daughter",
+      "pid": 24620,
+      "count": 0,
+      "time": 12.3
+    },
+    {
+      "seq": 121,
+      "epoch": 5,
+      "kind": "reset",
+      "role": null,
+      "pid": 24620,
+      "time": 0.0
+    },
+    {
+      "seq": 122,
+      "epoch": 5,
+      "kind": "submitted",
+      "role": "father",
+      "pid": 24620,
+      "count": 1,
+      "time": 0.0
+    },
+    {
+      "seq": 123,
+      "epoch": 5,
+      "kind": "submitted",
+      "role": "mother",
+      "pid": 24620,
+      "count": 1,
+      "time": 0.0
+    },
+    {
+      "seq": 124,
+      "epoch": 5,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "active",
+      "time": 0.0
+    },
+    {
+      "seq": 125,
+      "epoch": 5,
+      "kind": "granted",
+      "role": "father",
+      "pid": 21348,
+      "task": 14,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "P(empty)",
+        "P(mutex)"
+      ],
+      "time": 0.0
+    },
+    {
+      "seq": 126,
+      "epoch": 5,
+      "kind": "state",
+      "role": "mother",
+      "pid": 4672,
+      "reason": "mutex",
+      "time": 0.0
+    },
+    {
+      "seq": 127,
+      "epoch": 5,
+      "kind": "committed",
+      "role": "father",
+      "pid": 21348,
+      "task": 14,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "V(apple)"
+      ],
+      "time": 3.36
+    },
+    {
+      "seq": 128,
+      "epoch": 5,
+      "kind": "released",
+      "role": "father",
+      "pid": 21348,
+      "task": 14,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 3.96
+    },
+    {
+      "seq": 129,
+      "epoch": 5,
+      "kind": "state",
+      "role": "mother",
+      "pid": 4672,
+      "reason": "active",
+      "time": 3.96
+    },
+    {
+      "seq": 130,
+      "epoch": 5,
+      "kind": "granted",
+      "role": "mother",
+      "pid": 4672,
+      "task": 15,
+      "slot": 0,
+      "fruit": "orange",
+      "operations": [
+        "P(empty)",
+        "P(mutex)"
+      ],
+      "time": 3.96
+    },
+    {
+      "seq": 131,
+      "epoch": 5,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "idle",
+      "time": 5.88
+    },
+    {
+      "seq": 132,
+      "epoch": 5,
+      "kind": "finished",
+      "role": "father",
+      "pid": 21348,
+      "task": 14,
+      "time": 5.88
+    },
+    {
+      "seq": 133,
+      "epoch": 5,
+      "kind": "committed",
+      "role": "mother",
+      "pid": 4672,
+      "task": 15,
+      "slot": 0,
+      "fruit": "orange",
+      "operations": [
+        "V(orange)"
+      ],
+      "time": 7.32
+    },
+    {
+      "seq": 134,
+      "epoch": 5,
+      "kind": "released",
+      "role": "mother",
+      "pid": 4672,
+      "task": 15,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 7.92
+    },
+    {
+      "seq": 135,
+      "epoch": 5,
+      "kind": "state",
+      "role": "mother",
+      "pid": 4672,
+      "reason": "idle",
+      "time": 9.84
+    },
+    {
+      "seq": 136,
+      "epoch": 5,
+      "kind": "finished",
+      "role": "mother",
+      "pid": 4672,
+      "task": 15,
+      "time": 9.84
+    },
+    {
+      "seq": 137,
+      "epoch": 5,
+      "kind": "cancelled",
+      "role": "father",
+      "pid": 24620,
+      "count": 0,
+      "time": 9.84
+    },
+    {
+      "seq": 138,
+      "epoch": 5,
+      "kind": "cancelled",
+      "role": "mother",
+      "pid": 24620,
+      "count": 0,
+      "time": 9.84
+    },
+    {
+      "seq": 139,
+      "epoch": 5,
+      "kind": "cancelled",
+      "role": "son",
+      "pid": 24620,
+      "count": 0,
+      "time": 9.84
+    },
+    {
+      "seq": 140,
+      "epoch": 5,
+      "kind": "cancelled",
+      "role": "daughter",
+      "pid": 24620,
+      "count": 0,
+      "time": 9.84
+    },
+    {
+      "seq": 141,
+      "epoch": 6,
+      "kind": "reset",
+      "role": null,
+      "pid": 24620,
+      "time": 0.0
+    },
+    {
+      "seq": 142,
+      "epoch": 6,
+      "kind": "submitted",
+      "role": "father",
+      "pid": 24620,
+      "count": 3,
+      "time": 0.0
+    },
+    {
+      "seq": 143,
+      "epoch": 6,
+      "kind": "submitted",
+      "role": "mother",
+      "pid": 24620,
+      "count": 3,
+      "time": 0.0
+    },
+    {
+      "seq": 144,
+      "epoch": 6,
+      "kind": "submitted",
+      "role": "son",
+      "pid": 24620,
+      "count": 3,
+      "time": 0.0
+    },
+    {
+      "seq": 145,
+      "epoch": 6,
+      "kind": "submitted",
+      "role": "daughter",
+      "pid": 24620,
+      "count": 3,
+      "time": 0.0
+    },
+    {
+      "seq": 146,
+      "epoch": 6,
+      "kind": "state",
+      "role": "son",
+      "pid": 25052,
+      "reason": "orange",
+      "time": 0.0
+    },
+    {
+      "seq": 147,
+      "epoch": 6,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "active",
+      "time": 0.0
+    },
+    {
+      "seq": 148,
+      "epoch": 6,
+      "kind": "granted",
+      "role": "father",
+      "pid": 21348,
+      "task": 16,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "P(empty)",
+        "P(mutex)"
+      ],
+      "time": 0.0
+    },
+    {
+      "seq": 149,
+      "epoch": 6,
+      "kind": "state",
+      "role": "daughter",
+      "pid": 13840,
+      "reason": "apple",
+      "time": 0.0
+    },
+    {
+      "seq": 150,
+      "epoch": 6,
+      "kind": "state",
+      "role": "mother",
+      "pid": 4672,
+      "reason": "mutex",
+      "time": 0.0
+    },
+    {
+      "seq": 151,
+      "epoch": 6,
+      "kind": "committed",
+      "role": "father",
+      "pid": 21348,
+      "task": 16,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "V(apple)"
+      ],
+      "time": 3.36
+    },
+    {
+      "seq": 152,
+      "epoch": 6,
+      "kind": "released",
+      "role": "father",
+      "pid": 21348,
+      "task": 16,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 3.96
+    },
+    {
+      "seq": 153,
+      "epoch": 6,
+      "kind": "state",
+      "role": "daughter",
+      "pid": 13840,
+      "reason": "active",
+      "time": 3.96
+    },
+    {
+      "seq": 154,
+      "epoch": 6,
+      "kind": "granted",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 17,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "P(apple)",
+        "P(mutex)"
+      ],
+      "time": 3.96
+    },
+    {
+      "seq": 155,
+      "epoch": 6,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "idle",
+      "time": 5.88
+    },
+    {
+      "seq": 156,
+      "epoch": 6,
+      "kind": "finished",
+      "role": "father",
+      "pid": 21348,
+      "task": 16,
+      "time": 5.88
+    },
+    {
+      "seq": 157,
+      "epoch": 6,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "mutex",
+      "time": 5.88
+    },
+    {
+      "seq": 158,
+      "epoch": 6,
+      "kind": "committed",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 17,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "V(empty)"
+      ],
+      "time": 6.48
+    },
+    {
+      "seq": 159,
+      "epoch": 6,
+      "kind": "released",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 17,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 7.32
+    },
+    {
+      "seq": 160,
+      "epoch": 6,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "active",
+      "time": 7.32
+    },
+    {
+      "seq": 161,
+      "epoch": 6,
+      "kind": "granted",
+      "role": "father",
+      "pid": 21348,
+      "task": 18,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "P(empty)",
+        "P(mutex)"
+      ],
+      "time": 7.32
+    },
+    {
+      "seq": 162,
+      "epoch": 6,
+      "kind": "committed",
+      "role": "father",
+      "pid": 21348,
+      "task": 18,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "V(apple)"
+      ],
+      "time": 10.68
+    },
+    {
+      "seq": 163,
+      "epoch": 6,
+      "kind": "released",
+      "role": "father",
+      "pid": 21348,
+      "task": 18,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 11.28
+    },
+    {
+      "seq": 164,
+      "epoch": 6,
+      "kind": "state",
+      "role": "mother",
+      "pid": 4672,
+      "reason": "active",
+      "time": 11.28
+    },
+    {
+      "seq": 165,
+      "epoch": 6,
+      "kind": "granted",
+      "role": "mother",
+      "pid": 4672,
+      "task": 19,
+      "slot": 0,
+      "fruit": "orange",
+      "operations": [
+        "P(empty)",
+        "P(mutex)"
+      ],
+      "time": 11.28
+    },
+    {
+      "seq": 166,
+      "epoch": 6,
+      "kind": "state",
+      "role": "daughter",
+      "pid": 13840,
+      "reason": "idle",
+      "time": 12.3
+    },
+    {
+      "seq": 167,
+      "epoch": 6,
+      "kind": "finished",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 17,
+      "time": 12.3
+    },
+    {
+      "seq": 168,
+      "epoch": 6,
+      "kind": "state",
+      "role": "daughter",
+      "pid": 13840,
+      "reason": "mutex",
+      "time": 12.3
+    },
+    {
+      "seq": 169,
+      "epoch": 6,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "idle",
+      "time": 13.2
+    },
+    {
+      "seq": 170,
+      "epoch": 6,
+      "kind": "finished",
+      "role": "father",
+      "pid": 21348,
+      "task": 18,
+      "time": 13.2
+    },
+    {
+      "seq": 171,
+      "epoch": 6,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "space",
+      "time": 13.2
+    },
+    {
+      "seq": 172,
+      "epoch": 6,
+      "kind": "committed",
+      "role": "mother",
+      "pid": 4672,
+      "task": 19,
+      "slot": 0,
+      "fruit": "orange",
+      "operations": [
+        "V(orange)"
+      ],
+      "time": 14.64
+    },
+    {
+      "seq": 173,
+      "epoch": 6,
+      "kind": "released",
+      "role": "mother",
+      "pid": 4672,
+      "task": 19,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 15.24
+    },
+    {
+      "seq": 174,
+      "epoch": 6,
+      "kind": "state",
+      "role": "son",
+      "pid": 25052,
+      "reason": "active",
+      "time": 15.24
+    },
+    {
+      "seq": 175,
+      "epoch": 6,
+      "kind": "granted",
+      "role": "son",
+      "pid": 25052,
+      "task": 20,
+      "slot": 0,
+      "fruit": "orange",
+      "operations": [
+        "P(orange)",
+        "P(mutex)"
+      ],
+      "time": 15.24
+    },
+    {
+      "seq": 176,
+      "epoch": 6,
+      "kind": "state",
+      "role": "mother",
+      "pid": 4672,
+      "reason": "idle",
+      "time": 17.16
+    },
+    {
+      "seq": 177,
+      "epoch": 6,
+      "kind": "finished",
+      "role": "mother",
+      "pid": 4672,
+      "task": 19,
+      "time": 17.16
+    },
+    {
+      "seq": 178,
+      "epoch": 6,
+      "kind": "state",
+      "role": "mother",
+      "pid": 4672,
+      "reason": "space",
+      "time": 17.16
+    },
+    {
+      "seq": 179,
+      "epoch": 6,
+      "kind": "committed",
+      "role": "son",
+      "pid": 25052,
+      "task": 20,
+      "slot": 0,
+      "fruit": "orange",
+      "operations": [
+        "V(empty)"
+      ],
+      "time": 17.76
+    },
+    {
+      "seq": 180,
+      "epoch": 6,
+      "kind": "released",
+      "role": "son",
+      "pid": 25052,
+      "task": 20,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 18.6
+    },
+    {
+      "seq": 181,
+      "epoch": 6,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "active",
+      "time": 18.6
+    },
+    {
+      "seq": 182,
+      "epoch": 6,
+      "kind": "granted",
+      "role": "father",
+      "pid": 21348,
+      "task": 21,
+      "slot": 0,
+      "fruit": "apple",
+      "operations": [
+        "P(empty)",
+        "P(mutex)"
+      ],
+      "time": 18.6
+    },
+    {
+      "seq": 183,
+      "epoch": 6,
+      "kind": "committed",
+      "role": "father",
+      "pid": 21348,
+      "task": 21,
+      "slot": 0,
+      "fruit": "apple",
+      "operations": [
+        "V(apple)"
+      ],
+      "time": 22.44
+    },
+    {
+      "seq": 184,
+      "epoch": 6,
+      "kind": "released",
+      "role": "father",
+      "pid": 21348,
+      "task": 21,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 23.04
+    },
+    {
+      "seq": 185,
+      "epoch": 6,
+      "kind": "state",
+      "role": "daughter",
+      "pid": 13840,
+      "reason": "active",
+      "time": 23.04
+    },
+    {
+      "seq": 186,
+      "epoch": 6,
+      "kind": "granted",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 22,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "P(apple)",
+        "P(mutex)"
+      ],
+      "time": 23.04
+    },
+    {
+      "seq": 187,
+      "epoch": 6,
+      "kind": "state",
+      "role": "son",
+      "pid": 25052,
+      "reason": "idle",
+      "time": 23.64
+    },
+    {
+      "seq": 188,
+      "epoch": 6,
+      "kind": "finished",
+      "role": "son",
+      "pid": 25052,
+      "task": 20,
+      "time": 23.64
+    },
+    {
+      "seq": 189,
+      "epoch": 6,
+      "kind": "state",
+      "role": "son",
+      "pid": 25052,
+      "reason": "orange",
+      "time": 23.64
+    },
+    {
+      "seq": 190,
+      "epoch": 6,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "idle",
+      "time": 24.96
+    },
+    {
+      "seq": 191,
+      "epoch": 6,
+      "kind": "finished",
+      "role": "father",
+      "pid": 21348,
+      "task": 21,
+      "time": 24.96
+    },
+    {
+      "seq": 192,
+      "epoch": 6,
+      "kind": "committed",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 22,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "V(empty)"
+      ],
+      "time": 25.56
+    },
+    {
+      "seq": 193,
+      "epoch": 6,
+      "kind": "released",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 22,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 27.3
+    },
+    {
+      "seq": 194,
+      "epoch": 6,
+      "kind": "state",
+      "role": "mother",
+      "pid": 4672,
+      "reason": "active",
+      "time": 27.3
+    },
+    {
+      "seq": 195,
+      "epoch": 6,
+      "kind": "granted",
+      "role": "mother",
+      "pid": 4672,
+      "task": 23,
+      "slot": 1,
+      "fruit": "orange",
+      "operations": [
+        "P(empty)",
+        "P(mutex)"
+      ],
+      "time": 27.3
+    },
+    {
+      "seq": 196,
+      "epoch": 6,
+      "kind": "committed",
+      "role": "mother",
+      "pid": 4672,
+      "task": 23,
+      "slot": 1,
+      "fruit": "orange",
+      "operations": [
+        "V(orange)"
+      ],
+      "time": 30.66
+    },
+    {
+      "seq": 197,
+      "epoch": 6,
+      "kind": "released",
+      "role": "mother",
+      "pid": 4672,
+      "task": 23,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 31.26
+    },
+    {
+      "seq": 198,
+      "epoch": 6,
+      "kind": "state",
+      "role": "son",
+      "pid": 25052,
+      "reason": "active",
+      "time": 31.26
+    },
+    {
+      "seq": 199,
+      "epoch": 6,
+      "kind": "granted",
+      "role": "son",
+      "pid": 25052,
+      "task": 24,
+      "slot": 1,
+      "fruit": "orange",
+      "operations": [
+        "P(orange)",
+        "P(mutex)"
+      ],
+      "time": 31.26
+    },
+    {
+      "seq": 200,
+      "epoch": 6,
+      "kind": "state",
+      "role": "daughter",
+      "pid": 13840,
+      "reason": "idle",
+      "time": 31.44
+    },
+    {
+      "seq": 201,
+      "epoch": 6,
+      "kind": "finished",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 22,
+      "time": 31.44
+    },
+    {
+      "seq": 202,
+      "epoch": 6,
+      "kind": "state",
+      "role": "daughter",
+      "pid": 13840,
+      "reason": "mutex",
+      "time": 31.44
+    },
+    {
+      "seq": 203,
+      "epoch": 6,
+      "kind": "state",
+      "role": "mother",
+      "pid": 4672,
+      "reason": "idle",
+      "time": 33.18
+    },
+    {
+      "seq": 204,
+      "epoch": 6,
+      "kind": "finished",
+      "role": "mother",
+      "pid": 4672,
+      "task": 23,
+      "time": 33.18
+    },
+    {
+      "seq": 205,
+      "epoch": 6,
+      "kind": "state",
+      "role": "mother",
+      "pid": 4672,
+      "reason": "space",
+      "time": 33.18
+    },
+    {
+      "seq": 206,
+      "epoch": 6,
+      "kind": "committed",
+      "role": "son",
+      "pid": 25052,
+      "task": 24,
+      "slot": 1,
+      "fruit": "orange",
+      "operations": [
+        "V(empty)"
+      ],
+      "time": 33.78
+    },
+    {
+      "seq": 207,
+      "epoch": 6,
+      "kind": "released",
+      "role": "son",
+      "pid": 25052,
+      "task": 24,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 34.62
+    },
+    {
+      "seq": 208,
+      "epoch": 6,
+      "kind": "state",
+      "role": "daughter",
+      "pid": 13840,
+      "reason": "active",
+      "time": 34.62
+    },
+    {
+      "seq": 209,
+      "epoch": 6,
+      "kind": "granted",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 25,
+      "slot": 0,
+      "fruit": "apple",
+      "operations": [
+        "P(apple)",
+        "P(mutex)"
+      ],
+      "time": 34.62
+    },
+    {
+      "seq": 210,
+      "epoch": 6,
+      "kind": "state",
+      "role": "mother",
+      "pid": 4672,
+      "reason": "mutex",
+      "time": 34.62
+    },
+    {
+      "seq": 211,
+      "epoch": 6,
+      "kind": "committed",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 25,
+      "slot": 0,
+      "fruit": "apple",
+      "operations": [
+        "V(empty)"
+      ],
+      "time": 37.14
+    },
+    {
+      "seq": 212,
+      "epoch": 6,
+      "kind": "released",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 25,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 37.98
+    },
+    {
+      "seq": 213,
+      "epoch": 6,
+      "kind": "state",
+      "role": "mother",
+      "pid": 4672,
+      "reason": "active",
+      "time": 37.98
+    },
+    {
+      "seq": 214,
+      "epoch": 6,
+      "kind": "granted",
+      "role": "mother",
+      "pid": 4672,
+      "task": 26,
+      "slot": 0,
+      "fruit": "orange",
+      "operations": [
+        "P(empty)",
+        "P(mutex)"
+      ],
+      "time": 37.98
+    },
+    {
+      "seq": 215,
+      "epoch": 6,
+      "kind": "state",
+      "role": "son",
+      "pid": 25052,
+      "reason": "idle",
+      "time": 39.6
+    },
+    {
+      "seq": 216,
+      "epoch": 6,
+      "kind": "finished",
+      "role": "son",
+      "pid": 25052,
+      "task": 24,
+      "time": 39.6
+    },
+    {
+      "seq": 217,
+      "epoch": 6,
+      "kind": "state",
+      "role": "son",
+      "pid": 25052,
+      "reason": "orange",
+      "time": 39.6
+    },
+    {
+      "seq": 218,
+      "epoch": 6,
+      "kind": "committed",
+      "role": "mother",
+      "pid": 4672,
+      "task": 26,
+      "slot": 0,
+      "fruit": "orange",
+      "operations": [
+        "V(orange)"
+      ],
+      "time": 41.34
+    },
+    {
+      "seq": 219,
+      "epoch": 6,
+      "kind": "released",
+      "role": "mother",
+      "pid": 4672,
+      "task": 26,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 41.94
+    },
+    {
+      "seq": 220,
+      "epoch": 6,
+      "kind": "state",
+      "role": "son",
+      "pid": 25052,
+      "reason": "active",
+      "time": 41.94
+    },
+    {
+      "seq": 221,
+      "epoch": 6,
+      "kind": "granted",
+      "role": "son",
+      "pid": 25052,
+      "task": 27,
+      "slot": 0,
+      "fruit": "orange",
+      "operations": [
+        "P(orange)",
+        "P(mutex)"
+      ],
+      "time": 41.94
+    },
+    {
+      "seq": 222,
+      "epoch": 6,
+      "kind": "state",
+      "role": "daughter",
+      "pid": 13840,
+      "reason": "idle",
+      "time": 42.96
+    },
+    {
+      "seq": 223,
+      "epoch": 6,
+      "kind": "finished",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 25,
+      "time": 42.96
+    },
+    {
+      "seq": 224,
+      "epoch": 6,
+      "kind": "state",
+      "role": "mother",
+      "pid": 4672,
+      "reason": "idle",
+      "time": 43.86
+    },
+    {
+      "seq": 225,
+      "epoch": 6,
+      "kind": "finished",
+      "role": "mother",
+      "pid": 4672,
+      "task": 26,
+      "time": 43.86
+    },
+    {
+      "seq": 226,
+      "epoch": 6,
+      "kind": "committed",
+      "role": "son",
+      "pid": 25052,
+      "task": 27,
+      "slot": 0,
+      "fruit": "orange",
+      "operations": [
+        "V(empty)"
+      ],
+      "time": 44.46
+    },
+    {
+      "seq": 227,
+      "epoch": 6,
+      "kind": "released",
+      "role": "son",
+      "pid": 25052,
+      "task": 27,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 45.3
+    },
+    {
+      "seq": 228,
+      "epoch": 6,
+      "kind": "state",
+      "role": "son",
+      "pid": 25052,
+      "reason": "idle",
+      "time": 50.28
+    },
+    {
+      "seq": 229,
+      "epoch": 6,
+      "kind": "finished",
+      "role": "son",
+      "pid": 25052,
+      "task": 27,
+      "time": 50.28
+    },
+    {
+      "seq": 230,
+      "epoch": 6,
+      "kind": "cancelled",
+      "role": "father",
+      "pid": 24620,
+      "count": 0,
+      "time": 50.34
+    },
+    {
+      "seq": 231,
+      "epoch": 6,
+      "kind": "cancelled",
+      "role": "mother",
+      "pid": 24620,
+      "count": 0,
+      "time": 50.34
+    },
+    {
+      "seq": 232,
+      "epoch": 6,
+      "kind": "cancelled",
+      "role": "son",
+      "pid": 24620,
+      "count": 0,
+      "time": 50.34
+    },
+    {
+      "seq": 233,
+      "epoch": 6,
+      "kind": "cancelled",
+      "role": "daughter",
+      "pid": 24620,
+      "count": 0,
+      "time": 50.34
+    },
+    {
+      "seq": 234,
+      "epoch": 7,
+      "kind": "reset",
+      "role": null,
+      "pid": 24620,
+      "time": 0.0
+    },
+    {
+      "seq": 235,
+      "epoch": 7,
+      "kind": "submitted",
+      "role": "father",
+      "pid": 24620,
+      "count": 4,
+      "time": 0.0
+    },
+    {
+      "seq": 236,
+      "epoch": 7,
+      "kind": "submitted",
+      "role": "daughter",
+      "pid": 24620,
+      "count": 1,
+      "time": 0.0
+    },
+    {
+      "seq": 237,
+      "epoch": 7,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "active",
+      "time": 0.0
+    },
+    {
+      "seq": 238,
+      "epoch": 7,
+      "kind": "granted",
+      "role": "father",
+      "pid": 21348,
+      "task": 28,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "P(empty)",
+        "P(mutex)"
+      ],
+      "time": 0.0
+    },
+    {
+      "seq": 239,
+      "epoch": 7,
+      "kind": "state",
+      "role": "daughter",
+      "pid": 13840,
+      "reason": "apple",
+      "time": 0.0
+    },
+    {
+      "seq": 240,
+      "epoch": 7,
+      "kind": "committed",
+      "role": "father",
+      "pid": 21348,
+      "task": 28,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "V(apple)"
+      ],
+      "time": 3.36
+    },
+    {
+      "seq": 241,
+      "epoch": 7,
+      "kind": "released",
+      "role": "father",
+      "pid": 21348,
+      "task": 28,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 3.96
+    },
+    {
+      "seq": 242,
+      "epoch": 7,
+      "kind": "state",
+      "role": "daughter",
+      "pid": 13840,
+      "reason": "active",
+      "time": 3.96
+    },
+    {
+      "seq": 243,
+      "epoch": 7,
+      "kind": "granted",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 29,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "P(apple)",
+        "P(mutex)"
+      ],
+      "time": 3.96
+    },
+    {
+      "seq": 244,
+      "epoch": 7,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "idle",
+      "time": 5.88
+    },
+    {
+      "seq": 245,
+      "epoch": 7,
+      "kind": "finished",
+      "role": "father",
+      "pid": 21348,
+      "task": 28,
+      "time": 5.88
+    },
+    {
+      "seq": 246,
+      "epoch": 7,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "mutex",
+      "time": 5.88
+    },
+    {
+      "seq": 247,
+      "epoch": 7,
+      "kind": "committed",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 29,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "V(empty)"
+      ],
+      "time": 6.48
+    },
+    {
+      "seq": 248,
+      "epoch": 7,
+      "kind": "released",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 29,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 7.32
+    },
+    {
+      "seq": 249,
+      "epoch": 7,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "active",
+      "time": 7.32
+    },
+    {
+      "seq": 250,
+      "epoch": 7,
+      "kind": "granted",
+      "role": "father",
+      "pid": 21348,
+      "task": 30,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "P(empty)",
+        "P(mutex)"
+      ],
+      "time": 7.32
+    },
+    {
+      "seq": 251,
+      "epoch": 7,
+      "kind": "committed",
+      "role": "father",
+      "pid": 21348,
+      "task": 30,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "V(apple)"
+      ],
+      "time": 10.68
+    },
+    {
+      "seq": 252,
+      "epoch": 7,
+      "kind": "released",
+      "role": "father",
+      "pid": 21348,
+      "task": 30,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 11.28
+    },
+    {
+      "seq": 253,
+      "epoch": 7,
+      "kind": "state",
+      "role": "daughter",
+      "pid": 13840,
+      "reason": "idle",
+      "time": 12.3
+    },
+    {
+      "seq": 254,
+      "epoch": 7,
+      "kind": "finished",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 29,
+      "time": 12.3
+    },
+    {
+      "seq": 255,
+      "epoch": 7,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "idle",
+      "time": 13.2
+    },
+    {
+      "seq": 256,
+      "epoch": 7,
+      "kind": "finished",
+      "role": "father",
+      "pid": 21348,
+      "task": 30,
+      "time": 13.2
+    },
+    {
+      "seq": 257,
+      "epoch": 7,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "active",
+      "time": 13.2
+    },
+    {
+      "seq": 258,
+      "epoch": 7,
+      "kind": "granted",
+      "role": "father",
+      "pid": 21348,
+      "task": 31,
+      "slot": 0,
+      "fruit": "apple",
+      "operations": [
+        "P(empty)",
+        "P(mutex)"
+      ],
+      "time": 13.2
+    },
+    {
+      "seq": 259,
+      "epoch": 7,
+      "kind": "committed",
+      "role": "father",
+      "pid": 21348,
+      "task": 31,
+      "slot": 0,
+      "fruit": "apple",
+      "operations": [
+        "V(apple)"
+      ],
+      "time": 17.04
+    },
+    {
+      "seq": 260,
+      "epoch": 7,
+      "kind": "released",
+      "role": "father",
+      "pid": 21348,
+      "task": 31,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 17.64
+    },
+    {
+      "seq": 261,
+      "epoch": 7,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "idle",
+      "time": 19.56
+    },
+    {
+      "seq": 262,
+      "epoch": 7,
+      "kind": "finished",
+      "role": "father",
+      "pid": 21348,
+      "task": 31,
+      "time": 19.56
+    },
+    {
+      "seq": 263,
+      "epoch": 7,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "space",
+      "time": 19.56
+    },
+    {
+      "seq": 264,
+      "epoch": 7,
+      "kind": "cancelled",
+      "role": "father",
+      "pid": 24620,
+      "count": 1,
+      "time": 19.56
+    },
+    {
+      "seq": 265,
+      "epoch": 7,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "idle",
+      "time": 19.56
+    },
+    {
+      "seq": 266,
+      "epoch": 7,
+      "kind": "cancelled",
+      "role": "father",
+      "pid": 24620,
+      "count": 0,
+      "time": 19.62
+    },
+    {
+      "seq": 267,
+      "epoch": 7,
+      "kind": "cancelled",
+      "role": "mother",
+      "pid": 24620,
+      "count": 0,
+      "time": 19.62
+    },
+    {
+      "seq": 268,
+      "epoch": 7,
+      "kind": "cancelled",
+      "role": "son",
+      "pid": 24620,
+      "count": 0,
+      "time": 19.62
+    },
+    {
+      "seq": 269,
+      "epoch": 7,
+      "kind": "cancelled",
+      "role": "daughter",
+      "pid": 24620,
+      "count": 0,
+      "time": 19.62
+    },
+    {
+      "seq": 270,
+      "epoch": 8,
+      "kind": "reset",
+      "role": null,
+      "pid": 24620,
+      "time": 0.0
+    },
+    {
+      "seq": 271,
+      "epoch": 8,
+      "kind": "submitted",
+      "role": "father",
+      "pid": 24620,
+      "count": 3,
+      "time": 0.0
+    },
+    {
+      "seq": 272,
+      "epoch": 8,
+      "kind": "submitted",
+      "role": "mother",
+      "pid": 24620,
+      "count": 3,
+      "time": 0.0
+    },
+    {
+      "seq": 273,
+      "epoch": 8,
+      "kind": "submitted",
+      "role": "son",
+      "pid": 24620,
+      "count": 3,
+      "time": 0.0
+    },
+    {
+      "seq": 274,
+      "epoch": 8,
+      "kind": "submitted",
+      "role": "daughter",
+      "pid": 24620,
+      "count": 3,
+      "time": 0.0
+    },
+    {
+      "seq": 275,
+      "epoch": 8,
+      "kind": "state",
+      "role": "son",
+      "pid": 25052,
+      "reason": "orange",
+      "time": 0.0
+    },
+    {
+      "seq": 276,
+      "epoch": 8,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "active",
+      "time": 0.0
+    },
+    {
+      "seq": 277,
+      "epoch": 8,
+      "kind": "granted",
+      "role": "father",
+      "pid": 21348,
+      "task": 32,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "P(empty)",
+        "P(mutex)"
+      ],
+      "time": 0.0
+    },
+    {
+      "seq": 278,
+      "epoch": 8,
+      "kind": "state",
+      "role": "mother",
+      "pid": 4672,
+      "reason": "mutex",
+      "time": 0.0
+    },
+    {
+      "seq": 279,
+      "epoch": 8,
+      "kind": "state",
+      "role": "daughter",
+      "pid": 13840,
+      "reason": "apple",
+      "time": 0.0
+    },
+    {
+      "seq": 280,
+      "epoch": 8,
+      "kind": "cancelled",
+      "role": "father",
+      "pid": 24620,
+      "count": 2,
+      "time": 0.6
+    },
+    {
+      "seq": 281,
+      "epoch": 8,
+      "kind": "cancelled",
+      "role": "mother",
+      "pid": 24620,
+      "count": 3,
+      "time": 0.6
+    },
+    {
+      "seq": 282,
+      "epoch": 8,
+      "kind": "cancelled",
+      "role": "son",
+      "pid": 24620,
+      "count": 3,
+      "time": 0.6
+    },
+    {
+      "seq": 283,
+      "epoch": 8,
+      "kind": "cancelled",
+      "role": "daughter",
+      "pid": 24620,
+      "count": 3,
+      "time": 0.6
+    },
+    {
+      "seq": 284,
+      "epoch": 8,
+      "kind": "state",
+      "role": "son",
+      "pid": 25052,
+      "reason": "idle",
+      "time": 0.6
+    },
+    {
+      "seq": 285,
+      "epoch": 8,
+      "kind": "state",
+      "role": "mother",
+      "pid": 4672,
+      "reason": "idle",
+      "time": 0.6
+    },
+    {
+      "seq": 286,
+      "epoch": 8,
+      "kind": "state",
+      "role": "daughter",
+      "pid": 13840,
+      "reason": "idle",
+      "time": 0.6
+    },
+    {
+      "seq": 287,
+      "epoch": 8,
+      "kind": "committed",
+      "role": "father",
+      "pid": 21348,
+      "task": 32,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "V(apple)"
+      ],
+      "time": 3.36
+    },
+    {
+      "seq": 288,
+      "epoch": 8,
+      "kind": "released",
+      "role": "father",
+      "pid": 21348,
+      "task": 32,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 3.96
+    },
+    {
+      "seq": 289,
+      "epoch": 8,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "idle",
+      "time": 5.88
+    },
+    {
+      "seq": 290,
+      "epoch": 8,
+      "kind": "finished",
+      "role": "father",
+      "pid": 21348,
+      "task": 32,
+      "time": 5.88
+    },
+    {
+      "seq": 291,
+      "epoch": 9,
+      "kind": "reset",
+      "role": null,
+      "pid": 24620,
+      "time": 0.0
+    },
+    {
+      "seq": 292,
+      "epoch": 9,
+      "kind": "submitted",
+      "role": "son",
+      "pid": 24620,
+      "count": 1,
+      "time": 0.0
+    },
+    {
+      "seq": 293,
+      "epoch": 9,
+      "kind": "state",
+      "role": "son",
+      "pid": 25052,
+      "reason": "orange",
+      "time": 0.0
+    },
+    {
+      "seq": 294,
+      "epoch": 9,
+      "kind": "cancelled",
+      "role": "father",
+      "pid": 24620,
+      "count": 0,
+      "time": 0.0
+    },
+    {
+      "seq": 295,
+      "epoch": 9,
+      "kind": "cancelled",
+      "role": "mother",
+      "pid": 24620,
+      "count": 0,
+      "time": 0.0
+    },
+    {
+      "seq": 296,
+      "epoch": 9,
+      "kind": "cancelled",
+      "role": "son",
+      "pid": 24620,
+      "count": 1,
+      "time": 0.0
+    },
+    {
+      "seq": 297,
+      "epoch": 9,
+      "kind": "cancelled",
+      "role": "daughter",
+      "pid": 24620,
+      "count": 0,
+      "time": 0.0
+    },
+    {
+      "seq": 298,
+      "epoch": 9,
+      "kind": "state",
+      "role": "son",
+      "pid": 25052,
+      "reason": "idle",
+      "time": 0.0
+    },
+    {
+      "seq": 299,
+      "epoch": 9,
+      "kind": "cancelled",
+      "role": "father",
+      "pid": 24620,
+      "count": 0,
+      "time": 0.0
+    },
+    {
+      "seq": 300,
+      "epoch": 9,
+      "kind": "cancelled",
+      "role": "mother",
+      "pid": 24620,
+      "count": 0,
+      "time": 0.0
+    },
+    {
+      "seq": 301,
+      "epoch": 9,
+      "kind": "cancelled",
+      "role": "son",
+      "pid": 24620,
+      "count": 0,
+      "time": 0.0
+    },
+    {
+      "seq": 302,
+      "epoch": 9,
+      "kind": "cancelled",
+      "role": "daughter",
+      "pid": 24620,
+      "count": 0,
+      "time": 0.0
+    },
+    {
+      "seq": 303,
+      "epoch": 10,
+      "kind": "reset",
+      "role": null,
+      "pid": 24620,
+      "time": 0.0
+    },
+    {
+      "seq": 304,
+      "epoch": 10,
+      "kind": "submitted",
+      "role": "father",
+      "pid": 24620,
+      "count": 1,
+      "time": 0.0
+    },
+    {
+      "seq": 305,
+      "epoch": 10,
+      "kind": "submitted",
+      "role": "daughter",
+      "pid": 24620,
+      "count": 1,
+      "time": 0.0
+    },
+    {
+      "seq": 306,
+      "epoch": 10,
+      "kind": "state",
+      "role": "daughter",
+      "pid": 13840,
+      "reason": "apple",
+      "time": 0.0
+    },
+    {
+      "seq": 307,
+      "epoch": 10,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "paused",
+      "time": 0.0
+    },
+    {
+      "seq": 308,
+      "epoch": 10,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "active",
+      "time": 0.06
+    },
+    {
+      "seq": 309,
+      "epoch": 10,
+      "kind": "granted",
+      "role": "father",
+      "pid": 21348,
+      "task": 33,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "P(empty)",
+        "P(mutex)"
+      ],
+      "time": 0.06
+    },
+    {
+      "seq": 310,
+      "epoch": 10,
+      "kind": "committed",
+      "role": "father",
+      "pid": 21348,
+      "task": 33,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "V(apple)"
+      ],
+      "time": 3.42
+    },
+    {
+      "seq": 311,
+      "epoch": 10,
+      "kind": "released",
+      "role": "father",
+      "pid": 21348,
+      "task": 33,
+      "step": true,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 4.02
+    },
+    {
+      "seq": 312,
+      "epoch": 10,
+      "kind": "state",
+      "role": "daughter",
+      "pid": 13840,
+      "reason": "paused",
+      "time": 4.02
+    },
+    {
+      "seq": 313,
+      "epoch": 10,
+      "kind": "state",
+      "role": "daughter",
+      "pid": 13840,
+      "reason": "active",
+      "time": 4.08
+    },
+    {
+      "seq": 314,
+      "epoch": 10,
+      "kind": "granted",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 34,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "P(apple)",
+        "P(mutex)"
+      ],
+      "time": 4.08
+    },
+    {
+      "seq": 315,
+      "epoch": 10,
+      "kind": "state",
+      "role": "father",
+      "pid": 21348,
+      "reason": "idle",
+      "time": 5.94
+    },
+    {
+      "seq": 316,
+      "epoch": 10,
+      "kind": "finished",
+      "role": "father",
+      "pid": 21348,
+      "task": 33,
+      "time": 5.94
+    },
+    {
+      "seq": 317,
+      "epoch": 10,
+      "kind": "committed",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 34,
+      "slot": 1,
+      "fruit": "apple",
+      "operations": [
+        "V(empty)"
+      ],
+      "time": 6.6
+    },
+    {
+      "seq": 318,
+      "epoch": 10,
+      "kind": "released",
+      "role": "daughter",
+      "pid": 13840,
+      "task": 34,
+      "step": false,
+      "operations": [
+        "V(mutex)"
+      ],
+      "time": 7.44
+    }
+  ]
+}
