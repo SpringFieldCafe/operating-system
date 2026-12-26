@@ -1,60 +1,39 @@
-# Operating System
+# 操作系统课程实验
 
-操作系统课程实验仓库，包含实验 1、2、4。[实验报告、配图和实测记录](reports/)已脱敏，原件留在本地。
-
-[银行家算法复习](exam-review/01-banker/)包含例题、手写练习和参考答案。
-
-## 实验内容
-
-| 实验 | 主题 | 主要要求 | 实验说明 |
+| 目录 | 实验 | 语言与工具 | 实验内容 |
 | --- | --- | --- | --- |
-| 实验 1 | 时钟中断程序设计 | 在 Linux 中用 C++、Qt 6 和 timerfd 驱动小车沿对角线行驶，支持调速、后台运行与托盘操作 | [海岸公路](exp1/README.md) |
-| 实验 2 | 进程同步程序设计 | 模拟四个角色放取水果，盘子容量为 2；通过并发控制实现同步与互斥，并展示动画 | [操作系统-实验2.doc](exp2/doc/操作系统-实验2.doc) |
-| 实验 4 | 进程调度 | 用 PCB 链式队列模拟五个进程的动态优先数调度，逐步显示队列与状态变化 | [操作系统-实验4-公开版.doc](exp4/doc/操作系统-实验4-公开版.doc) |
+| [`exp1/`](exp1/) | 时钟中断 | C++17、Qt 6 | 用 Linux `timerfd` 驱动小车沿对角线行驶，支持四档调速和后台运行。 |
+| [`exp2/`](exp2/) | 进程同步 | Python、ManimGL | 用信号量协调四个进程在双槽果盘中取放水果，演示互斥、等待和唤醒。 |
+| [`exp4/`](exp4/) | 进程调度 | Python、JupyterLab | 按动态优先数调度五个进程，逐步展示就绪队列和剩余运行时间的变化。 |
 
-三个实验以老师的原题为准，实验 1 的[实验说明](reports/实验1_实验说明.pdf)提供 PDF 版。
+各实验的源码或 Notebook 放在对应的 `src/` 目录下。实验 2 和 4 的题目见各自的 `doc/` 目录。
 
-实验 1 在配置好 Ubuntu 图形环境的 Windows 上双击 `exp1/启动实验1.cmd`，或在 Ubuntu 中执行 `bash exp1/run.sh`。运行依赖、调速操作和托盘测试见[实验 1 使用说明](exp1/README.md)。
+[`reports/`](reports/) 存放实验报告和配图，[`exam-review/`](exam-review/) 收录银行家算法例题和练习。
 
-实验 2 的启动命令、交互操作、七个考点场景及源码打包方式见 [实验 2 使用说明](exp2/README.md)。
+## 快速运行
 
-实验 4 的四份正式 Notebook 均保留在 `exp4/src/`，版本区别和启动方法见 [实验 4 使用说明](exp4/README.md)。[随机参数版 Notebook](exp4/src/实验4_动态优先数进程调度.ipynb) 每次生成五组初始参数，另外保留两份固定参数版和一份未执行的随机参数版。GitHub 可直接查看已保存的静态结果；交互按钮需要下载后在 Jupyter 中运行。从仓库根目录执行：
+每个实验都从仓库根目录开始。
 
-```powershell
-python -m pip install --timeout 60 -r exp4/requirements.txt
-python -m jupyter lab
+**[实验 1 · 时钟中断](exp1/README.md)**
+
+在支持图形界面的 Ubuntu 中[安装依赖](exp1/README.md#新环境依赖)后运行 `bash exp1/run.sh`。使用 WSL 2 和 WSLg 时，也可在 Windows 双击 `exp1/启动实验1.cmd`。
+
+**[实验 2 · 进程同步](exp2/README.md)**
+
+准备好 Git 和 Python，首次运行时安装依赖并下载表情素材。窗口打开后，在同一终端输入 `demo()` 播放动画。
+
+```sh
+python -m pip install -r exp2/requirements.txt
+cd exp2/src
+python pi_family/expression_assets.py
+python -m fruit_lab
 ```
 
-打开 Notebook，选择 Python 3 内核，运行全部单元格，再通过“初始化”“单步调度”“运行到结束”操作五个进程。
+**[实验 4 · 进程调度](exp4/README.md)**
 
-## 目录结构
+使用 Python 3.10 或更高版本启动 JupyterLab，打开 [`exp4/src/`](exp4/src/) 下的任一 Notebook，运行全部单元格。
 
-```text
-.
-├── .gitignore
-├── readme.markdown
-├── exp1/
-│   ├── src/       # Qt 小车、海岸场景和运动模型
-│   ├── tests/     # Linux 图形交互验证
-│   └── run.sh     # 编译并启动独立桌面
-├── exp2/
-│   ├── doc/       # 实验说明
-│   ├── src/       # fruit_lab 实验入口与 pi_family 动作素材
-│   └── report/    # 本地实验报告
-└── exp4/
-    ├── doc/       # 实验说明
-    ├── src/       # 四份正式实验 Notebook
-    └── report/    # 本地实验报告
+```sh
+python -m pip install -r exp4/requirements.txt
+python -m jupyterlab
 ```
-
-空目录通过 `.gitkeep` 保留。后续增加实现时，应在相应实验目录记录依赖、运行步骤和验证方式。
-
-## 隐私处理
-
-公开的实验 2、实验 4 说明文档均已检查正文、页眉页脚、批注、修订、嵌入内容和文档属性。正文未发现姓名、学号、身份证号、手机号或邮箱；文档中不存在图片、批注或修订记录。
-
-原文件的作者、最后保存者和内部作者记录包含个人姓名，已清除。发布版保留 `.doc` 格式，实验正文及页面显示与原件一致。实验 4 的已审核副本以“公开版”命名；未脱敏原件和检查过程中生成的文件只保存在本地，并由 `.gitignore` 排除。
-
-`.gitignore` 还排除凭据、环境配置、编辑器缓存、构建产物及个人实验报告。个人报告通过隐私检查后，可以为具体文件添加忽略规则例外；不要直接解除整个报告目录的忽略规则。
-
-后续提交仍须检查正文、截图、附件、文档元数据、文件路径和提交身份。忽略规则不能替代内容审查，也不会清除已经进入 Git 历史的信息。
